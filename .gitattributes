@@ -1,0 +1,11 @@
+* text=auto
+*.v text eol=lf
+*.sv text eol=lf
+*.svh text eol=lf
+*.py text eol=lf
+*.tcl text eol=lf
+*.sdc text eol=lf
+*.f text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf

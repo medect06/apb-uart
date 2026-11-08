@@ -1,0 +1,14 @@
+{
+  "source": "HD-APB-UART-tuong-tac.html, dac ta 1.1, 2026-11-01",
+  "address_width": 12,
+  "data_width": 32,
+  "registers": [
+    {"name": "TXDATA", "address": "0x000", "access": "RW", "reset": "0x00000000", "fields": {"tx_data": [7, 0]}},
+    {"name": "RXDATA", "address": "0x004", "access": "RO", "reset": "0x00000000", "fields": {"rx_data": [7, 0]}},
+    {"name": "CFG", "address": "0x008", "access": "RW", "reset": "0x00000000", "fields": {"data_bits": [1, 0], "stop_bits": [2, 2], "parity_en": [3, 3], "parity_type": [4, 4], "tx_dis": [5, 5], "rx_dis": [6, 6]}},
+    {"name": "CTRL", "address": "0x00C", "access": "RW", "reset": "0x00000000", "fields": {"start_tx": [0, 0], "soft_rst": [8, 8]}},
+    {"name": "STAT", "address": "0x010", "access": "RO", "reset": "0x00000001", "fields": {"tx_done": [0, 0], "rx_done": [1, 1], "parity_err": [2, 2], "rx_busy": [3, 3], "tx_dis": [4, 4], "rx_dis": [5, 5], "frame_err": [6, 6], "overrun": [7, 7]}},
+    {"name": "BAUD", "address": "0x014", "access": "RW", "reset": "0x0000900D", "fields": {"div_int": [11, 0], "div_frac": [15, 12]}},
+    {"name": "IER", "address": "0x018", "access": "RW", "reset": "0x00000000", "fields": {"tx_done_ie": [0, 0], "rx_done_ie": [1, 1], "err_ie": [2, 2]}}
+  ]
+}

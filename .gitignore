@@ -1,0 +1,24 @@
+# Generated outputs and local tool state
+build/
+sim_build/
+__pycache__/
+.venv/
+*.pyc
+*.vcd
+*.fst
+*.wlf
+*.vvp
+transcript
+vsim.wlf
+work/
+*.jou
+*.log
+.DS_Store
+Thumbs.db
+.env
+# Keep reports only when deliberately curated, not entire CAD runs.
+runs/
+*.gds
+*.odb
+*.sdf
+*.spef
