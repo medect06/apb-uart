@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 `default_nettype none
 
 // Fractional 16x UART tick generator, synchronous to pclk.

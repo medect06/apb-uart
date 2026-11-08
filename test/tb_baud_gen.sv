@@ -3,7 +3,7 @@
 
 module tb_baud_gen;
     reg pclk = 1'b0;
-    reg presetn = 1'b0;
+    reg presetn = 1'b1;
     reg enable_i = 1'b0;
     reg load_i = 1'b0;
     reg [11:0] div_int_i = 12'd0;
@@ -51,7 +51,9 @@ module tb_baud_gen;
     endtask
 
     initial begin
-        #2;
+        // Explicit 1->0 transition avoids simulator-dependent time-zero reset.
+        #1 presetn = 1'b0;
+        #1;
         if (tick_o !== 1'b0) $fatal(1, "asynchronous reset failed");
         @(negedge pclk);
         presetn = 1'b1;
