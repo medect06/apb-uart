@@ -1,0 +1,1512 @@
+
+VARIANT B3.01 5N1-2400 top=core a=0 b=0 c=0 cfg=0 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=119191440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-2400 +a=0 +b=0 +c=0 +cfg=0 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=119191440
+OBS TX_DONE expected_end_ns=2943340.000 last_busy_ns=2943300.000 first_done_ns=2943380.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=6
+RESULT B3.01 5N1-2400 checks=10204 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2943441000 (1ps)
+exit=0
+
+VARIANT B3.01 5N1-4800 top=core a=0 b=0 c=0 cfg=0 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=59660000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-4800 +a=0 +b=0 +c=0 +cfg=0 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=59660000
+OBS TX_DONE expected_end_ns=1471780.000 last_busy_ns=1471740.000 first_done_ns=1471820.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=6
+RESULT B3.01 5N1-4800 checks=5125 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1471881000 (1ps)
+exit=0
+
+VARIANT B3.01 5N1-9600 top=core a=0 b=0 c=0 cfg=0 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=29900000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-9600 +a=0 +b=0 +c=0 +cfg=0 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=29900000
+OBS TX_DONE expected_end_ns=736140.000 last_busy_ns=736100.000 first_done_ns=736180.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=6
+RESULT B3.01 5N1-9600 checks=2587 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 736241000 (1ps)
+exit=0
+
+VARIANT B3.01 5N1-19200 top=core a=0 b=0 c=0 cfg=0 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=15020000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-19200 +a=0 +b=0 +c=0 +cfg=0 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=15020000
+OBS TX_DONE expected_end_ns=368340.000 last_busy_ns=368340.000 first_done_ns=368420.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=6
+RESULT B3.01 5N1-19200 checks=1318 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 368481000 (1ps)
+exit=0
+
+VARIANT B3.01 5N1-38400 top=core a=0 b=0 c=0 cfg=0 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7580000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-38400 +a=0 +b=0 +c=0 +cfg=0 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7580000
+OBS TX_DONE expected_end_ns=184420.000 last_busy_ns=184380.000 first_done_ns=184460.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=6
+RESULT B3.01 5N1-38400 checks=682 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 184521000 (1ps)
+exit=0
+
+VARIANT B3.01 5N1-57600 top=core a=0 b=0 c=0 cfg=0 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=5100000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-57600 +a=0 +b=0 +c=0 +cfg=0 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=5100000
+OBS TX_DONE expected_end_ns=123140.000 last_busy_ns=123140.000 first_done_ns=123220.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=6
+RESULT B3.01 5N1-57600 checks=472 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 123281000 (1ps)
+exit=0
+
+VARIANT B3.01 5N1-115200 top=core a=0 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N1-115200 +a=0 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=2620000
+OBS TX_DONE expected_end_ns=61820.000 last_busy_ns=61780.000 first_done_ns=61860.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=6
+RESULT B3.01 5N1-115200 checks=259 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 61921000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-2400 top=core a=0 b=0 c=0 cfg=4 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=136198760
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-2400 +a=0 +b=0 +c=0 +cfg=4 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=136198760
+OBS TX_DONE expected_end_ns=3360020.000 last_busy_ns=3359980.000 first_done_ns=3360060.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=6
+RESULT B3.01 5N2-2400 checks=10205 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3360121000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-4800 top=core a=0 b=0 c=0 cfg=4 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=68162840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-4800 +a=0 +b=0 +c=0 +cfg=4 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=68162840
+OBS TX_DONE expected_end_ns=1680100.000 last_busy_ns=1680060.000 first_done_ns=1680140.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=6
+RESULT B3.01 5N2-4800 checks=5126 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1680201000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-9600 top=core a=0 b=0 c=0 cfg=4 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=34151440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-9600 +a=0 +b=0 +c=0 +cfg=4 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=34151440
+OBS TX_DONE expected_end_ns=840300.000 last_busy_ns=840260.000 first_done_ns=840340.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=6
+RESULT B3.01 5N2-9600 checks=2588 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 840401000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-19200 top=core a=0 b=0 c=0 cfg=4 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=17145720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-19200 +a=0 +b=0 +c=0 +cfg=4 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=17145720
+OBS TX_DONE expected_end_ns=420420.000 last_busy_ns=420420.000 first_done_ns=420500.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=6
+RESULT B3.01 5N2-19200 checks=1319 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 420561000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-38400 top=core a=0 b=0 c=0 cfg=4 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=8642840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-38400 +a=0 +b=0 +c=0 +cfg=4 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=8642840
+OBS TX_DONE expected_end_ns=210460.000 last_busy_ns=210420.000 first_done_ns=210500.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=6
+RESULT B3.01 5N2-38400 checks=683 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 210561000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-57600 top=core a=0 b=0 c=0 cfg=4 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=5808560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-57600 +a=0 +b=0 +c=0 +cfg=4 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=5808560
+OBS TX_DONE expected_end_ns=140500.000 last_busy_ns=140500.000 first_done_ns=140580.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=6
+RESULT B3.01 5N2-57600 checks=473 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 140641000 (1ps)
+exit=0
+
+VARIANT B3.01 5N2-115200 top=core a=0 b=0 c=0 cfg=4 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2974280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5N2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5N2-115200 +a=0 +b=0 +c=0 +cfg=4 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=2974280
+OBS TX_DONE expected_end_ns=70500.000 last_busy_ns=70460.000 first_done_ns=70540.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=6
+RESULT B3.01 5N2-115200 checks=260 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 70601000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-2400 top=core a=0 b=0 c=0 cfg=8 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=136198760
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-2400 +a=0 +b=0 +c=0 +cfg=8 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=136198760
+OBS TX_DONE expected_end_ns=3360020.000 last_busy_ns=3359980.000 first_done_ns=3360060.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 5O1-2400 checks=10205 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3360121000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-4800 top=core a=0 b=0 c=0 cfg=8 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=68162840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-4800 +a=0 +b=0 +c=0 +cfg=8 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=68162840
+OBS TX_DONE expected_end_ns=1680100.000 last_busy_ns=1680060.000 first_done_ns=1680140.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 5O1-4800 checks=5126 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1680201000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-9600 top=core a=0 b=0 c=0 cfg=8 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=34151440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-9600 +a=0 +b=0 +c=0 +cfg=8 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=34151440
+OBS TX_DONE expected_end_ns=840300.000 last_busy_ns=840260.000 first_done_ns=840340.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 5O1-9600 checks=2588 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 840401000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-19200 top=core a=0 b=0 c=0 cfg=8 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=17145720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-19200 +a=0 +b=0 +c=0 +cfg=8 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=17145720
+OBS TX_DONE expected_end_ns=420420.000 last_busy_ns=420420.000 first_done_ns=420500.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 5O1-19200 checks=1319 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 420561000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-38400 top=core a=0 b=0 c=0 cfg=8 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=8642840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-38400 +a=0 +b=0 +c=0 +cfg=8 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=8642840
+OBS TX_DONE expected_end_ns=210460.000 last_busy_ns=210420.000 first_done_ns=210500.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 5O1-38400 checks=683 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 210561000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-57600 top=core a=0 b=0 c=0 cfg=8 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=5808560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-57600 +a=0 +b=0 +c=0 +cfg=8 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=5808560
+OBS TX_DONE expected_end_ns=140500.000 last_busy_ns=140500.000 first_done_ns=140580.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 5O1-57600 checks=473 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 140641000 (1ps)
+exit=0
+
+VARIANT B3.01 5O1-115200 top=core a=0 b=0 c=0 cfg=8 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2974280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O1-115200 +a=0 +b=0 +c=0 +cfg=8 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=2974280
+OBS TX_DONE expected_end_ns=70500.000 last_busy_ns=70460.000 first_done_ns=70540.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 5O1-115200 checks=260 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 70601000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-2400 top=core a=0 b=0 c=0 cfg=12 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=153206120
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-2400 +a=0 +b=0 +c=0 +cfg=12 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=153206120
+OBS TX_DONE expected_end_ns=3776700.000 last_busy_ns=3776660.000 first_done_ns=3776740.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 5O2-2400 checks=10206 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3776801000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-4800 top=core a=0 b=0 c=0 cfg=12 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=76665720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-4800 +a=0 +b=0 +c=0 +cfg=12 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=76665720
+OBS TX_DONE expected_end_ns=1888420.000 last_busy_ns=1888380.000 first_done_ns=1888460.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 5O2-4800 checks=5127 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1888521000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-9600 top=core a=0 b=0 c=0 cfg=12 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=38402840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-9600 +a=0 +b=0 +c=0 +cfg=12 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=38402840
+OBS TX_DONE expected_end_ns=944460.000 last_busy_ns=944420.000 first_done_ns=944500.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 5O2-9600 checks=2589 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 944561000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-19200 top=core a=0 b=0 c=0 cfg=12 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=19271440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-19200 +a=0 +b=0 +c=0 +cfg=12 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=19271440
+OBS TX_DONE expected_end_ns=472500.000 last_busy_ns=472500.000 first_done_ns=472580.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 5O2-19200 checks=1320 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 472641000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-38400 top=core a=0 b=0 c=0 cfg=12 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=9705720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-38400 +a=0 +b=0 +c=0 +cfg=12 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=9705720
+OBS TX_DONE expected_end_ns=236500.000 last_busy_ns=236460.000 first_done_ns=236540.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 5O2-38400 checks=684 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 236601000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-57600 top=core a=0 b=0 c=0 cfg=12 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=6517160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-57600 +a=0 +b=0 +c=0 +cfg=12 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=6517160
+OBS TX_DONE expected_end_ns=157860.000 last_busy_ns=157860.000 first_done_ns=157940.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 5O2-57600 checks=474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 158001000 (1ps)
+exit=0
+
+VARIANT B3.01 5O2-115200 top=core a=0 b=0 c=0 cfg=12 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3328560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5O2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5O2-115200 +a=0 +b=0 +c=0 +cfg=12 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3328560
+OBS TX_DONE expected_end_ns=79180.000 last_busy_ns=79140.000 first_done_ns=79220.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 5O2-115200 checks=261 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 79281000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-2400 top=core a=0 b=0 c=0 cfg=24 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=136198760
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-2400 +a=0 +b=0 +c=0 +cfg=24 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=136198760
+OBS TX_DONE expected_end_ns=3360020.000 last_busy_ns=3359980.000 first_done_ns=3360060.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=6
+RESULT B3.01 5E1-2400 checks=10205 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3360121000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-4800 top=core a=0 b=0 c=0 cfg=24 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=68162840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-4800 +a=0 +b=0 +c=0 +cfg=24 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=68162840
+OBS TX_DONE expected_end_ns=1680100.000 last_busy_ns=1680060.000 first_done_ns=1680140.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=6
+RESULT B3.01 5E1-4800 checks=5126 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1680201000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-9600 top=core a=0 b=0 c=0 cfg=24 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=34151440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-9600 +a=0 +b=0 +c=0 +cfg=24 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=34151440
+OBS TX_DONE expected_end_ns=840300.000 last_busy_ns=840260.000 first_done_ns=840340.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=6
+RESULT B3.01 5E1-9600 checks=2588 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 840401000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-19200 top=core a=0 b=0 c=0 cfg=24 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=17145720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-19200 +a=0 +b=0 +c=0 +cfg=24 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=17145720
+OBS TX_DONE expected_end_ns=420420.000 last_busy_ns=420420.000 first_done_ns=420500.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=6
+RESULT B3.01 5E1-19200 checks=1319 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 420561000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-38400 top=core a=0 b=0 c=0 cfg=24 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=8642840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-38400 +a=0 +b=0 +c=0 +cfg=24 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=8642840
+OBS TX_DONE expected_end_ns=210460.000 last_busy_ns=210420.000 first_done_ns=210500.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=6
+RESULT B3.01 5E1-38400 checks=683 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 210561000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-57600 top=core a=0 b=0 c=0 cfg=24 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=5808560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-57600 +a=0 +b=0 +c=0 +cfg=24 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=5808560
+OBS TX_DONE expected_end_ns=140500.000 last_busy_ns=140500.000 first_done_ns=140580.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=6
+RESULT B3.01 5E1-57600 checks=473 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 140641000 (1ps)
+exit=0
+
+VARIANT B3.01 5E1-115200 top=core a=0 b=0 c=0 cfg=24 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2974280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E1-115200 +a=0 +b=0 +c=0 +cfg=24 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=2974280
+OBS TX_DONE expected_end_ns=70500.000 last_busy_ns=70460.000 first_done_ns=70540.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=6
+RESULT B3.01 5E1-115200 checks=260 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 70601000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-2400 top=core a=0 b=0 c=0 cfg=28 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=153206120
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-2400 +a=0 +b=0 +c=0 +cfg=28 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=153206120
+OBS TX_DONE expected_end_ns=3776700.000 last_busy_ns=3776660.000 first_done_ns=3776740.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=6
+RESULT B3.01 5E2-2400 checks=10206 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3776801000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-4800 top=core a=0 b=0 c=0 cfg=28 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=76665720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-4800 +a=0 +b=0 +c=0 +cfg=28 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=76665720
+OBS TX_DONE expected_end_ns=1888420.000 last_busy_ns=1888380.000 first_done_ns=1888460.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=6
+RESULT B3.01 5E2-4800 checks=5127 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1888521000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-9600 top=core a=0 b=0 c=0 cfg=28 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=38402840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-9600 +a=0 +b=0 +c=0 +cfg=28 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=38402840
+OBS TX_DONE expected_end_ns=944460.000 last_busy_ns=944420.000 first_done_ns=944500.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=6
+RESULT B3.01 5E2-9600 checks=2589 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 944561000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-19200 top=core a=0 b=0 c=0 cfg=28 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=19271440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-19200 +a=0 +b=0 +c=0 +cfg=28 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=19271440
+OBS TX_DONE expected_end_ns=472500.000 last_busy_ns=472500.000 first_done_ns=472580.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=6
+RESULT B3.01 5E2-19200 checks=1320 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 472641000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-38400 top=core a=0 b=0 c=0 cfg=28 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=9705720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-38400 +a=0 +b=0 +c=0 +cfg=28 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=9705720
+OBS TX_DONE expected_end_ns=236500.000 last_busy_ns=236460.000 first_done_ns=236540.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=6
+RESULT B3.01 5E2-38400 checks=684 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 236601000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-57600 top=core a=0 b=0 c=0 cfg=28 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=6517160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-57600 +a=0 +b=0 +c=0 +cfg=28 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=6517160
+OBS TX_DONE expected_end_ns=157860.000 last_busy_ns=157860.000 first_done_ns=157940.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=6
+RESULT B3.01 5E2-57600 checks=474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 158001000 (1ps)
+exit=0
+
+VARIANT B3.01 5E2-115200 top=core a=0 b=0 c=0 cfg=28 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3328560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 5E2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=5E2-115200 +a=0 +b=0 +c=0 +cfg=28 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3328560
+OBS TX_DONE expected_end_ns=79180.000 last_busy_ns=79140.000 first_done_ns=79220.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=6
+RESULT B3.01 5E2-115200 checks=261 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 79281000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-2400 top=core a=0 b=0 c=0 cfg=1 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=136198760
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-2400 +a=0 +b=0 +c=0 +cfg=1 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=136198760
+OBS TX_DONE expected_end_ns=3360020.000 last_busy_ns=3359980.000 first_done_ns=3360060.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 6N1-2400 checks=10206 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3360121000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-4800 top=core a=0 b=0 c=0 cfg=1 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=68162840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-4800 +a=0 +b=0 +c=0 +cfg=1 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=68162840
+OBS TX_DONE expected_end_ns=1680100.000 last_busy_ns=1680060.000 first_done_ns=1680140.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 6N1-4800 checks=5127 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1680201000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-9600 top=core a=0 b=0 c=0 cfg=1 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=34151440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-9600 +a=0 +b=0 +c=0 +cfg=1 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=34151440
+OBS TX_DONE expected_end_ns=840300.000 last_busy_ns=840260.000 first_done_ns=840340.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 6N1-9600 checks=2589 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 840401000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-19200 top=core a=0 b=0 c=0 cfg=1 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=17145720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-19200 +a=0 +b=0 +c=0 +cfg=1 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=17145720
+OBS TX_DONE expected_end_ns=420420.000 last_busy_ns=420420.000 first_done_ns=420500.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 6N1-19200 checks=1320 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 420561000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-38400 top=core a=0 b=0 c=0 cfg=1 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=8642840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-38400 +a=0 +b=0 +c=0 +cfg=1 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=8642840
+OBS TX_DONE expected_end_ns=210460.000 last_busy_ns=210420.000 first_done_ns=210500.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 6N1-38400 checks=684 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 210561000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-57600 top=core a=0 b=0 c=0 cfg=1 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=5808560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-57600 +a=0 +b=0 +c=0 +cfg=1 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=5808560
+OBS TX_DONE expected_end_ns=140500.000 last_busy_ns=140500.000 first_done_ns=140580.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 6N1-57600 checks=474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 140641000 (1ps)
+exit=0
+
+VARIANT B3.01 6N1-115200 top=core a=0 b=0 c=0 cfg=1 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2974280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N1-115200 +a=0 +b=0 +c=0 +cfg=1 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=2974280
+OBS TX_DONE expected_end_ns=70500.000 last_busy_ns=70460.000 first_done_ns=70540.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 6N1-115200 checks=261 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 70601000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-2400 top=core a=0 b=0 c=0 cfg=5 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=153206120
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-2400 +a=0 +b=0 +c=0 +cfg=5 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=153206120
+OBS TX_DONE expected_end_ns=3776700.000 last_busy_ns=3776660.000 first_done_ns=3776740.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 6N2-2400 checks=10207 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3776801000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-4800 top=core a=0 b=0 c=0 cfg=5 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=76665720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-4800 +a=0 +b=0 +c=0 +cfg=5 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=76665720
+OBS TX_DONE expected_end_ns=1888420.000 last_busy_ns=1888380.000 first_done_ns=1888460.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 6N2-4800 checks=5128 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1888521000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-9600 top=core a=0 b=0 c=0 cfg=5 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=38402840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-9600 +a=0 +b=0 +c=0 +cfg=5 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=38402840
+OBS TX_DONE expected_end_ns=944460.000 last_busy_ns=944420.000 first_done_ns=944500.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 6N2-9600 checks=2590 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 944561000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-19200 top=core a=0 b=0 c=0 cfg=5 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=19271440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-19200 +a=0 +b=0 +c=0 +cfg=5 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=19271440
+OBS TX_DONE expected_end_ns=472500.000 last_busy_ns=472500.000 first_done_ns=472580.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 6N2-19200 checks=1321 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 472641000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-38400 top=core a=0 b=0 c=0 cfg=5 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=9705720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-38400 +a=0 +b=0 +c=0 +cfg=5 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=9705720
+OBS TX_DONE expected_end_ns=236500.000 last_busy_ns=236460.000 first_done_ns=236540.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 6N2-38400 checks=685 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 236601000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-57600 top=core a=0 b=0 c=0 cfg=5 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=6517160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-57600 +a=0 +b=0 +c=0 +cfg=5 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=6517160
+OBS TX_DONE expected_end_ns=157860.000 last_busy_ns=157860.000 first_done_ns=157940.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 6N2-57600 checks=475 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 158001000 (1ps)
+exit=0
+
+VARIANT B3.01 6N2-115200 top=core a=0 b=0 c=0 cfg=5 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3328560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6N2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6N2-115200 +a=0 +b=0 +c=0 +cfg=5 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3328560
+OBS TX_DONE expected_end_ns=79180.000 last_busy_ns=79140.000 first_done_ns=79220.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 6N2-115200 checks=262 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 79281000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-2400 top=core a=0 b=0 c=0 cfg=9 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=153206120
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-2400 +a=0 +b=0 +c=0 +cfg=9 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=153206120
+OBS TX_DONE expected_end_ns=3776700.000 last_busy_ns=3776660.000 first_done_ns=3776740.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 6O1-2400 checks=10207 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3776801000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-4800 top=core a=0 b=0 c=0 cfg=9 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=76665720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-4800 +a=0 +b=0 +c=0 +cfg=9 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=76665720
+OBS TX_DONE expected_end_ns=1888420.000 last_busy_ns=1888380.000 first_done_ns=1888460.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 6O1-4800 checks=5128 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1888521000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-9600 top=core a=0 b=0 c=0 cfg=9 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=38402840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-9600 +a=0 +b=0 +c=0 +cfg=9 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=38402840
+OBS TX_DONE expected_end_ns=944460.000 last_busy_ns=944420.000 first_done_ns=944500.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 6O1-9600 checks=2590 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 944561000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-19200 top=core a=0 b=0 c=0 cfg=9 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=19271440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-19200 +a=0 +b=0 +c=0 +cfg=9 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=19271440
+OBS TX_DONE expected_end_ns=472500.000 last_busy_ns=472500.000 first_done_ns=472580.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 6O1-19200 checks=1321 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 472641000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-38400 top=core a=0 b=0 c=0 cfg=9 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=9705720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-38400 +a=0 +b=0 +c=0 +cfg=9 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=9705720
+OBS TX_DONE expected_end_ns=236500.000 last_busy_ns=236460.000 first_done_ns=236540.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 6O1-38400 checks=685 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 236601000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-57600 top=core a=0 b=0 c=0 cfg=9 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=6517160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-57600 +a=0 +b=0 +c=0 +cfg=9 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=6517160
+OBS TX_DONE expected_end_ns=157860.000 last_busy_ns=157860.000 first_done_ns=157940.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 6O1-57600 checks=475 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 158001000 (1ps)
+exit=0
+
+VARIANT B3.01 6O1-115200 top=core a=0 b=0 c=0 cfg=9 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3328560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O1-115200 +a=0 +b=0 +c=0 +cfg=9 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3328560
+OBS TX_DONE expected_end_ns=79180.000 last_busy_ns=79140.000 first_done_ns=79220.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 6O1-115200 checks=262 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 79281000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-2400 top=core a=0 b=0 c=0 cfg=13 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=170213480
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-2400 +a=0 +b=0 +c=0 +cfg=13 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=170213480
+OBS TX_DONE expected_end_ns=4193380.000 last_busy_ns=4193340.000 first_done_ns=4193420.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 6O2-2400 checks=10208 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4193481000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-4800 top=core a=0 b=0 c=0 cfg=13 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=85168560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-4800 +a=0 +b=0 +c=0 +cfg=13 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=85168560
+OBS TX_DONE expected_end_ns=2096740.000 last_busy_ns=2096700.000 first_done_ns=2096780.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 6O2-4800 checks=5129 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2096841000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-9600 top=core a=0 b=0 c=0 cfg=13 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=42654280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-9600 +a=0 +b=0 +c=0 +cfg=13 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=42654280
+OBS TX_DONE expected_end_ns=1048620.000 last_busy_ns=1048580.000 first_done_ns=1048660.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 6O2-9600 checks=2591 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1048721000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-19200 top=core a=0 b=0 c=0 cfg=13 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=21397160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-19200 +a=0 +b=0 +c=0 +cfg=13 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=21397160
+OBS TX_DONE expected_end_ns=524580.000 last_busy_ns=524580.000 first_done_ns=524660.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 6O2-19200 checks=1322 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 524721000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-38400 top=core a=0 b=0 c=0 cfg=13 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=10768560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-38400 +a=0 +b=0 +c=0 +cfg=13 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=10768560
+OBS TX_DONE expected_end_ns=262540.000 last_busy_ns=262500.000 first_done_ns=262580.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 6O2-38400 checks=686 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 262641000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-57600 top=core a=0 b=0 c=0 cfg=13 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7225720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-57600 +a=0 +b=0 +c=0 +cfg=13 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7225720
+OBS TX_DONE expected_end_ns=175220.000 last_busy_ns=175220.000 first_done_ns=175300.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 6O2-57600 checks=476 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175361000 (1ps)
+exit=0
+
+VARIANT B3.01 6O2-115200 top=core a=0 b=0 c=0 cfg=13 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6O2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6O2-115200 +a=0 +b=0 +c=0 +cfg=13 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=87860.000 last_busy_ns=87820.000 first_done_ns=87900.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 6O2-115200 checks=263 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87961000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-2400 top=core a=0 b=0 c=0 cfg=25 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=153206120
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-2400 +a=0 +b=0 +c=0 +cfg=25 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=153206120
+OBS TX_DONE expected_end_ns=3776700.000 last_busy_ns=3776660.000 first_done_ns=3776740.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 6E1-2400 checks=10207 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3776801000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-4800 top=core a=0 b=0 c=0 cfg=25 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=76665720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-4800 +a=0 +b=0 +c=0 +cfg=25 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=76665720
+OBS TX_DONE expected_end_ns=1888420.000 last_busy_ns=1888380.000 first_done_ns=1888460.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 6E1-4800 checks=5128 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1888521000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-9600 top=core a=0 b=0 c=0 cfg=25 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=38402840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-9600 +a=0 +b=0 +c=0 +cfg=25 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=38402840
+OBS TX_DONE expected_end_ns=944460.000 last_busy_ns=944420.000 first_done_ns=944500.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 6E1-9600 checks=2590 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 944561000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-19200 top=core a=0 b=0 c=0 cfg=25 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=19271440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-19200 +a=0 +b=0 +c=0 +cfg=25 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=19271440
+OBS TX_DONE expected_end_ns=472500.000 last_busy_ns=472500.000 first_done_ns=472580.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 6E1-19200 checks=1321 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 472641000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-38400 top=core a=0 b=0 c=0 cfg=25 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=9705720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-38400 +a=0 +b=0 +c=0 +cfg=25 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=9705720
+OBS TX_DONE expected_end_ns=236500.000 last_busy_ns=236460.000 first_done_ns=236540.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 6E1-38400 checks=685 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 236601000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-57600 top=core a=0 b=0 c=0 cfg=25 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=6517160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-57600 +a=0 +b=0 +c=0 +cfg=25 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=6517160
+OBS TX_DONE expected_end_ns=157860.000 last_busy_ns=157860.000 first_done_ns=157940.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 6E1-57600 checks=475 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 158001000 (1ps)
+exit=0
+
+VARIANT B3.01 6E1-115200 top=core a=0 b=0 c=0 cfg=25 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3328560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E1-115200 +a=0 +b=0 +c=0 +cfg=25 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3328560
+OBS TX_DONE expected_end_ns=79180.000 last_busy_ns=79140.000 first_done_ns=79220.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 6E1-115200 checks=262 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 79281000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-2400 top=core a=0 b=0 c=0 cfg=29 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=170213480
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-2400 +a=0 +b=0 +c=0 +cfg=29 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=170213480
+OBS TX_DONE expected_end_ns=4193380.000 last_busy_ns=4193340.000 first_done_ns=4193420.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 6E2-2400 checks=10208 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4193481000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-4800 top=core a=0 b=0 c=0 cfg=29 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=85168560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-4800 +a=0 +b=0 +c=0 +cfg=29 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=85168560
+OBS TX_DONE expected_end_ns=2096740.000 last_busy_ns=2096700.000 first_done_ns=2096780.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 6E2-4800 checks=5129 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2096841000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-9600 top=core a=0 b=0 c=0 cfg=29 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=42654280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-9600 +a=0 +b=0 +c=0 +cfg=29 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=42654280
+OBS TX_DONE expected_end_ns=1048620.000 last_busy_ns=1048580.000 first_done_ns=1048660.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 6E2-9600 checks=2591 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1048721000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-19200 top=core a=0 b=0 c=0 cfg=29 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=21397160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-19200 +a=0 +b=0 +c=0 +cfg=29 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=21397160
+OBS TX_DONE expected_end_ns=524580.000 last_busy_ns=524580.000 first_done_ns=524660.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 6E2-19200 checks=1322 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 524721000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-38400 top=core a=0 b=0 c=0 cfg=29 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=10768560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-38400 +a=0 +b=0 +c=0 +cfg=29 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=10768560
+OBS TX_DONE expected_end_ns=262540.000 last_busy_ns=262500.000 first_done_ns=262580.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 6E2-38400 checks=686 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 262641000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-57600 top=core a=0 b=0 c=0 cfg=29 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7225720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-57600 +a=0 +b=0 +c=0 +cfg=29 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7225720
+OBS TX_DONE expected_end_ns=175220.000 last_busy_ns=175220.000 first_done_ns=175300.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 6E2-57600 checks=476 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175361000 (1ps)
+exit=0
+
+VARIANT B3.01 6E2-115200 top=core a=0 b=0 c=0 cfg=29 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 6E2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=6E2-115200 +a=0 +b=0 +c=0 +cfg=29 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=87860.000 last_busy_ns=87820.000 first_done_ns=87900.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 6E2-115200 checks=263 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87961000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-2400 top=core a=0 b=0 c=0 cfg=2 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=153206120
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-2400 +a=0 +b=0 +c=0 +cfg=2 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=153206120
+OBS TX_DONE expected_end_ns=3776700.000 last_busy_ns=3776660.000 first_done_ns=3776740.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 7N1-2400 checks=10208 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3776801000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-4800 top=core a=0 b=0 c=0 cfg=2 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=76665720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-4800 +a=0 +b=0 +c=0 +cfg=2 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=76665720
+OBS TX_DONE expected_end_ns=1888420.000 last_busy_ns=1888380.000 first_done_ns=1888460.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 7N1-4800 checks=5129 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1888521000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-9600 top=core a=0 b=0 c=0 cfg=2 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=38402840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-9600 +a=0 +b=0 +c=0 +cfg=2 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=38402840
+OBS TX_DONE expected_end_ns=944460.000 last_busy_ns=944420.000 first_done_ns=944500.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 7N1-9600 checks=2591 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 944561000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-19200 top=core a=0 b=0 c=0 cfg=2 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=19271440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-19200 +a=0 +b=0 +c=0 +cfg=2 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=19271440
+OBS TX_DONE expected_end_ns=472500.000 last_busy_ns=472500.000 first_done_ns=472580.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 7N1-19200 checks=1322 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 472641000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-38400 top=core a=0 b=0 c=0 cfg=2 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=9705720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-38400 +a=0 +b=0 +c=0 +cfg=2 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=9705720
+OBS TX_DONE expected_end_ns=236500.000 last_busy_ns=236460.000 first_done_ns=236540.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 7N1-38400 checks=686 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 236601000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-57600 top=core a=0 b=0 c=0 cfg=2 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=6517160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-57600 +a=0 +b=0 +c=0 +cfg=2 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=6517160
+OBS TX_DONE expected_end_ns=157860.000 last_busy_ns=157860.000 first_done_ns=157940.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 7N1-57600 checks=476 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 158001000 (1ps)
+exit=0
+
+VARIANT B3.01 7N1-115200 top=core a=0 b=0 c=0 cfg=2 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3328560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N1-115200 +a=0 +b=0 +c=0 +cfg=2 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3328560
+OBS TX_DONE expected_end_ns=79180.000 last_busy_ns=79140.000 first_done_ns=79220.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 7N1-115200 checks=263 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 79281000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-2400 top=core a=0 b=0 c=0 cfg=6 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=170213480
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-2400 +a=0 +b=0 +c=0 +cfg=6 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=170213480
+OBS TX_DONE expected_end_ns=4193380.000 last_busy_ns=4193340.000 first_done_ns=4193420.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 7N2-2400 checks=10209 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4193481000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-4800 top=core a=0 b=0 c=0 cfg=6 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=85168560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-4800 +a=0 +b=0 +c=0 +cfg=6 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=85168560
+OBS TX_DONE expected_end_ns=2096740.000 last_busy_ns=2096700.000 first_done_ns=2096780.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 7N2-4800 checks=5130 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2096841000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-9600 top=core a=0 b=0 c=0 cfg=6 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=42654280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-9600 +a=0 +b=0 +c=0 +cfg=6 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=42654280
+OBS TX_DONE expected_end_ns=1048620.000 last_busy_ns=1048580.000 first_done_ns=1048660.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 7N2-9600 checks=2592 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1048721000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-19200 top=core a=0 b=0 c=0 cfg=6 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=21397160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-19200 +a=0 +b=0 +c=0 +cfg=6 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=21397160
+OBS TX_DONE expected_end_ns=524580.000 last_busy_ns=524580.000 first_done_ns=524660.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 7N2-19200 checks=1323 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 524721000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-38400 top=core a=0 b=0 c=0 cfg=6 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=10768560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-38400 +a=0 +b=0 +c=0 +cfg=6 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=10768560
+OBS TX_DONE expected_end_ns=262540.000 last_busy_ns=262500.000 first_done_ns=262580.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 7N2-38400 checks=687 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 262641000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-57600 top=core a=0 b=0 c=0 cfg=6 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7225720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-57600 +a=0 +b=0 +c=0 +cfg=6 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7225720
+OBS TX_DONE expected_end_ns=175220.000 last_busy_ns=175220.000 first_done_ns=175300.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 7N2-57600 checks=477 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175361000 (1ps)
+exit=0
+
+VARIANT B3.01 7N2-115200 top=core a=0 b=0 c=0 cfg=6 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7N2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7N2-115200 +a=0 +b=0 +c=0 +cfg=6 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=87860.000 last_busy_ns=87820.000 first_done_ns=87900.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 7N2-115200 checks=264 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87961000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-2400 top=core a=0 b=0 c=0 cfg=10 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=170213480
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-2400 +a=0 +b=0 +c=0 +cfg=10 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=170213480
+OBS TX_DONE expected_end_ns=4193380.000 last_busy_ns=4193340.000 first_done_ns=4193420.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 7O1-2400 checks=10209 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4193481000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-4800 top=core a=0 b=0 c=0 cfg=10 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=85168560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-4800 +a=0 +b=0 +c=0 +cfg=10 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=85168560
+OBS TX_DONE expected_end_ns=2096740.000 last_busy_ns=2096700.000 first_done_ns=2096780.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 7O1-4800 checks=5130 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2096841000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-9600 top=core a=0 b=0 c=0 cfg=10 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=42654280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-9600 +a=0 +b=0 +c=0 +cfg=10 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=42654280
+OBS TX_DONE expected_end_ns=1048620.000 last_busy_ns=1048580.000 first_done_ns=1048660.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 7O1-9600 checks=2592 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1048721000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-19200 top=core a=0 b=0 c=0 cfg=10 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=21397160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-19200 +a=0 +b=0 +c=0 +cfg=10 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=21397160
+OBS TX_DONE expected_end_ns=524580.000 last_busy_ns=524580.000 first_done_ns=524660.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 7O1-19200 checks=1323 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 524721000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-38400 top=core a=0 b=0 c=0 cfg=10 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=10768560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-38400 +a=0 +b=0 +c=0 +cfg=10 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=10768560
+OBS TX_DONE expected_end_ns=262540.000 last_busy_ns=262500.000 first_done_ns=262580.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 7O1-38400 checks=687 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 262641000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-57600 top=core a=0 b=0 c=0 cfg=10 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7225720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-57600 +a=0 +b=0 +c=0 +cfg=10 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7225720
+OBS TX_DONE expected_end_ns=175220.000 last_busy_ns=175220.000 first_done_ns=175300.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 7O1-57600 checks=477 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175361000 (1ps)
+exit=0
+
+VARIANT B3.01 7O1-115200 top=core a=0 b=0 c=0 cfg=10 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O1-115200 +a=0 +b=0 +c=0 +cfg=10 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=87860.000 last_busy_ns=87820.000 first_done_ns=87900.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 7O1-115200 checks=264 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87961000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-2400 top=core a=0 b=0 c=0 cfg=14 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=187220800
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-2400 +a=0 +b=0 +c=0 +cfg=14 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=187220800
+OBS TX_DONE expected_end_ns=4610060.000 last_busy_ns=4610020.000 first_done_ns=4610100.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=8
+RESULT B3.01 7O2-2400 checks=10210 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4610161000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-4800 top=core a=0 b=0 c=0 cfg=14 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=93671440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-4800 +a=0 +b=0 +c=0 +cfg=14 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=93671440
+OBS TX_DONE expected_end_ns=2305060.000 last_busy_ns=2305020.000 first_done_ns=2305100.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=8
+RESULT B3.01 7O2-4800 checks=5131 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2305161000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-9600 top=core a=0 b=0 c=0 cfg=14 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=46905720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-9600 +a=0 +b=0 +c=0 +cfg=14 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=46905720
+OBS TX_DONE expected_end_ns=1152780.000 last_busy_ns=1152740.000 first_done_ns=1152820.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=8
+RESULT B3.01 7O2-9600 checks=2593 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1152881000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-19200 top=core a=0 b=0 c=0 cfg=14 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=23522840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-19200 +a=0 +b=0 +c=0 +cfg=14 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=23522840
+OBS TX_DONE expected_end_ns=576660.000 last_busy_ns=576660.000 first_done_ns=576740.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=8
+RESULT B3.01 7O2-19200 checks=1324 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 576801000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-38400 top=core a=0 b=0 c=0 cfg=14 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=11831440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-38400 +a=0 +b=0 +c=0 +cfg=14 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=11831440
+OBS TX_DONE expected_end_ns=288580.000 last_busy_ns=288540.000 first_done_ns=288620.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=8
+RESULT B3.01 7O2-38400 checks=688 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 288681000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-57600 top=core a=0 b=0 c=0 cfg=14 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7934280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-57600 +a=0 +b=0 +c=0 +cfg=14 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7934280
+OBS TX_DONE expected_end_ns=192580.000 last_busy_ns=192580.000 first_done_ns=192660.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=8
+RESULT B3.01 7O2-57600 checks=478 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 192721000 (1ps)
+exit=0
+
+VARIANT B3.01 7O2-115200 top=core a=0 b=0 c=0 cfg=14 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7O2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7O2-115200 +a=0 +b=0 +c=0 +cfg=14 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4037160
+OBS TX_DONE expected_end_ns=96540.000 last_busy_ns=96500.000 first_done_ns=96580.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=8
+RESULT B3.01 7O2-115200 checks=265 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 96641000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-2400 top=core a=0 b=0 c=0 cfg=26 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=170213480
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-2400 +a=0 +b=0 +c=0 +cfg=26 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=170213480
+OBS TX_DONE expected_end_ns=4193380.000 last_busy_ns=4193340.000 first_done_ns=4193420.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 7E1-2400 checks=10209 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4193481000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-4800 top=core a=0 b=0 c=0 cfg=26 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=85168560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-4800 +a=0 +b=0 +c=0 +cfg=26 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=85168560
+OBS TX_DONE expected_end_ns=2096740.000 last_busy_ns=2096700.000 first_done_ns=2096780.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 7E1-4800 checks=5130 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2096841000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-9600 top=core a=0 b=0 c=0 cfg=26 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=42654280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-9600 +a=0 +b=0 +c=0 +cfg=26 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=42654280
+OBS TX_DONE expected_end_ns=1048620.000 last_busy_ns=1048580.000 first_done_ns=1048660.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 7E1-9600 checks=2592 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1048721000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-19200 top=core a=0 b=0 c=0 cfg=26 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=21397160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-19200 +a=0 +b=0 +c=0 +cfg=26 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=21397160
+OBS TX_DONE expected_end_ns=524580.000 last_busy_ns=524580.000 first_done_ns=524660.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 7E1-19200 checks=1323 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 524721000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-38400 top=core a=0 b=0 c=0 cfg=26 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=10768560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-38400 +a=0 +b=0 +c=0 +cfg=26 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=10768560
+OBS TX_DONE expected_end_ns=262540.000 last_busy_ns=262500.000 first_done_ns=262580.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 7E1-38400 checks=687 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 262641000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-57600 top=core a=0 b=0 c=0 cfg=26 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7225720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-57600 +a=0 +b=0 +c=0 +cfg=26 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7225720
+OBS TX_DONE expected_end_ns=175220.000 last_busy_ns=175220.000 first_done_ns=175300.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 7E1-57600 checks=477 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175361000 (1ps)
+exit=0
+
+VARIANT B3.01 7E1-115200 top=core a=0 b=0 c=0 cfg=26 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E1-115200 +a=0 +b=0 +c=0 +cfg=26 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=87860.000 last_busy_ns=87820.000 first_done_ns=87900.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 7E1-115200 checks=264 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87961000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-2400 top=core a=0 b=0 c=0 cfg=30 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=187220800
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-2400 +a=0 +b=0 +c=0 +cfg=30 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=187220800
+OBS TX_DONE expected_end_ns=4610060.000 last_busy_ns=4610020.000 first_done_ns=4610100.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 7E2-2400 checks=10210 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4610161000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-4800 top=core a=0 b=0 c=0 cfg=30 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=93671440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-4800 +a=0 +b=0 +c=0 +cfg=30 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=93671440
+OBS TX_DONE expected_end_ns=2305060.000 last_busy_ns=2305020.000 first_done_ns=2305100.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 7E2-4800 checks=5131 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2305161000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-9600 top=core a=0 b=0 c=0 cfg=30 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=46905720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-9600 +a=0 +b=0 +c=0 +cfg=30 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=46905720
+OBS TX_DONE expected_end_ns=1152780.000 last_busy_ns=1152740.000 first_done_ns=1152820.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 7E2-9600 checks=2593 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1152881000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-19200 top=core a=0 b=0 c=0 cfg=30 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=23522840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-19200 +a=0 +b=0 +c=0 +cfg=30 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=23522840
+OBS TX_DONE expected_end_ns=576660.000 last_busy_ns=576660.000 first_done_ns=576740.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 7E2-19200 checks=1324 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 576801000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-38400 top=core a=0 b=0 c=0 cfg=30 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=11831440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-38400 +a=0 +b=0 +c=0 +cfg=30 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=11831440
+OBS TX_DONE expected_end_ns=288580.000 last_busy_ns=288540.000 first_done_ns=288620.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 7E2-38400 checks=688 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 288681000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-57600 top=core a=0 b=0 c=0 cfg=30 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7934280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-57600 +a=0 +b=0 +c=0 +cfg=30 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7934280
+OBS TX_DONE expected_end_ns=192580.000 last_busy_ns=192580.000 first_done_ns=192660.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 7E2-57600 checks=478 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 192721000 (1ps)
+exit=0
+
+VARIANT B3.01 7E2-115200 top=core a=0 b=0 c=0 cfg=30 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 7E2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=7E2-115200 +a=0 +b=0 +c=0 +cfg=30 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4037160
+OBS TX_DONE expected_end_ns=96540.000 last_busy_ns=96500.000 first_done_ns=96580.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 7E2-115200 checks=265 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 96641000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-2400 top=core a=0 b=0 c=0 cfg=3 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=170213480
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-2400 +a=0 +b=0 +c=0 +cfg=3 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=170213480
+OBS TX_DONE expected_end_ns=4193380.000 last_busy_ns=4193340.000 first_done_ns=4193420.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 8N1-2400 checks=10210 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4193481000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-4800 top=core a=0 b=0 c=0 cfg=3 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=85168560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-4800 +a=0 +b=0 +c=0 +cfg=3 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=85168560
+OBS TX_DONE expected_end_ns=2096740.000 last_busy_ns=2096700.000 first_done_ns=2096780.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 8N1-4800 checks=5131 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2096841000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-9600 top=core a=0 b=0 c=0 cfg=3 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=42654280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-9600 +a=0 +b=0 +c=0 +cfg=3 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=42654280
+OBS TX_DONE expected_end_ns=1048620.000 last_busy_ns=1048580.000 first_done_ns=1048660.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 8N1-9600 checks=2593 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1048721000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-19200 top=core a=0 b=0 c=0 cfg=3 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=21397160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-19200 +a=0 +b=0 +c=0 +cfg=3 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=21397160
+OBS TX_DONE expected_end_ns=524580.000 last_busy_ns=524580.000 first_done_ns=524660.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 8N1-19200 checks=1324 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 524721000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-38400 top=core a=0 b=0 c=0 cfg=3 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=10768560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-38400 +a=0 +b=0 +c=0 +cfg=3 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=10768560
+OBS TX_DONE expected_end_ns=262540.000 last_busy_ns=262500.000 first_done_ns=262580.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 8N1-38400 checks=688 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 262641000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-57600 top=core a=0 b=0 c=0 cfg=3 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7225720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-57600 +a=0 +b=0 +c=0 +cfg=3 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7225720
+OBS TX_DONE expected_end_ns=175220.000 last_busy_ns=175220.000 first_done_ns=175300.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 8N1-57600 checks=478 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175361000 (1ps)
+exit=0
+
+VARIANT B3.01 8N1-115200 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N1-115200 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=87860.000 last_busy_ns=87820.000 first_done_ns=87900.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 8N1-115200 checks=265 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87961000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-2400 top=core a=0 b=0 c=0 cfg=7 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=187220800
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-2400 +a=0 +b=0 +c=0 +cfg=7 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=187220800
+OBS TX_DONE expected_end_ns=4610060.000 last_busy_ns=4610020.000 first_done_ns=4610100.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 8N2-2400 checks=10211 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4610161000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-4800 top=core a=0 b=0 c=0 cfg=7 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=93671440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-4800 +a=0 +b=0 +c=0 +cfg=7 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=93671440
+OBS TX_DONE expected_end_ns=2305060.000 last_busy_ns=2305020.000 first_done_ns=2305100.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 8N2-4800 checks=5132 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2305161000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-9600 top=core a=0 b=0 c=0 cfg=7 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=46905720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-9600 +a=0 +b=0 +c=0 +cfg=7 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=46905720
+OBS TX_DONE expected_end_ns=1152780.000 last_busy_ns=1152740.000 first_done_ns=1152820.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 8N2-9600 checks=2594 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1152881000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-19200 top=core a=0 b=0 c=0 cfg=7 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=23522840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-19200 +a=0 +b=0 +c=0 +cfg=7 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=23522840
+OBS TX_DONE expected_end_ns=576660.000 last_busy_ns=576660.000 first_done_ns=576740.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 8N2-19200 checks=1325 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 576801000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-38400 top=core a=0 b=0 c=0 cfg=7 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=11831440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-38400 +a=0 +b=0 +c=0 +cfg=7 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=11831440
+OBS TX_DONE expected_end_ns=288580.000 last_busy_ns=288540.000 first_done_ns=288620.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 8N2-38400 checks=689 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 288681000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-57600 top=core a=0 b=0 c=0 cfg=7 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7934280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-57600 +a=0 +b=0 +c=0 +cfg=7 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7934280
+OBS TX_DONE expected_end_ns=192580.000 last_busy_ns=192580.000 first_done_ns=192660.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 8N2-57600 checks=479 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 192721000 (1ps)
+exit=0
+
+VARIANT B3.01 8N2-115200 top=core a=0 b=0 c=0 cfg=7 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8N2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8N2-115200 +a=0 +b=0 +c=0 +cfg=7 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4037160
+OBS TX_DONE expected_end_ns=96540.000 last_busy_ns=96500.000 first_done_ns=96580.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 8N2-115200 checks=266 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 96641000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-2400 top=core a=0 b=0 c=0 cfg=11 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=187220800
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-2400 +a=0 +b=0 +c=0 +cfg=11 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=187220800
+OBS TX_DONE expected_end_ns=4610060.000 last_busy_ns=4610020.000 first_done_ns=4610100.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 8O1-2400 checks=10211 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4610161000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-4800 top=core a=0 b=0 c=0 cfg=11 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=93671440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-4800 +a=0 +b=0 +c=0 +cfg=11 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=93671440
+OBS TX_DONE expected_end_ns=2305060.000 last_busy_ns=2305020.000 first_done_ns=2305100.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 8O1-4800 checks=5132 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2305161000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-9600 top=core a=0 b=0 c=0 cfg=11 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=46905720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-9600 +a=0 +b=0 +c=0 +cfg=11 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=46905720
+OBS TX_DONE expected_end_ns=1152780.000 last_busy_ns=1152740.000 first_done_ns=1152820.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 8O1-9600 checks=2594 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1152881000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-19200 top=core a=0 b=0 c=0 cfg=11 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=23522840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-19200 +a=0 +b=0 +c=0 +cfg=11 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=23522840
+OBS TX_DONE expected_end_ns=576660.000 last_busy_ns=576660.000 first_done_ns=576740.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 8O1-19200 checks=1325 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 576801000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-38400 top=core a=0 b=0 c=0 cfg=11 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=11831440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-38400 +a=0 +b=0 +c=0 +cfg=11 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=11831440
+OBS TX_DONE expected_end_ns=288580.000 last_busy_ns=288540.000 first_done_ns=288620.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 8O1-38400 checks=689 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 288681000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-57600 top=core a=0 b=0 c=0 cfg=11 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7934280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-57600 +a=0 +b=0 +c=0 +cfg=11 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7934280
+OBS TX_DONE expected_end_ns=192580.000 last_busy_ns=192580.000 first_done_ns=192660.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 8O1-57600 checks=479 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 192721000 (1ps)
+exit=0
+
+VARIANT B3.01 8O1-115200 top=core a=0 b=0 c=0 cfg=11 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O1-115200 +a=0 +b=0 +c=0 +cfg=11 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4037160
+OBS TX_DONE expected_end_ns=96540.000 last_busy_ns=96500.000 first_done_ns=96580.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 8O1-115200 checks=266 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 96641000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-2400 top=core a=0 b=0 c=0 cfg=15 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=204228160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-2400 +a=0 +b=0 +c=0 +cfg=15 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=204228160
+OBS TX_DONE expected_end_ns=5026740.000 last_busy_ns=5026700.000 first_done_ns=5026780.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 8O2-2400 checks=10212 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 5026841000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-4800 top=core a=0 b=0 c=0 cfg=15 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=102174280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-4800 +a=0 +b=0 +c=0 +cfg=15 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=102174280
+OBS TX_DONE expected_end_ns=2513380.000 last_busy_ns=2513340.000 first_done_ns=2513420.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 8O2-4800 checks=5133 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2513481000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-9600 top=core a=0 b=0 c=0 cfg=15 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=51157160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-9600 +a=0 +b=0 +c=0 +cfg=15 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=51157160
+OBS TX_DONE expected_end_ns=1256940.000 last_busy_ns=1256900.000 first_done_ns=1256980.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 8O2-9600 checks=2595 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1257041000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-19200 top=core a=0 b=0 c=0 cfg=15 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=25648560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-19200 +a=0 +b=0 +c=0 +cfg=15 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=25648560
+OBS TX_DONE expected_end_ns=628740.000 last_busy_ns=628740.000 first_done_ns=628820.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 8O2-19200 checks=1326 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 628881000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-38400 top=core a=0 b=0 c=0 cfg=15 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=12894280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-38400 +a=0 +b=0 +c=0 +cfg=15 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=12894280
+OBS TX_DONE expected_end_ns=314620.000 last_busy_ns=314580.000 first_done_ns=314660.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 8O2-38400 checks=690 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 314721000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-57600 top=core a=0 b=0 c=0 cfg=15 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=8642840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-57600 +a=0 +b=0 +c=0 +cfg=15 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=8642840
+OBS TX_DONE expected_end_ns=209940.000 last_busy_ns=209940.000 first_done_ns=210020.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 8O2-57600 checks=480 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 210081000 (1ps)
+exit=0
+
+VARIANT B3.01 8O2-115200 top=core a=0 b=0 c=0 cfg=15 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8O2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8O2-115200 +a=0 +b=0 +c=0 +cfg=15 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4391440
+OBS TX_DONE expected_end_ns=105220.000 last_busy_ns=105180.000 first_done_ns=105260.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 8O2-115200 checks=267 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105321000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-2400 top=core a=0 b=0 c=0 cfg=27 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=187220800
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-2400 +a=0 +b=0 +c=0 +cfg=27 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=187220800
+OBS TX_DONE expected_end_ns=4610060.000 last_busy_ns=4610020.000 first_done_ns=4610100.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 8E1-2400 checks=10211 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4610161000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-4800 top=core a=0 b=0 c=0 cfg=27 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=93671440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-4800 +a=0 +b=0 +c=0 +cfg=27 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=93671440
+OBS TX_DONE expected_end_ns=2305060.000 last_busy_ns=2305020.000 first_done_ns=2305100.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 8E1-4800 checks=5132 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2305161000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-9600 top=core a=0 b=0 c=0 cfg=27 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=46905720
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-9600 +a=0 +b=0 +c=0 +cfg=27 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=46905720
+OBS TX_DONE expected_end_ns=1152780.000 last_busy_ns=1152740.000 first_done_ns=1152820.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 8E1-9600 checks=2594 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1152881000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-19200 top=core a=0 b=0 c=0 cfg=27 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=23522840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-19200 +a=0 +b=0 +c=0 +cfg=27 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=23522840
+OBS TX_DONE expected_end_ns=576660.000 last_busy_ns=576660.000 first_done_ns=576740.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 8E1-19200 checks=1325 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 576801000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-38400 top=core a=0 b=0 c=0 cfg=27 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=11831440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-38400 +a=0 +b=0 +c=0 +cfg=27 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=11831440
+OBS TX_DONE expected_end_ns=288580.000 last_busy_ns=288540.000 first_done_ns=288620.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 8E1-38400 checks=689 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 288681000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-57600 top=core a=0 b=0 c=0 cfg=27 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=7934280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-57600 +a=0 +b=0 +c=0 +cfg=27 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=7934280
+OBS TX_DONE expected_end_ns=192580.000 last_busy_ns=192580.000 first_done_ns=192660.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 8E1-57600 checks=479 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 192721000 (1ps)
+exit=0
+
+VARIANT B3.01 8E1-115200 top=core a=0 b=0 c=0 cfg=27 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E1-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E1-115200 +a=0 +b=0 +c=0 +cfg=27 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4037160
+OBS TX_DONE expected_end_ns=96540.000 last_busy_ns=96500.000 first_done_ns=96580.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 8E1-115200 checks=266 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 96641000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-2400 top=core a=0 b=0 c=0 cfg=31 code=4747 rate=2400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=204228160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-2400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-2400 +a=0 +b=0 +c=0 +cfg=31 +code=4747 +rate=2400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=204228160
+OBS TX_DONE expected_end_ns=5026740.000 last_busy_ns=5026700.000 first_done_ns=5026780.000
+OBS TX_BAUD clocks=10417.000 nominal=2400 measured_rate=2399.923 measured_edges=10
+RESULT B3.01 8E2-2400 checks=10212 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 5026841000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-4800 top=core a=0 b=0 c=0 cfg=31 code=33093 rate=4800 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=102174280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-4800
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-4800 +a=0 +b=0 +c=0 +cfg=31 +code=33093 +rate=4800 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=102174280
+OBS TX_DONE expected_end_ns=2513380.000 last_busy_ns=2513340.000 first_done_ns=2513420.000
+OBS TX_BAUD clocks=5208.000 nominal=4800 measured_rate=4800.307 measured_edges=10
+RESULT B3.01 8E2-4800 checks=5133 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2513481000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-9600 top=core a=0 b=0 c=0 cfg=31 code=49314 rate=9600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=51157160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-9600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-9600 +a=0 +b=0 +c=0 +cfg=31 +code=49314 +rate=9600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=51157160
+OBS TX_DONE expected_end_ns=1256940.000 last_busy_ns=1256900.000 first_done_ns=1256980.000
+OBS TX_BAUD clocks=2604.000 nominal=9600 measured_rate=9600.614 measured_edges=10
+RESULT B3.01 8E2-9600 checks=2595 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1257041000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-19200 top=core a=0 b=0 c=0 cfg=31 code=24657 rate=19200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=25648560
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-19200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-19200 +a=0 +b=0 +c=0 +cfg=31 +code=24657 +rate=19200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=25648560
+OBS TX_DONE expected_end_ns=628740.000 last_busy_ns=628740.000 first_done_ns=628820.000
+OBS TX_BAUD clocks=1302.000 nominal=19200 measured_rate=19201.229 measured_edges=10
+RESULT B3.01 8E2-19200 checks=1326 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 628881000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-38400 top=core a=0 b=0 c=0 cfg=31 code=45096 rate=38400 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=12894280
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-38400
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-38400 +a=0 +b=0 +c=0 +cfg=31 +code=45096 +rate=38400 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=12894280
+OBS TX_DONE expected_end_ns=314620.000 last_busy_ns=314580.000 first_done_ns=314660.000
+OBS TX_BAUD clocks=651.000 nominal=38400 measured_rate=38402.458 measured_edges=10
+RESULT B3.01 8E2-38400 checks=690 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 314721000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-57600 top=core a=0 b=0 c=0 cfg=31 code=8219 rate=57600 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=8642840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-57600
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-57600 +a=0 +b=0 +c=0 +cfg=31 +code=8219 +rate=57600 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=8642840
+OBS TX_DONE expected_end_ns=209940.000 last_busy_ns=209940.000 first_done_ns=210020.000
+OBS TX_BAUD clocks=434.000 nominal=57600 measured_rate=57603.687 measured_edges=10
+RESULT B3.01 8E2-57600 checks=480 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 210081000 (1ps)
+exit=0
+
+VARIANT B3.01 8E2-115200 top=core a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B3.01 --tuple 8E2-115200
+$ vvp <LOCAL_PATH> +case=B3.01 +variant=8E2-115200 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=4391440
+OBS TX_DONE expected_end_ns=105220.000 last_busy_ns=105180.000 first_done_ns=105260.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+RESULT B3.01 8E2-115200 checks=267 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105321000 (1ps)
+exit=0

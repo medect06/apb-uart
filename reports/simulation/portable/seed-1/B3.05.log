@@ -1,0 +1,26 @@
+
+VARIANT B3.05 next-frame top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B3.05 --tuple next-frame
+$ vvp <LOCAL_PATH> +case=B3.05 +variant=next-frame +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=105380.000 last_busy_ns=105340.000 first_done_ns=105420.000
+OBS TX_DONE expected_end_ns=192700.000 last_busy_ns=192660.000 first_done_ns=192740.000
+RESULT B3.05 next-frame checks=482 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 192801000 (1ps)
+exit=0
+
+VARIANT B3.05 disable-reenable top=core a=1 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B3.05 --tuple disable-reenable
+$ vvp <LOCAL_PATH> +case=B3.05 +variant=disable-reenable +a=1 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=201380.000 last_busy_ns=201340.000 first_done_ns=201420.000
+OBS TX_DONE expected_end_ns=288740.000 last_busy_ns=288700.000 first_done_ns=288780.000
+RESULT B3.05 disable-reenable checks=496 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 288841000 (1ps)
+exit=0
+
+VARIANT B3.05 cts-release-and-midframe top=core a=2 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B3.05 --tuple cts-release-and-midframe
+$ vvp <LOCAL_PATH> +case=B3.05 +variant=cts-release-and-midframe +a=2 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=218740.000 last_busy_ns=218700.000 first_done_ns=218780.000
+RESULT B3.05 cts-release-and-midframe checks=2384 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 218841000 (1ps)
+exit=0

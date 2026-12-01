@@ -1,11 +1,7 @@
-* text=auto
-*.v text eol=lf
-*.sv text eol=lf
-*.svh text eol=lf
-*.py text eol=lf
-*.tcl text eol=lf
-*.sdc text eol=lf
-*.f text eol=lf
-*.md text eol=lf
-*.json text eol=lf
-*.yml text eol=lf
+# Tool-generated evidence and packaging manifests.
+reports/** linguist-generated=true
+provenance.json linguist-generated=true
+RTL_SHA256SUMS.txt linguist-generated=true
+PUBLISH_FILES.txt linguist-generated=true
+# HDL source lists are not Fortran source code.
+rtl/files.f linguist-detectable=false

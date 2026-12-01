@@ -1,0 +1,42 @@
+
+VARIANT B4.06 8N1-p7 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=7 payload=165 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.06 --tuple 8N1-p7
+$ vvp <LOCAL_PATH> +case=B4.06 +variant=8N1-p7 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=165 +seed=0 +deadline=3682840
+RESULT B4.06 8N1-p7 checks=245 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87281000 (1ps)
+exit=0
+
+VARIANT B4.06 8N1-p31 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=31 payload=165 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.06 --tuple 8N1-p31
+$ vvp <LOCAL_PATH> +case=B4.06 +variant=8N1-p31 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=31 +payload=165 +seed=0 +deadline=3682840
+RESULT B4.06 8N1-p31 checks=242 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87281000 (1ps)
+exit=0
+
+VARIANT B4.06 8N1-p139 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=139 payload=165 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.06 --tuple 8N1-p139
+$ vvp <LOCAL_PATH> +case=B4.06 +variant=8N1-p139 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=139 +payload=165 +seed=0 +deadline=3682840
+RESULT B4.06 8N1-p139 checks=239 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B4.06 8N2-p7 top=core a=0 b=0 c=0 cfg=7 code=36877 rate=115200 delta=0 phase=7 payload=165 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.06 --tuple 8N2-p7
+$ vvp <LOCAL_PATH> +case=B4.06 +variant=8N2-p7 +a=0 +b=0 +c=0 +cfg=7 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=165 +seed=0 +deadline=4037160
+RESULT B4.06 8N2-p7 checks=245 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 95961000 (1ps)
+exit=0
+
+VARIANT B4.06 8N2-p31 top=core a=0 b=0 c=0 cfg=7 code=36877 rate=115200 delta=0 phase=31 payload=165 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.06 --tuple 8N2-p31
+$ vvp <LOCAL_PATH> +case=B4.06 +variant=8N2-p31 +a=0 +b=0 +c=0 +cfg=7 +code=36877 +rate=115200 +delta=0 +phase=31 +payload=165 +seed=0 +deadline=4037160
+RESULT B4.06 8N2-p31 checks=242 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 95961000 (1ps)
+exit=0
+
+VARIANT B4.06 8N2-p139 top=core a=0 b=0 c=0 cfg=7 code=36877 rate=115200 delta=0 phase=139 payload=165 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4037160
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.06 --tuple 8N2-p139
+$ vvp <LOCAL_PATH> +case=B4.06 +variant=8N2-p139 +a=0 +b=0 +c=0 +cfg=7 +code=36877 +rate=115200 +delta=0 +phase=139 +payload=165 +seed=0 +deadline=4037160
+RESULT B4.06 8N2-p139 checks=239 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 96081000 (1ps)
+exit=0

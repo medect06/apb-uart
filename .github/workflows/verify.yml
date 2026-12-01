@@ -1,0 +1,26 @@
+name: Portable RTL verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  boundary:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        seed: [1, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install open-source simulator
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Verify evidence and exact V3 source hashes
+        run: make check
+      - name: Run full internal boundary suite
+        run: make test SEED=${{ matrix.seed }}
+      - name: Upload actual simulation logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: boundary-seed-${{ matrix.seed }}
+          path: verification/boundary/results/

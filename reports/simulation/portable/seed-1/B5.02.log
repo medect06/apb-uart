@@ -1,0 +1,48 @@
+
+VARIANT B5.02 read-offset-240 top=core a=-240 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=True frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B5.02 --tuple read-offset-240
+$ vvp <LOCAL_PATH> +case=B5.02 +variant=read-offset-240 +a=-240 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=3682840
+DIAGNOSTIC RX_READ_OVERLAP source_priority=unconfirmed B_start_ns=192458.000 reference_full_delay_ns=82443.000 read_ACCESS_ns=274660.000 offset_from_reference_ns=-241.000 read=00000035 after_STAT=00000003 after_RXDATA=000000ca
+RESULT B5.02 read-offset-240 checks=53 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 279521000 (1ps)
+exit=0
+
+VARIANT B5.02 read-offset-80 top=core a=-80 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=True frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B5.02 --tuple read-offset-80
+$ vvp <LOCAL_PATH> +case=B5.02 +variant=read-offset-80 +a=-80 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=3682840
+DIAGNOSTIC RX_READ_OVERLAP source_priority=unconfirmed B_start_ns=192458.000 reference_full_delay_ns=82443.000 read_ACCESS_ns=274820.000 offset_from_reference_ns=-81.000 read=00000035 after_STAT=00000003 after_RXDATA=000000ca
+RESULT B5.02 read-offset-80 checks=53 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 279521000 (1ps)
+exit=0
+
+VARIANT B5.02 read-offset+0 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=True frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B5.02 --tuple read-offset+0
+$ vvp <LOCAL_PATH> +case=B5.02 +variant=read-offset+0 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=3682840
+DIAGNOSTIC RX_READ_OVERLAP source_priority=unconfirmed B_start_ns=192458.000 reference_full_delay_ns=82443.000 read_ACCESS_ns=274900.000 offset_from_reference_ns=-1.000 read=00000035 after_STAT=00000003 after_RXDATA=000000ca
+RESULT B5.02 read-offset+0 checks=53 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 279521000 (1ps)
+exit=0
+
+VARIANT B5.02 read-offset+80 top=core a=80 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=True frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B5.02 --tuple read-offset+80
+$ vvp <LOCAL_PATH> +case=B5.02 +variant=read-offset+80 +a=80 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=3682840
+DIAGNOSTIC RX_READ_OVERLAP source_priority=unconfirmed B_start_ns=192458.000 reference_full_delay_ns=82443.000 read_ACCESS_ns=274980.000 offset_from_reference_ns=79.000 read=00000035 after_STAT=00000001 after_RXDATA=00000035
+RESULT B5.02 read-offset+80 checks=53 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 279521000 (1ps)
+exit=0
+
+VARIANT B5.02 read-offset+240 top=core a=240 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=True frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B5.02 --tuple read-offset+240
+$ vvp <LOCAL_PATH> +case=B5.02 +variant=read-offset+240 +a=240 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=3682840
+DIAGNOSTIC RX_READ_OVERLAP source_priority=unconfirmed B_start_ns=192458.000 reference_full_delay_ns=82443.000 read_ACCESS_ns=275140.000 offset_from_reference_ns=239.000 read=00000035 after_STAT=00000001 after_RXDATA=00000035
+RESULT B5.02 read-offset+240 checks=53 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 279521000 (1ps)
+exit=0
+
+VARIANT B5.02 read-offset+400 top=core a=400 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=True frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B5.02 --tuple read-offset+400
+$ vvp <LOCAL_PATH> +case=B5.02 +variant=read-offset+400 +a=400 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=3682840
+DIAGNOSTIC RX_READ_OVERLAP source_priority=unconfirmed B_start_ns=192458.000 reference_full_delay_ns=82443.000 read_ACCESS_ns=275300.000 offset_from_reference_ns=399.000 read=00000035 after_STAT=00000001 after_RXDATA=00000035
+RESULT B5.02 read-offset+400 checks=53 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 279521000 (1ps)
+exit=0

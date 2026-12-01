@@ -1,0 +1,415 @@
+
+VARIANT B6.01 tx-ier0 top=core a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier0
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier0 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105580.000 last_irq_change_ns=43.000
+RESULT B6.01 tx-ier0 checks=535 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105641000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier1 top=core a=0 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier1
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier1 +a=0 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=820.000
+OBS IRQ_STAT TX_DONE last_old_ns=105340.000 first_new_ns=105420.000 irq_change_ns=105420.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105540.000 last_irq_change_ns=105580.000
+RESULT B6.01 tx-ier1 checks=533 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105601000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier2 top=core a=0 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier2
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier2 +a=0 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105580.000 last_irq_change_ns=43.000
+RESULT B6.01 tx-ier2 checks=535 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105641000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier3 top=core a=0 b=3 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier3
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier3 +a=0 +b=3 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=820.000
+OBS IRQ_STAT TX_DONE last_old_ns=105340.000 first_new_ns=105420.000 irq_change_ns=105420.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105540.000 last_irq_change_ns=105580.000
+RESULT B6.01 tx-ier3 checks=533 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105601000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier4 top=core a=0 b=4 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier4
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier4 +a=0 +b=4 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105580.000 last_irq_change_ns=43.000
+RESULT B6.01 tx-ier4 checks=535 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105641000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier5 top=core a=0 b=5 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier5
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier5 +a=0 +b=5 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=820.000
+OBS IRQ_STAT TX_DONE last_old_ns=105340.000 first_new_ns=105420.000 irq_change_ns=105420.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105540.000 last_irq_change_ns=105580.000
+RESULT B6.01 tx-ier5 checks=533 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105601000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier6 top=core a=0 b=6 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier6
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier6 +a=0 +b=6 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105580.000 last_irq_change_ns=43.000
+RESULT B6.01 tx-ier6 checks=535 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105641000 (1ps)
+exit=0
+
+VARIANT B6.01 tx-ier7 top=core a=0 b=7 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple tx-ier7
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=tx-ier7 +a=0 +b=7 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS TX_START_WRITE expected=0 source_ACCESS_ns=780.000 last_irq_change_ns=820.000
+OBS IRQ_STAT TX_DONE last_old_ns=105340.000 first_new_ns=105420.000 irq_change_ns=105420.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105540.000 last_irq_change_ns=105580.000
+RESULT B6.01 tx-ier7 checks=533 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105601000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier0 top=core a=1 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier0
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier0 +a=1 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=43.000
+RESULT B6.01 rx-ier0 checks=347 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier1 top=core a=1 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier1
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier1 +a=1 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 rx-ier1 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier2 top=core a=1 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier2
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier2 +a=1 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 rx-ier2 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier3 top=core a=1 b=3 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier3
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier3 +a=1 +b=3 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 rx-ier3 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier4 top=core a=1 b=4 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier4
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier4 +a=1 +b=4 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=43.000
+RESULT B6.01 rx-ier4 checks=347 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier5 top=core a=1 b=5 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier5
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier5 +a=1 +b=5 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 rx-ier5 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier6 top=core a=1 b=6 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier6
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier6 +a=1 +b=6 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 rx-ier6 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 rx-ier7 top=core a=1 b=7 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple rx-ier7
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=rx-ier7 +a=1 +b=7 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 rx-ier7 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier0 top=core a=2 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier0
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier0 +a=2 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=43.000
+RESULT B6.01 parity-ier0 checks=347 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier1 top=core a=2 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier1
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier1 +a=2 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 parity-ier1 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier2 top=core a=2 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier2
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier2 +a=2 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 parity-ier2 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier3 top=core a=2 b=3 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier3
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier3 +a=2 +b=3 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 parity-ier3 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier4 top=core a=2 b=4 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier4
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier4 +a=2 +b=4 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 parity-ier4 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier5 top=core a=2 b=5 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier5
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier5 +a=2 +b=5 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 parity-ier5 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier6 top=core a=2 b=6 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier6
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier6 +a=2 +b=6 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 parity-ier6 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 parity-ier7 top=core a=2 b=7 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple parity-ier7
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=parity-ier7 +a=2 +b=7 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 parity-ier7 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier0 top=core a=3 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier0
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier0 +a=3 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=43.000
+RESULT B6.01 frame-ier0 checks=347 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier1 top=core a=3 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier1
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier1 +a=3 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 frame-ier1 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier2 top=core a=3 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier2
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier2 +a=3 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 frame-ier2 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier3 top=core a=3 b=3 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier3
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier3 +a=3 +b=3 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 frame-ier3 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier4 top=core a=3 b=4 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier4
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier4 +a=3 +b=4 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 frame-ier4 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier5 top=core a=3 b=5 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier5
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier5 +a=3 +b=5 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 frame-ier5 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier6 top=core a=3 b=6 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier6
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier6 +a=3 +b=6 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=104940.000 last_irq_change_ns=104980.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=104980.000
+RESULT B6.01 frame-ier6 checks=348 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 frame-ier7 top=core a=3 b=7 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple frame-ier7
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=frame-ier7 +a=3 +b=7 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=104940.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=105180.000 last_irq_change_ns=105220.000
+RESULT B6.01 frame-ier7 checks=368 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 105241000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier0 top=core a=4 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier0
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier0 +a=4 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=209100.000 last_irq_change_ns=43.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=43.000
+RESULT B6.01 overrun-ier0 checks=674 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier1 top=core a=4 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier1
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier1 +a=4 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=209100.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209380.000
+RESULT B6.01 overrun-ier1 checks=695 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier2 top=core a=4 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier2
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier2 +a=4 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=209100.000 last_irq_change_ns=209140.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209140.000
+RESULT B6.01 overrun-ier2 checks=675 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier3 top=core a=4 b=3 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier3
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier3 +a=4 +b=3 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=209100.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209380.000
+RESULT B6.01 overrun-ier3 checks=695 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier4 top=core a=4 b=4 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier4
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier4 +a=4 +b=4 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT OVERRUN last_old_ns=204100.000 first_new_ns=204180.000 irq_change_ns=204180.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=209100.000 last_irq_change_ns=209140.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209140.000
+RESULT B6.01 overrun-ier4 checks=675 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier5 top=core a=4 b=5 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier5
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier5 +a=4 +b=5 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=209100.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209380.000
+RESULT B6.01 overrun-ier5 checks=695 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier6 top=core a=4 b=6 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier6
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier6 +a=4 +b=6 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=0 source_ACCESS_ns=540.000 last_irq_change_ns=43.000
+OBS IRQ_STAT RX_DONE_OR_ERROR last_old_ns=99940.000 first_new_ns=100020.000 irq_change_ns=100020.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=0 source_ACCESS_ns=209100.000 last_irq_change_ns=209140.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209140.000
+RESULT B6.01 overrun-ier6 checks=675 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0
+
+VARIANT B6.01 overrun-ier7 top=core a=4 b=7 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B6.01 --tuple overrun-ier7
+$ vvp <LOCAL_PATH> +case=B6.01 +variant=overrun-ier7 +a=4 +b=7 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=4391440
+OBS IRQ_ACCESS IER_IDLE_WRITE expected=1 source_ACCESS_ns=540.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS RXDATA_CLEAR expected=1 source_ACCESS_ns=209100.000 last_irq_change_ns=580.000
+OBS IRQ_ACCESS IER_CLEAR expected=0 source_ACCESS_ns=209340.000 last_irq_change_ns=209380.000
+RESULT B6.01 overrun-ier7 checks=695 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 209401000 (1ps)
+exit=0

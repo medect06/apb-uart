@@ -1,0 +1,35 @@
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -quiet -suppress 2685,2718 -lib work tb_top "+TEST=D-RST" "+SEED=1" -coverage -l transcript -wlf vsim.wlf -do "onfinish stop; run -all; coverage save cov.ucdb; quit -code [exec cat sim.status]" 
+# Start time: 17:58:14 on Dec 01,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-143) Recognized 1 FSM in module "uart_tx(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "uart_rx(fast)".
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# onfinish stop
+#  run -all
+# SEED 1 TEST D-RST
+# PASS D-RST checks=3368 errors=0
+# ** Note: $finish    : <LOCAL_PATH>)
+#    Time: 1780100 ns  Iteration: 3  Instance: /tb_top
+# Break in Task report at <LOCAL_PATH> line 185
+# Stopped at <LOCAL_PATH> line 185
+#  coverage save cov.ucdb
+#  quit -code [exec cat sim.status]
+# End time: 17:58:16 on Dec 01,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

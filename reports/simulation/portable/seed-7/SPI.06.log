@@ -1,0 +1,24 @@
+
+VARIANT SPI.06 Agood-Bbad top=spi a=0 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=17 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.06 --tuple Agood-Bbad
+$ vvp <LOCAL_PATH> +case=SPI.06 +variant=Agood-Bbad +a=0 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=17 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=86 phase_ns=17 MOSI_data=00000004 MISO=00000000000000
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=00000000008300
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.06 Agood-Bbad checks=14 errors=0 last=SPI_OVERRUN_CLEARS
+<LOCAL_PATH> $finish called at 330378000 (1ps)
+exit=0
+
+VARIANT SPI.06 Abad-Bgood top=spi a=1 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=17 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.06 --tuple Abad-Bgood
+$ vvp <LOCAL_PATH> +case=SPI.06 +variant=Abad-Bgood +a=1 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=17 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=86 phase_ns=17 MOSI_data=00000004 MISO=00000000000000
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=0000000000c700
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.06 Abad-Bgood checks=14 errors=0 last=SPI_OVERRUN_CLEARS
+<LOCAL_PATH> $finish called at 330378000 (1ps)
+exit=0

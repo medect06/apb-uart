@@ -1,0 +1,14 @@
+# Changelog
+
+## Portfolio snapshot — 2026-12-02
+
+- Package the exact ten approved V3 RTL sources, with per-file SHA-256 identity.
+- Include unchanged V3 core/SPI boundary testbench files and a portable Python runner. Remove dependence on the unpublished teacher-derived optional SI-08 helper; retain all 1,234 default core/SPI variants.
+- Add Make targets and GitHub Actions configuration for evidence checks and Icarus seeds 1/7; hosted CI execution is not yet demonstrated.
+- Organize actual historical simulation logs by RTL-public, netlist-public and team runs, with CSVs and status/exit-code triplets.
+- Preserve genuine coverage, EQY and routed timing reports, with explicit path sanitization and compressed large timing files.
+- Explain architecture, registers, pinout, decisions, physical results and unfinished sign-off. Include the actual layout render.
+
+## Approved source baseline — 2026-12-01
+
+V3 consists of V2 plus the approved R5/SI-08 receiver correction and S2 reset-path correction; its packaged internal testbench includes T2. This portfolio does not modify the RTL and does not include later electrical-repair candidates.

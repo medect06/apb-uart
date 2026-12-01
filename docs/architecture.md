@@ -1,31 +1,32 @@
-# Kiến trúc dự kiến
+# Architecture
 
-```mermaid
-flowchart LR
-  RP[RP2040 SPI master] --> SP[spi2apb trong wrapper]
-  SP --> REG[APB decode và register bank]
-  REG --> TX[UART TX]
-  RX[UART RX] --> REG
-  REG --> BG[baud_gen]
-  BG --> TX
-  BG --> RX
-  SY[2FF: RX và CTS] --> TX
-  SY --> RX
-  REG --> IRQ[Ngắt mức]
-```
+The source-of-truth implementation is the ten V3 `.v` files under `rtl/`. There are two integration tops:
 
-Đây là sơ đồ đề xuất, không phải mô tả netlist đã có. Toàn bộ logic tuần tự dùng `pclk`; tick chỉ là clock enable. Clock serial SPI được đồng bộ và phát hiện sườn trong pclk.
-
-| Module dự kiến | Trách nhiệm | Trạng thái |
+| Top | Purpose | Main instances |
 |---|---|---|
-| baud_gen | Tick 16×, chia phân số 1/16 | Đã có RTL/testbench riêng |
-| apb register bank | Đọc/ghi byte lane, E1–E5, lệnh, cờ và ngắt | Chưa triển khai |
-| uart_tx | IDLE/WAIT_CTS/START/DATA/PARITY/STOP, 24 kiểu khung | Chưa triển khai |
-| uart_rx | 2FF, xác nhận start, lấy mẫu giữa bit, lỗi và overrun | Chưa triển khai |
-| apb_uart | Tích hợp, giữ đúng tên/độ rộng cổng chấm điểm | Chưa triển khai |
-| spi2apb | Khung SPI 56 bit, APB setup/access | Chưa triển khai |
-| tt_um_hust_apb_uart | Pinout TT, xuất trạng thái, chân dự phòng | Chưa triển khai |
+| `apb_uart` | Direct APB-facing IP, 16 assignment ports | `apb_uart_core` |
+| `tt_um_hust_apb_uart` | Tiny Tapeout pin wrapper | `spi2apb`, `apb_uart_core` |
 
-Chốt hợp đồng giữa register bank và TX/RX trước khi viết: pulse lệnh, ownership buffer, rx_complete, thao tác clear và thứ tự ưu tiên reset/clear/receive. Không đưa SPI vào lõi `apb_uart` vì test chấm nối trực tiếp APB.
+`apb_uart_core` contains two `uart_sync_2ff` instances for RX/CTS, `apb_regs`, `baud_gen`, `uart_tx` and `uart_rx`. `apb_regs` instantiates `uart_apb_decode`. Each SPI input CS/SCLK/MOSI has another two-flop synchronizer inside `spi2apb`.
 
-Do RX phải canh pha theo start độc lập TX, khi tích hợp phải xác định cách đếm tick/pha RX; module baud_gen hiện tại chưa tự giải quyết bài toán dung sai và back-to-back RX.
+## Register transfers
+
+APB uses `psel && penable` for ACCESS, `pready=1`, and a combinational `pslverr`. Invalid addresses, writes to read-only registers, selected busy writes and a zero integer baud divisor are rejected. Write pulses include the corresponding byte-lane enable, and erroneous transactions do not update state. Read data is zero outside a valid read ACCESS.
+
+Hardware reset is active low and asynchronous. Software reset is requested through CTRL bit 8 with lane 1 enabled and held through `reset_hold`; it overrides normal writes. It resets the UART core while the SPI bridge retains its own hardware-reset domain.
+
+## UART timing
+
+The baud generator produces a synchronous 16× tick enable. `BAUD[11:0]` is the integer tick divisor and `[15:12]` the fractional numerator over 16. Over 16 tick intervals it uses exactly `16*div_int + div_frac` system clocks. Thus the nominal serial baud is `f_pclk / (16*div_int + div_frac)`. At 25 MHz, `0x900D` gives 25,000,000 / 217 ≈ 115,207 baud.
+
+TX and RX use the system clock, never a generated UART clock. TX serializes LSB first with configurable parity and stop length; CTS holds a pending start until permitted. RX qualifies the start and samples using the oversampling tick; its V3 timing correction is described in [design decisions](design-decisions.md).
+
+## Receive storage, events and IRQ
+
+There is one unread-byte register, rather than a FIFO. An RXDATA read clears `rx_done`, parity, frame and overrun status. A simultaneous new receive event wins over software clearing and keeps the new byte. If an unread byte remains and there is no simultaneous read, a later event sets overrun and preserves the old byte and its associated error flags.
+
+IRQ is a registered level OR of enabled TX-done, RX-done and receive-error conditions. Because its assignment samples the previous register values at the edge, software should allow the register update latency. CTS/RTS are active low; `rts_n` is the RX block's readiness signal, and does not turn the single receive register into a FIFO.
+
+## Clock-domain boundary
+
+External RX/CTS and SPI pins are sampled through two-flop synchronizers. SPI edge detection runs in the system-clock domain. The SPI host must leave sufficient time for sampling and APB completion; the bridge is not an asynchronous high-speed SPI engine. These synchronizers reduce metastability propagation; neither RTL simulation nor digital timing proof measures analog MTBF.

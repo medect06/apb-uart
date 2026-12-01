@@ -1,58 +1,136 @@
-# APB-UART
+# APB UART RTL · V3
 
-Đồ án ET4030: thiết kế bộ thu phát UART qua APB4 bằng Verilog/SystemVerilog, hướng tới Tiny Tapeout sky130A, tile 1×1.
+A configurable UART peripheral in Verilog, with an APB4 register interface and a SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
 
-**Trạng thái:** repo khởi tạo. Đã có bộ sinh tick baud phân số và testbench riêng; chưa có lõi `apb_uart`, bộ TX/RX hoàn chỉnh, `spi2apb` hoặc wrapper tapeout. CI hiện chỉ kiểm tra phần đã triển khai, không chứng minh đạt G1–G9.
+**Start here:** [run the RTL](#quick-start) · [read the register map](docs/registers.md) · [inspect genuine test logs](reports/simulation/README.md) · [review physical results](docs/physical-design.md).
 
-## Mục tiêu theo tài liệu được cung cấp
+## Contents
 
-- Một clock `pclk`, danh định 25 MHz; reset `presetn` tích cực thấp, bất đồng bộ.
-- APB4 32 bit, địa chỉ 12 bit, `pstrb[3:0]`; `pready = 1`, lỗi E1–E5.
-- TX/RX: 5–8 data bit, parity không/lẻ/chẵn, 1–2 stop bit (24 kiểu khung), LSB trước.
-- Lấy mẫu 16×, chia baud phân số bước 1/16; 2400–115200 baud bắt buộc.
-- Một ký tự đệm mỗi chiều, RTS/CTS, ngắt và reset mềm.
+- [Architecture](#architecture)
+- [Features and engineering scope](#features-and-engineering-scope)
+- [Quick start](#quick-start)
+- [Results and evidence](#results-and-evidence)
+- [Repository map](#repository-map)
+- [Limitations](#limitations)
+- [Credits and rights](#credits-and-rights)
 
-Các thông số trên lấy từ [HTML hướng dẫn 1.1](docs/reference/HD-APB-UART-tuong-tac.html). Chưa có bản đặc tả gốc, tiêu chí chấm và 20 test công khai được nhắc trong HTML; các điểm chưa rõ nằm trong [đặc tả](docs/specification.md).
+## Architecture
 
-## Cấu trúc
+```mermaid
+flowchart LR
+    APB[APB4 master] --> TOP[apb_uart]
+    SPI[SPI mode 0 host] --> BR[spi2apb]
+    BR --> CORE[apb_uart_core]
+    TOP --> CORE
+    CORE --> REG[apb_regs + uart_apb_decode]
+    REG --> BAUD[baud_gen / 16x tick enable]
+    REG --> TX[uart_tx]
+    BAUD --> TX
+    BAUD --> RX[uart_rx]
+    RX --> REG
+    SYNC[RX + CTS two-flop synchronizers] --> RX
+    SYNC --> TX
+    TX --> TXPIN[TX]
+    RX --> RTS[RTS active low]
+    REG --> IRQ[IRQ]
+```
+
+The APB and SPI paths are **alternative integrations** of the same core. `apb_uart` exposes the assignment's APB interface. `tt_um_hust_apb_uart` connects `spi2apb` to `apb_uart_core` and maps serial/status signals onto the tile pins. All sequential logic uses the system clock; baud timing is a clock enable. See [architecture](docs/architecture.md) and [pinout / SPI transaction format](docs/pinout.md).
+
+## Features and engineering scope
+
+| Area | Implemented behavior |
+|---|---|
+| Register interface | 32-bit APB data, 12-bit byte address, four byte strobes; zero wait states; error checking without erroneous register updates |
+| UART framing | 5–8 data bits; no/odd/even parity; 1 or 2 stop bits; independent TX/RX operation |
+| Baud timing | 12-bit integer + 4-bit fractional divisor; 16× sampling tick; default `0x900D` at 25 MHz |
+| Flow control | Active-low CTS and RTS; synchronized external RX/CTS |
+| Receive status | Single unread-byte storage; sticky parity, framing and overrun status; read-to-clear behavior |
+| Interrupts/reset | Registered level interrupt with three enables; asynchronous hardware reset and software reset |
+| SPI bridge | Mode 0, MSB first, 56-bit frames; command and APB error response bits |
+| Verification | Self-checking SystemVerilog, randomized stream seeds, fault controls, historical Questa coverage and EQY equivalence |
+| Physical design | Local Sky130A placement, CTS, routing and extracted timing across nine corners |
+
+These are project capabilities; individual authorship is not inferred from the archived artifacts. [Design decisions](docs/design-decisions.md) explain the tradeoffs and V3 changes.
+
+## Quick start
+
+Requires Python 3.10+, GNU Make and Icarus Verilog (`iverilog` and `vvp`; locally checked with Icarus 12.0 stable). No Python packages or commercial simulator are needed for the included tests.
+
+```bash
+# Debian / Ubuntu
+sudo apt-get update
+sudo apt-get install -y iverilog make python3
+
+# From this repository's root
+make check                 # exact V3 hashes + historical evidence consistency
+make smoke                 # four reset scenarios
+make test SEED=1            # full internal boundary suite
+make test SEED=7            # repeat randomized streams with another seed
+```
+
+Expected for **each full seed**: **1,228 PASS, 6 DIAGNOSTIC, 0 FAIL**, with no missing or duplicate variants. The six read/receive collision diagnostics remain observations and are counted separately. A full run launches over 1,200 simulator processes and can take several minutes. Each invocation prints its unique output directory under `verification/boundary/results/`, containing full logs, tool versions, source hashes, expected/actual CSVs and reproduction commands. Local output is ignored by Git.
+
+```bash
+# Inspect or reproduce one precise case
+python3 verification/boundary/run.py --list
+python3 verification/boundary/run.py --seed 1 --case SPI.01 --tuple read-n8-p7
+# Run both complete seeds, or five matched baseline/fault controls
+make regression
+make controls
+```
+
+The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenance and runs seeds 1/7 with uploaded logs. It is supplied as executable configuration; a hosted CI run has not yet been demonstrated. [Verification guide](docs/verification.md) explains coverage and what is excluded.
+
+## Results and evidence
+
+All historical rows below refer to the exact ten-file **approved V3** baseline identified by [RTL_SHA256SUMS.txt](RTL_SHA256SUMS.txt), dated **1 December 2026**. Newly generated portable logs are separate from these archived results.
+
+| Evidence | Result | Tool / scope | Read the actual output |
+|---|---|---|---|
+| Public RTL regression | 20/20 PASS, seed 1 | QuestaSim 2021.2_1 | [CSV and per-test logs](reports/simulation/rtl-public/README.md) |
+| Public synthesized-netlist regression | 20/20 PASS; 565,688 checks; seed 1 | QuestaSim 2021.2_1; filtered Sky130 cell models | [CSV and per-test logs](reports/simulation/netlist-public/README.md) |
+| Team RTL regression | 27/27 PASS; 1,378,491 checks; seed 1 | QuestaSim 2021.2_1 | [CSV and per-test logs](reports/simulation/team/README.md) |
+| Public RTL coverage | Statements 184/187; branches 112/115 | Sum over six measured RTL modules | [Coverage reports](reports/coverage/README.md) |
+| Team RTL coverage | Statements 187/187; branches 115/115 | Same six modules; FSM transitions remain incomplete | [Coverage reports](reports/coverage/README.md) |
+| RTL ↔ synthesized-netlist equivalence | PASS for both top modules | EQY 0.54; G6 Yosys 0.70+240 | [Unabridged EQY logs](reports/formal/README.md) |
+| Post-route setup / hold | Worst +16.359519 ns / +0.108816 ns | LibreLane 3.0.14, 40 ns clock, nine corners | [CSV, metrics and STA reports](reports/timing/README.md) |
+| Local layout checks | Magic DRC 0; LVS 0; antenna 0 | KLayout DRC disabled; electrical violations remain | [Physical scope and caveats](docs/physical-design.md) |
+
+![Actual routed Sky130A layout of the V3 Tiny Tapeout wrapper](docs/assets/layout.png)
+
+*Actual local G7 render, 161.00 × 111.52 µm tile. This image is a layout artifact, not evidence of fabricated silicon.*
+
+## Repository map
 
 ```text
-src/                       RTL tổng hợp được (.v; .sv nếu cần)
-test/                      Testbench và kiểm chứng (.sv)
-sim/                       Danh sách file mô phỏng
-spec/registers.json        Địa chỉ, bitfield và giá trị reset tham chiếu
-docs/                      Đặc tả, kiến trúc, kế hoạch kiểm chứng, toolchain
-docs/reference/            Bản hướng dẫn người dùng cung cấp
-scripts/project.py         Lệnh hỗ trợ, Python chuẩn, không thêm framework DV
-.github/                   CI và mẫu đóng góp
+rtl/                     Ten unchanged V3 Verilog sources + files.f
+verification/boundary/   Internal self-checking tests and portable runner
+scripts/                 Evidence / hash checker
+.github/workflows/       Portable regression CI configuration
+docs/                    Architecture, registers, SPI pinout, decisions, verification
+  assets/layout.png      Actual routed layout image
+reports/
+  simulation/            RTL public / netlist public / team logs, each with its CSV
+  coverage/              Genuine Questa text reports
+  formal/                Actual EQY proof logs, one directory per top
+  timing/                Nine-corner CSV, metrics, flow log, post-route STA evidence
+RTL_SHA256SUMS.txt        Stable source identity
+provenance.json          Original/published hashes and path-redaction counts
 ```
 
-## Bắt đầu
+## Limitations
 
-Mở terminal tại thư mục clone, dùng Python 3.10 trở lên:
+- Historical teacher test sources, encrypted tests and teacher-derived helpers are excluded. Their archived result logs are included; the portable internal suite is a separate suite. The optional SI-08 helper diagnostic is excluded and does not contribute to the 1,228 + 6 portable result count.
+- The portable suite also retains 32 `UNRESOLVED` observation rows about the exact RX busy-to-idle edge in B2.04; sampled APB polling does not locate that edge exactly. These are disclosed separately from functional PASS/FAIL.
+- The public RTL coverage has `uart_apb_decode` branch coverage **87.50%**. Aggregate coverage refers to six instrumented RTL modules, not all ten sources or all testbench units. Team TX/RX state coverage reaches 100%, while transition coverage is TX 8/16 and RX 8/9.
+- A phase-shifted 4,800-baud 8E2 start case can put ACCESS 9.5 ns early relative to the helper's window; that exploration lies outside the approved helper-sequence acceptance scope.
+- Positive setup/hold timing does not close electrical sign-off. Baseline max slew, capacitance and fanout violations remain. KLayout DRC was disabled. Team physical-flow CI sign-off and G8 post-route SDF simulation are incomplete.
+- The local layout is for `tt_um_hust_apb_uart`; the public APB tests instantiate `apb_uart`. Public netlist simulation is a synthesized-netlist result, not post-route SDF simulation.
+- PDKs, cell models, tools, commercial runtimes and their licenses are not bundled. Full formal/physical reruns require the original toolchains and inputs; this repository makes portable RTL simulation reproducible and preserves historical evidence.
 
-```powershell
-python scripts/project.py check
-python scripts/project.py baud
-```
+## Credits and rights
 
-Khi `iverilog`, `vvp`, `verilator`, `yosys` có trong PATH:
+This portfolio packages an educational APB–UART project and its approved V3 evidence. The assignment/test infrastructure is credited to its instructors; teacher public/hidden sources and teacher-derived helpers are intentionally omitted. Tool names and copyright notices in logs remain attributed to their respective owners. Sky130, Tiny Tapeout, LibreLane, Yosys, EQY, OpenSTA, OpenROAD, Icarus and Questa retain their respective rights and terms.
 
-```powershell
-python scripts/project.py sim
-python scripts/project.py lint
-python scripts/project.py synth
-```
-
-[Toolchain](docs/toolchain.md) giải thích phạm vi từng lệnh và hướng dẫn Questa. [Testbench hiện có](test/README.md) chỉ kiểm tra bộ sinh tick, không phải bộ test chấm đồ án.
-
-## Làm tiếp theo
-
-1. Đối chiếu bản đặc tả gốc và các câu hỏi còn mở trong [specification](docs/specification.md).
-2. Hoàn thành [G1 và bảng BAUD](docs/baud-table.md), [kiến trúc](docs/architecture.md), [kế hoạch test](docs/verification-plan.md).
-3. Triển khai APB register bank, TX, RX theo hợp đồng, sau đó tích hợp `apb_uart`.
-4. Thực hiện DV/netlist/LEC/STA, rồi bổ sung SPI wrapper và flow TT đúng cấu hình môn học.
-
-Lịch và đầu ra từng cổng: [roadmap](docs/roadmap.md). Quy trình nhóm: [CONTRIBUTING](CONTRIBUTING.md). Nguồn tổ chức tham khảo: [references](docs/references.md).
-
-Repo private; chưa chọn giấy phép phát hành mã nguồn. Không bật GitHub Pages hoặc tạo artifact công khai cho tài liệu môn học.
+No blanket license or third-party redistribution grant is asserted here. See [attribution and publication scope](docs/attribution.md), [repository-organization references](docs/references.md), and the exact-source [provenance manifest](provenance.json). Publication remains subject to the project's owner review.
