@@ -4,6 +4,7 @@ Each directory holds actual output from a specific verification stage, rather th
 
 | Start here | Contents |
 |---|---|
+| [Lint](lint/README.md) | Actual V3 Verilator logs for both tops |
 | [Simulation](simulation/README.md) | 67 original Questa per-test log/status/exit-code triplets and CSVs; separate portable snapshots |
 | [Coverage](coverage/README.md) | Genuine Questa code/FSM text reports, plus precise aggregate scope |
 | [Formal](formal/README.md) | Full EQY logs for both V3 top modules |

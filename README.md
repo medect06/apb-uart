@@ -2,12 +2,13 @@
 
 A configurable UART peripheral in Verilog, with an APB4 register interface and a SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
 
-**Start here:** [run the RTL](#quick-start) · [read the register map](docs/registers.md) · [inspect genuine test logs](reports/simulation/README.md) · [review physical results](docs/physical-design.md).
+**Start here:** [run the RTL](#quick-start) · [read the register map](docs/registers.md) · [inspect genuine test logs](reports/simulation/README.md) · [review physical results](docs/physical-design.md) · [G1–G9 checklist](docs/milestones.md).
 
 ## Contents
 
 - [Architecture](#architecture)
 - [Features and engineering scope](#features-and-engineering-scope)
+- [Milestones](#milestones)
 - [Quick start](#quick-start)
 - [Results and evidence](#results-and-evidence)
 - [Repository map](#repository-map)
@@ -53,6 +54,22 @@ The APB and SPI paths are **alternative integrations** of the same core. `apb_ua
 
 These are project capabilities; individual authorship is not inferred from the archived artifacts. [Design decisions](docs/design-decisions.md) explain the tradeoffs and V3 changes.
 
+## Milestones
+
+The [G1–G9 checklist and instructor criteria](docs/milestones.md) maps each course gate to concrete evidence and unfinished work. **Local G7 layout/timing and G4 public netlist tests have evidence; G3 coverage acceptance needs clarification, G5 DFT is unimplemented, G8 timing GLS and G9 sign-off remain incomplete.** G6 pre-route FF hold is negative while the separate G7 routed result is positive. The checklist also records available A/B/C/D/E grading rules and explicitly marks missing rubric/hidden results unknown; project gates and functional scoring groups are different labels.
+
+The checklist below marks only the bounded local criteria named in each line. See the linked detailed checklist for source requirements, thresholds and missing evidence.
+
+- [ ] **G1 — design documentation:** register/BAUD/architecture docs present; full specification 1.2 traceability remains partial.
+- [ ] **G2 — RTL and lint:** both V3 tops lint clean; consolidated latch/clock/CDC structural evidence remains partial.
+- [ ] **G3 — RTL verification:** 20/20 public PASS; decode branch 87.50% requires clarification against the 90% coverage criterion.
+- [x] **G4 — public netlist simulation:** 20/20 PASS on the synthesized netlist, seed 1; separate from timing GLS.
+- [ ] **G5 — optional DFT:** not implemented; detailed bonus rubric unavailable.
+- [ ] **G6 — timing and equivalence:** EQY PASS and local routed timing positive; negative pre-route FF hold and official flow/electrical closure remain qualified.
+- [x] **G7 — local layout/timing:** TT tile 1 × 1 flow complete, post-route setup/hold positive; electrical sign-off remains open.
+- [ ] **G8 — post-route timing GLS:** TT/SS/FF SDF-annotated public tests pending.
+- [ ] **G9 — sign-off/report:** KLayout DRC skipped; TT physical CI and complete section-E report unresolved.
+
 ## Quick start
 
 Requires Python 3.10+, GNU Make and Icarus Verilog (`iverilog` and `vvp`; locally checked with Icarus 12.0 stable). No Python packages or commercial simulator are needed for the included tests.
@@ -80,7 +97,7 @@ make regression
 make controls
 ```
 
-The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenance and runs seeds 1/7 with uploaded logs. It is supplied as executable configuration; a hosted CI run has not yet been demonstrated. [Verification guide](docs/verification.md) explains coverage and what is excluded.
+The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenance and runs seeds 1/7 with uploaded logs. Hosted [run 46761659390](https://github.com/medect06/apb-uart/actions/runs/46761659390) passed both seeds with uploaded logs on 2 December 2026. Follow the repository’s [Actions runs](https://github.com/medect06/apb-uart/actions) for current status and artifacts. Portable CI is separate from the instructor’s TT physical-flow sign-off requirement. [Verification guide](docs/verification.md) explains coverage and what is excluded.
 
 ## Results and evidence
 
@@ -93,7 +110,7 @@ All historical rows below refer to the exact ten-file **approved V3** baseline i
 | Team RTL regression | 27/27 PASS; 1,378,491 checks; seed 1 | QuestaSim 2021.2_1 | [CSV and per-test logs](reports/simulation/team/README.md) |
 | Public RTL coverage | Statements 184/187; branches 112/115 | Sum over six measured RTL modules | [Coverage reports](reports/coverage/README.md) |
 | Team RTL coverage | Statements 187/187; branches 115/115 | Same six modules; FSM transitions remain incomplete | [Coverage reports](reports/coverage/README.md) |
-| RTL ↔ synthesized-netlist equivalence | PASS for both top modules | EQY 0.54; G6 Yosys 0.70+240 | [Unabridged EQY logs](reports/formal/README.md) |
+| RTL ↔ synthesized-netlist equivalence | PASS for both top modules | EQY 0.54 / proof Yosys 0.52; synthesis Yosys 0.70+240 | [Unabridged EQY logs](reports/formal/README.md) |
 | Post-route setup / hold | Worst +16.359519 ns / +0.108816 ns | LibreLane 3.0.14, 40 ns clock, nine corners | [CSV, metrics and STA reports](reports/timing/README.md) |
 | Local layout checks | Magic DRC 0; LVS 0; antenna 0 | KLayout DRC disabled; electrical violations remain | [Physical scope and caveats](docs/physical-design.md) |
 

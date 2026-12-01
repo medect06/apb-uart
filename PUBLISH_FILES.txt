@@ -10,6 +10,7 @@ docs/architecture.md
 docs/assets/layout.png
 docs/attribution.md
 docs/design-decisions.md
+docs/milestones.md
 docs/physical-design.md
 docs/pinout.md
 docs/references.md
@@ -24,7 +25,13 @@ reports/coverage/team/cov.txt
 reports/coverage/team/cov_summary.txt
 reports/formal/README.md
 reports/formal/eqy-apb_uart/eqy.log
+reports/formal/eqy-apb_uart/tool-versions.log
 reports/formal/eqy-tt_um_hust_apb_uart/eqy.log
+reports/formal/eqy-tt_um_hust_apb_uart/tool-versions.log
+reports/lint/README.md
+reports/lint/lint-apb_uart.log
+reports/lint/lint-tt_um_hust_apb_uart.log
+reports/lint/verilator-version.log
 reports/simulation/README.md
 reports/simulation/netlist-public/P1.1-seed1/sim.log
 reports/simulation/netlist-public/P1.1-seed1/sim.status
@@ -392,6 +399,11 @@ reports/timing/postroute/nom_tt_025C_1v80/violator_list.rpt
 reports/timing/postroute/nom_tt_025C_1v80/ws.max.rpt
 reports/timing/postroute/nom_tt_025C_1v80/ws.min.rpt
 reports/timing/postroute/summary.rpt
+reports/timing/preroute/ff/summary.txt
+reports/timing/preroute/input-hashes.sha256
+reports/timing/preroute/ss/summary.txt
+reports/timing/preroute/tool-versions.log
+reports/timing/preroute/tt/summary.txt
 reports/timing/spi-hold.csv
 reports/timing/versions.log
 reports/timing/warning.log

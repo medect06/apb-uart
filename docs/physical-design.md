@@ -17,7 +17,7 @@ The archived **G7** run completed locally on 1 December 2026, using the approved
 | Flow tools | Yosys 0.62 in the flow image; OpenSTA 2.7.0; OpenROAD `dcf36133a369abc8f3c5e5738cd4d82e4903c0e0` |
 | STA combinations | TT 25°C/1.80 V, SS 100°C/1.60 V, FF −40°C/1.95 V × nominal/minimum/maximum RC |
 
-The independent G6 pre-route synthesis/equivalence flow used Yosys 0.70+240, rather than G7's bundled Yosys 0.62. Mixing their reports without identifying the stage would misstate the tool provenance.
+The independent G6 pre-route synthesis used Yosys 0.70+240 (the EQY proof then used Yosys 0.52), rather than G7's bundled Yosys 0.62. Mixing their reports without identifying the stage would misstate the tool provenance.
 
 ## Timing results
 

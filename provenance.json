@@ -2737,6 +2737,76 @@
       "source_sha256": "9dd71735841f6d0082e61a28be1762f96d0915c9b4ef0d8a83ee9b3a90d527e9",
       "published_sha256": "9dd71735841f6d0082e61a28be1762f96d0915c9b4ef0d8a83ee9b3a90d527e9",
       "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung/lint-apb_uart.log",
+      "destination": "reports/lint/lint-apb_uart.log",
+      "source_sha256": "a31c871c64ea1dfbc44472471a348601d3d7d1fd419856d10cb96e7c13a3598b",
+      "published_sha256": "3e1f30fe98b31b98d1f34cf40bb8f808aa239bc4ca69f4d8c0be8d30d11878b4",
+      "path_replacements": 10
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung/lint-tt_um_hust_apb_uart.log",
+      "destination": "reports/lint/lint-tt_um_hust_apb_uart.log",
+      "source_sha256": "bf0f19beb72238e2078431fc9ae0f87ca7c7eac664f8bc3952d2ef5fe02b1213",
+      "published_sha256": "21a894a94e1c4f22212241cf04909fc0191a1fb2047b6c76a22ef9898796cc33",
+      "path_replacements": 10
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung/verilator-version.log",
+      "destination": "reports/lint/verilator-version.log",
+      "source_sha256": "c3218a9bd0b14b6ddad97b66602ab0c0ad14ff112877a93eef5c703f813bd3f9",
+      "published_sha256": "c3218a9bd0b14b6ddad97b66602ab0c0ad14ff112877a93eef5c703f813bd3f9",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/sta/out/tt/summary.txt",
+      "destination": "reports/timing/preroute/tt/summary.txt",
+      "source_sha256": "e0b8f8296ea4756f981638b7ad33df7570929462568227d3765e5b25bb7facd4",
+      "published_sha256": "e0b8f8296ea4756f981638b7ad33df7570929462568227d3765e5b25bb7facd4",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/sta/out/ss/summary.txt",
+      "destination": "reports/timing/preroute/ss/summary.txt",
+      "source_sha256": "b049d8f472b1e1d5a451579a0be468ef3c79ebb49dfa6b0c0a1d0863348ca267",
+      "published_sha256": "b049d8f472b1e1d5a451579a0be468ef3c79ebb49dfa6b0c0a1d0863348ca267",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/sta/out/ff/summary.txt",
+      "destination": "reports/timing/preroute/ff/summary.txt",
+      "source_sha256": "46888f90374db9bb82335418bb1d6578038f675c1ac909ee994d82901167d68d",
+      "published_sha256": "46888f90374db9bb82335418bb1d6578038f675c1ac909ee994d82901167d68d",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/cong-cu.log",
+      "destination": "reports/timing/preroute/tool-versions.log",
+      "source_sha256": "8b1201d538a88ff38a4ec278310bf150a5b0c5b60615d3f7556a71492fcaf54d",
+      "published_sha256": "8b1201d538a88ff38a4ec278310bf150a5b0c5b60615d3f7556a71492fcaf54d",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/flow.sha256",
+      "destination": "reports/timing/preroute/input-hashes.sha256",
+      "source_sha256": "bbfe7e1a8dd08bc7bc8ef9a833629c69ba23525338241e316ae144566f5b51ba",
+      "published_sha256": "5d925b8d6600f1fbcbfa0e8e7fa66f5d797060bf718a94b6595f8fdff1f3d379",
+      "path_replacements": 5
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/eqy-apb_uart/cong-cu.log",
+      "destination": "reports/formal/eqy-apb_uart/tool-versions.log",
+      "source_sha256": "d67799367adea2aa5cd859ba3fa846628122f73844b9668821d14b3a82cefb92",
+      "published_sha256": "d67799367adea2aa5cd859ba3fa846628122f73844b9668821d14b3a82cefb92",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-g6/lan-chay-lai-20261201/eqy-tt_um_hust_apb_uart/cong-cu.log",
+      "destination": "reports/formal/eqy-tt_um_hust_apb_uart/tool-versions.log",
+      "source_sha256": "cb876033d60aec35d2c6edda889471db69a8ff56f4bf7da3b8cebee35859faa6",
+      "published_sha256": "cb876033d60aec35d2c6edda889471db69a8ff56f4bf7da3b8cebee35859faa6",
+      "path_replacements": 0
     }
   ],
   "derived_artifacts": [
@@ -2754,6 +2824,56 @@
         }
       ],
       "changes": "Standalone ten-RTL manifest, package-relative paths/reproduction command, remove optional unpublished SI08 helper probe and dead SI08-only parser paths. Default core/SPI variants, checkers and mutation controls preserved."
+    }
+  ],
+  "documentation_sources": [
+    {
+      "source": "../HD-APB-UART-tuong-tac.html",
+      "source_sha256": "c39ba342c7776988cb239b03de69a5430c60976f04dd8b4d3ed4960cd583e52f",
+      "description": "Specification 1.1, 2026-11-01",
+      "sections": [
+        "tong-quan",
+        "kiem-tra",
+        "cong",
+        "baud"
+      ],
+      "published": false,
+      "use": "Concise paraphrase of requirements/numeric criteria in docs/milestones.md; source HTML intentionally excluded."
+    },
+    {
+      "source": "goi-rtl-v3/APB_UART_V3_20261201/HD-testplan-testbench.html",
+      "source_sha256": "d1129e3d25be96691198ae7843b1d167563e3f00a7cec89ac87eb14c13439798",
+      "description": "Guide based on specification 1.2",
+      "sections": [
+        "b1",
+        "b2",
+        "b6",
+        "b7",
+        "b8"
+      ],
+      "published": false,
+      "use": "Concise paraphrase of requirements/numeric criteria in docs/milestones.md; source HTML intentionally excluded."
+    },
+    {
+      "source": "goi-rtl-v3/APB_UART_V3_20261201/HD-STA.html",
+      "source_sha256": "5bd0f11b96d9abd409e0df4f721e11d1b37cae3453f5c1835cdec75eb2e05264",
+      "description": "STA guide; tested tool versions in s2",
+      "sections": [
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s7"
+      ],
+      "published": false,
+      "use": "Concise paraphrase of requirements/numeric criteria in docs/milestones.md; source HTML intentionally excluded."
+    }
+  ],
+  "external_evidence": [
+    {
+      "url": "https://github.com/medect06/apb-uart/actions/runs/46761659390",
+      "observed_date": "2026-12-02",
+      "scope": "Portable Icarus CI; both seeds completed1234, PASS1228, DIAGNOSTIC6; uploaded artifacts. Verified by orchestrator; distinct from TT physical-flow CI."
     }
   ]
 }

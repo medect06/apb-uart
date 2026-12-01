@@ -32,3 +32,9 @@ gzip -dc reports/timing/postroute/min_ff_n40C_1v95/min.rpt.gz | head -60
 ## Open limitations
 
 Max slew/cap/fanout violations remain; maximum-RC SS reports 318 slew-violating pins and two capacitance violations. Magic DRC/LVS/antenna report zero, but KLayout DRC and XOR were disabled by the template. Team hosted physical-flow CI and G8 post-route SDF simulation are incomplete. These files establish local baseline results, not tapeout-ready sign-off. [Physical design details](../../docs/physical-design.md).
+
+## Separate pre-route G6 measurements
+
+Historical V3 wrapper summaries: [TT](preroute/tt/summary.txt), [SS](preroute/ss/summary.txt), [FF](preroute/ff/summary.txt). The FF hold result is **−0.0207 ns**, rather than the positive post-route result. [Tool versions](preroute/tool-versions.log) and [input hashes](preroute/input-hashes.sha256) distinguish the flow: OpenSTA 2.7.0, Yosys synthesis 0.70+240, teacher wrapper SDC and PDK `no_synth.cells`/`drc_exclude.cells` inputs. The input-hash record is an identification record, not an instruction to load PDK libraries from this repository. PDK sources are excluded.
+
+The instructor STA guide says the score-bearing setup/hold values are taken after routing. A local G7 result can demonstrate post-route timing without changing the archived G6 negative pre-route hold. Different synthesis versions, cell exclusions and SDC inputs must remain identifiable. See [milestone requirements](../../docs/milestones.md#g6--timing-and-equivalence).
