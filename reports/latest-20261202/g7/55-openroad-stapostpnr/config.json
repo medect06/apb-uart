@@ -1,0 +1,172 @@
+{
+    "PAD_CORNER_SITE_NAME": null,
+    "PNR_SDC_FILE": null,
+    "PAD_LEFS": null,
+    "PAD_BONDPAD_NAME": null,
+    "CELL_SPICE_MODELS": [
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_12.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_20_12.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_40_12.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_60_12.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__decap_80_12.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_12.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_2.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_4.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_ef_sc_hd__fill_8.spice",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice"
+    ],
+    "EXTRA_SPEFS": null,
+    "TRISTATE_CELLS": [
+        "sky130_fd_sc_hd__ebuf*"
+    ],
+    "MAX_CAPACITANCE_CONSTRAINT": 0.2,
+    "PAD_SPICE_MODELS": null,
+    "SET_RC_VERBOSE": false,
+    "CLOCK_PORT": "clk",
+    "TECH_LEFS": {
+        "nom_*": "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__nom.tlef",
+        "min_*": "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__min.tlef",
+        "max_*": "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/techlef/sky130_fd_sc_hd__max.tlef"
+    },
+    "STA_EXTRA_CORNER_TCL_FILE": null,
+    "CELL_CDLS": [
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/cdl/sky130_fd_sc_hd.cdl"
+    ],
+    "SYNTH_TIEHI_CELL": "sky130_fd_sc_hd__conb_1/HI",
+    "CELL_GDS": [
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/gds/sky130_fd_sc_hd.gds"
+    ],
+    "DEFAULT_MAX_TRAN": null,
+    "SCL_GROUND_PINS": [
+        "VGND",
+        "VNB"
+    ],
+    "PRIMARY_GDSII_STREAMOUT_TOOL": "magic",
+    "DESIGN_NAME": "tt_um_hust_apb_uart",
+    "PAD_FILLERS": null,
+    "CLOCK_PERIOD": 40,
+    "STA_CORNERS": [
+        "nom_tt_025C_1v80",
+        "nom_ss_100C_1v60",
+        "nom_ff_n40C_1v95",
+        "min_tt_025C_1v80",
+        "min_ss_100C_1v60",
+        "min_ff_n40C_1v95",
+        "max_tt_025C_1v80",
+        "max_ss_100C_1v60",
+        "max_ff_n40C_1v95"
+    ],
+    "PAD_BONDPAD_HEIGHT": null,
+    "CELL_LEFS": [
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_hd.lef",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_ef_sc_hd.lef"
+    ],
+    "CELL_VERILOG_MODELS": [
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/primitives.v",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v"
+    ],
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+    "SYNTH_TIELO_CELL": "sky130_fd_sc_hd__conb_1/LO",
+    "VIAS_R": null,
+    "CELL_PAD_EXCLUDE": [
+        "sky130_fd_sc_hd__tap*",
+        "sky130_fd_sc_hd__decap*",
+        "sky130_ef_sc_hd__decap*",
+        "sky130_fd_sc_hd__fill*"
+    ],
+    "PAD_SITE_NAME": null,
+    "PAD_BONDPAD_WIDTH": null,
+    "EXTRA_VERILOG_MODELS": null,
+    "DEFAULT_CORNER": "nom_tt_025C_1v80",
+    "SIGNOFF_SDC_FILE": null,
+    "VDD_PIN": "VPWR",
+    "PDK_ROOT": "/pdk",
+    "SYNTH_CLK_DRIVING_CELL": null,
+    "PAD_EDGE_SPACING": 0,
+    "DECAP_CELLS": [
+        "sky130_fd_sc_hd__decap_3"
+    ],
+    "PDN_CONNECT_MACROS_TO_GRID": true,
+    "GND_PIN": "VGND",
+    "SIGNAL_WIRE_RC_LAYERS": null,
+    "PAD_LIBS": null,
+    "PAD_PLACE_IO_TERMINALS": null,
+    "STA_MACRO_PRIORITIZE_NL": true,
+    "RT_MIN_LAYER": "met1",
+    "PDN_ENABLE_GLOBAL_CONNECTIONS": true,
+    "OUTPUT_CAP_LOAD": 33.442,
+    "EXTRA_LEFS": null,
+    "DEDUPLICATE_CORNERS": false,
+    "CLOCK_TRANSITION_CONSTRAINT": 0.15,
+    "STA_THREADS": null,
+    "MAX_TRANSITION_CONSTRAINT": 0.75,
+    "STA_MAX_VIOLATOR_COUNT": null,
+    "VDD_NETS": null,
+    "FILL_CELLS": [
+        "sky130_fd_sc_hd__fill_2",
+        "sky130_fd_sc_hd__fill_1"
+    ],
+    "PAD_FAKE_SITES": null,
+    "PLACE_SITE": "unithd",
+    "MAX_FANOUT_CONSTRAINT": 10,
+    "EXTRA_GDS": null,
+    "DIODE_CELL": "sky130_fd_sc_hd__diode_2/DIODE",
+    "LIB": {
+        "*_tt_025C_1v80": [
+            "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+        ],
+        "*_ss_100C_1v60": [
+            "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib"
+        ],
+        "*_ff_n40C_1v95": [
+            "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib"
+        ]
+    },
+    "PNR_CORNERS": null,
+    "EXTRA_SPICE_MODELS": null,
+    "PAD_GDS": null,
+    "WELLTAP_CELL": "sky130_fd_sc_hd__tapvpwrvgnd_1",
+    "SYNTH_DRIVING_CELL": "sky130_fd_sc_hd__inv_2/Y",
+    "ENDCAP_CELL": "sky130_fd_sc_hd__decap_3",
+    "IO_DELAY_CONSTRAINT": 20,
+    "SCL_POWER_PINS": [
+        "VPWR",
+        "VPB"
+    ],
+    "TIME_DERATING_CONSTRAINT": 5,
+    "EXTRA_EXCLUDED_CELLS": null,
+    "GND_NETS": null,
+    "PAD_BONDPAD_OFFSETS": null,
+    "DIE_AREA": [
+        0,
+        0,
+        161,
+        111.52
+    ],
+    "CLOCK_WIRE_RC_LAYERS": null,
+    "PNR_EXCLUDED_CELL_FILE": "/pdk/sky130A/libs.tech/openlane/sky130_fd_sc_hd/drc_exclude.cells",
+    "EXTRA_CDLS": null,
+    "RT_MAX_LAYER": "met4",
+    "PDK": "sky130A",
+    "MACROS": null,
+    "FALLBACK_SDC": "/nix/store/8y4m6wgn5kqlbig1qwnwbxijqqp0jwib-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc",
+    "SYNTH_BUFFER_CELL": "sky130_fd_sc_hd__buf_2/A/X",
+    "CLOCK_NET": null,
+    "PAD_VERILOG_MODELS": null,
+    "LAYERS_RC": null,
+    "CLOCK_UNCERTAINTY_CONSTRAINT": 0.25,
+    "EXTRA_LIBS": null,
+    "SYNTH_EXCLUDED_CELL_FILE": "/pdk/sky130A/libs.tech/openlane/sky130_fd_sc_hd/no_synth.cells",
+    "PDN_MACRO_CONNECTIONS": null,
+    "CELL_BB_VERILOG_MODELS": [
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd__blackbox.v",
+        "/pdk/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd__blackbox_pp.v"
+    ],
+    "PAD_CORNER": null,
+    "DESIGN_DIR": "/work/design/src",
+    "PAD_CDLS": null,
+    "meta": {
+        "librelane_version": "3.0.14",
+        "step": "OpenROAD.STAPostPNR"
+    }
+}

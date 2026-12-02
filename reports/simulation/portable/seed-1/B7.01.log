@@ -1,0 +1,8 @@
+
+VARIANT B7.01 1000-bytes-each top=core a=1000 b=1173808333 c=999289944 cfg=3 code=36877 rate=115200 delta=0 phase=2177 payload=0 random=True diagnostic=False frame_budget=1350 fixed_ns=100000 seed=1 deadline_ns=121020850
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B7.01 --tuple 1000-bytes-each
+$ vvp <LOCAL_PATH> +case=B7.01 +variant=1000-bytes-each +a=1000 +b=1173808333 +c=999289944 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=2177 +payload=0 +seed=1 +deadline=121020850
+OBS DUPLEX expected_each=1000 TX=1000 RX=1000 TX_seed=45f6e4cd RX_seed=3b8ff458 phase_ns=2177
+RESULT B7.01 1000-bytes-each checks=272716 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 89184761000 (1ps)
+exit=0

@@ -1,0 +1,69 @@
+Lượt 20261202_165249, Questa 2021.2_1, suite public, seed 1.
+$ sha256sum -c nominal.sha256
+apb_uart.nl.v: OK
+apb_uart__nom_ff_n40C_1v95.sdf: OK
+apb_uart__nom_ss_100C_1v60.sdf: OK
+apb_uart__nom_tt_025C_1v80.sdf: OK
+tt P1.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P1.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P1.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P2.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P2.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P2.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P3.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P3.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P3.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P3.4 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P4.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P4.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P4.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P4.4 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P4.5 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P5.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P5.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P6.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P6.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt P7.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_tt_025C_1v80.sdf
+tt: {'PASS': 20}; checks=565688
+ss P1.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P1.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P1.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P2.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P2.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P2.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P3.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P3.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P3.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P3.4 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P4.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P4.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P4.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P4.4 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P4.5 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P5.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P5.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P6.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P6.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss P7.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ss_100C_1v60.sdf
+ss: {'PASS': 20}; checks=565688
+ff P1.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P1.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P1.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P2.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P2.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P2.3 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P3.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P3.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P3.3 FAIL: 1 setup violation(s) at _1120_; functional errors=0, sim.status=0, vsim.rc=0
+ff P3.4 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P4.1 FAIL: 8 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P4.2 FAIL: 3 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P4.3 FAIL: 4 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P4.4 FAIL: 6 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P4.5 FAIL: 3 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P5.1 FAIL: 2 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P5.2 FAIL: 1 setup violation(s) at _1122_; functional errors=0, sim.status=0, vsim.rc=0
+ff P6.1 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P6.2 validated, 37 known SDF port diagnostics, source apb_uart__nom_ff_n40C_1v95.sdf
+ff P7.1 FAIL: 9 setup violation(s) at _1122_; functional errors=301783, sim.status=1, vsim.rc=1
+ff: {'PASS': 11, 'FAIL': 9}; checks=564969

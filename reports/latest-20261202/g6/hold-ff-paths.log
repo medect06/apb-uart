@@ -1,0 +1,44 @@
+Startpoint: _1372_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1371_ (rising edge-triggered flip-flop clocked by clk)
+                                       -0.0207   slack (VIOLATED)
+Startpoint: _1368_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1367_ (rising edge-triggered flip-flop clocked by clk)
+                                       -0.0134   slack (VIOLATED)
+Startpoint: _1370_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1369_ (rising edge-triggered flip-flop clocked by clk)
+                                       -0.0134   slack (VIOLATED)
+5912:  sky130_fd_sc_hd__dfrtp_2 _1367_ (
+5913-    .CLK(clk),
+5914-    .D(\u_spi2apb.u_mosi_sync.meta ),
+5915-    .Q(\u_spi2apb.u_mosi_sync.sync_ff ),
+5916-    .RESET_B(eco_buf_081_x)
+--
+5918:  sky130_fd_sc_hd__dfrtp_2 _1368_ (
+5919-    .CLK(clk),
+5920-    .D(ui_in[4]),
+5921-    .Q(\u_spi2apb.u_mosi_sync.meta ),
+5922-    .RESET_B(eco_buf_081_x)
+--
+5924:  sky130_fd_sc_hd__dfrtp_2 _1369_ (
+5925-    .CLK(clk),
+5926-    .D(\u_spi2apb.u_sclk_sync.meta ),
+5927-    .Q(\u_spi2apb.u_sclk_sync.sync_ff ),
+5928-    .RESET_B(eco_buf_081_x)
+--
+5930:  sky130_fd_sc_hd__dfrtp_2 _1370_ (
+5931-    .CLK(clk),
+5932-    .D(ui_in[3]),
+5933-    .Q(\u_spi2apb.u_sclk_sync.meta ),
+5934-    .RESET_B(eco_buf_082_x)
+--
+5936:  sky130_fd_sc_hd__dfstp_2 _1371_ (
+5937-    .CLK(clk),
+5938-    .D(\u_spi2apb.u_cs_sync.meta ),
+5939-    .Q(\u_spi2apb.u_cs_sync.sync_ff ),
+5940-    .SET_B(eco_buf_082_x)
+--
+5942:  sky130_fd_sc_hd__dfstp_2 _1372_ (
+5943-    .CLK(clk),
+5944-    .D(ui_in[2]),
+5945-    .Q(\u_spi2apb.u_cs_sync.meta ),
+5946-    .SET_B(eco_buf_082_x)

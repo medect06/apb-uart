@@ -1,0 +1,66 @@
+
+VARIANT SPI.05 adjacent-d-2-p7 top=spi a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=-2 phase=7 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case SPI.05 --tuple adjacent-d-2-p7
+$ vvp <LOCAL_PATH> +case=SPI.05 +variant=adjacent-d-2-p7 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=-2 +phase=7 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=7 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=01 phase_ns=7 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=01 phase_ns=7 MOSI_data=00000000 MISO=0000000000ca00
+OBS SPI_FRAME cmd=04 phase_ns=7 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.05 adjacent-d-2-p7 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 274368000 (1ps)
+exit=0
+
+VARIANT SPI.05 adjacent-d+2-p7 top=spi a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=2 phase=7 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case SPI.05 --tuple adjacent-d+2-p7
+$ vvp <LOCAL_PATH> +case=SPI.05 +variant=adjacent-d+2-p7 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=2 +phase=7 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=7 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=01 phase_ns=7 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=01 phase_ns=7 MOSI_data=00000000 MISO=0000000000ca00
+OBS SPI_FRAME cmd=04 phase_ns=7 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.05 adjacent-d+2-p7 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 270008000 (1ps)
+exit=0
+
+VARIANT SPI.05 adjacent-d-2-p17 top=spi a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=-2 phase=17 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case SPI.05 --tuple adjacent-d-2-p17
+$ vvp <LOCAL_PATH> +case=SPI.05 +variant=adjacent-d-2-p17 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=-2 +phase=17 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=17 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=0000000000ca00
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.05 adjacent-d-2-p17 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 274378000 (1ps)
+exit=0
+
+VARIANT SPI.05 adjacent-d+2-p17 top=spi a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=2 phase=17 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case SPI.05 --tuple adjacent-d+2-p17
+$ vvp <LOCAL_PATH> +case=SPI.05 +variant=adjacent-d+2-p17 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=2 +phase=17 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=17 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=0000000000ca00
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.05 adjacent-d+2-p17 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 270018000 (1ps)
+exit=0
+
+VARIANT SPI.05 adjacent-d-2-p31 top=spi a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=-2 phase=31 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case SPI.05 --tuple adjacent-d-2-p31
+$ vvp <LOCAL_PATH> +case=SPI.05 +variant=adjacent-d-2-p31 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=-2 +phase=31 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=31 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=01 phase_ns=31 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=01 phase_ns=31 MOSI_data=00000000 MISO=0000000000ca00
+OBS SPI_FRAME cmd=04 phase_ns=31 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.05 adjacent-d-2-p31 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 274352000 (1ps)
+exit=0
+
+VARIANT SPI.05 adjacent-d+2-p31 top=spi a=0 b=0 c=0 cfg=31 code=36877 rate=115200 delta=2 phase=31 payload=53 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case SPI.05 --tuple adjacent-d+2-p31
+$ vvp <LOCAL_PATH> +case=SPI.05 +variant=adjacent-d+2-p31 +a=0 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=2 +phase=31 +payload=53 +seed=0 +deadline=4391440
+OBS SPI_FRAME cmd=82 phase_ns=31 MOSI_data=0000001f MISO=00000000000000
+OBS SPI_FRAME cmd=01 phase_ns=31 MOSI_data=00000000 MISO=00000000003500
+OBS SPI_FRAME cmd=01 phase_ns=31 MOSI_data=00000000 MISO=0000000000ca00
+OBS SPI_FRAME cmd=04 phase_ns=31 MOSI_data=00000000 MISO=00000000000100
+RESULT SPI.05 adjacent-d+2-p31 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 269992000 (1ps)
+exit=0

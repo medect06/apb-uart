@@ -1,0 +1,24 @@
+
+VARIANT B7.02 32-bytes-p7 top=core a=32 b=4258727250 c=2464946209 cfg=3 code=36877 rate=115200 delta=0 phase=7 payload=0 random=True diagnostic=False frame_budget=64 fixed_ns=100000 seed=1 deadline_ns=5832544
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B7.02 --tuple 32-bytes-p7
+$ vvp <LOCAL_PATH> +case=B7.02 +variant=32-bytes-p7 +a=32 +b=4258727250 +c=2464946209 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=1 +deadline=5832544
+OBS DUPLEX expected_each=32 TX=32 RX=32 TX_seed=fdd70552 RX_seed=92ec1821 phase_ns=7
+RESULT B7.02 32-bytes-p7 checks=11284 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 2900041000 (1ps)
+exit=0
+
+VARIANT B7.02 32-bytes-p17417 top=core a=32 b=20809049 c=1485758561 cfg=3 code=36877 rate=115200 delta=0 phase=17417 payload=0 random=True diagnostic=False frame_budget=64 fixed_ns=100000 seed=1 deadline_ns=5832544
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B7.02 --tuple 32-bytes-p17417
+$ vvp <LOCAL_PATH> +case=B7.02 +variant=32-bytes-p17417 +a=32 +b=20809049 +c=1485758561 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17417 +payload=0 +seed=1 +deadline=5832544
+OBS DUPLEX expected_each=32 TX=32 RX=32 TX_seed=013d8559 RX_seed=588ee061 phase_ns=17417
+RESULT B7.02 32-bytes-p17417 checks=5761 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 3443001000 (1ps)
+exit=0
+
+VARIANT B7.02 32-bytes-p43517 top=core a=32 b=486257803 c=3027201919 cfg=3 code=36877 rate=115200 delta=0 phase=43517 payload=0 random=True diagnostic=False frame_budget=64 fixed_ns=100000 seed=1 deadline_ns=5832544
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B7.02 --tuple 32-bytes-p43517
+$ vvp <LOCAL_PATH> +case=B7.02 +variant=32-bytes-p43517 +a=32 +b=486257803 +c=3027201919 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=43517 +payload=0 +seed=1 +deadline=5832544
+OBS DUPLEX expected_each=32 TX=32 RX=32 TX_seed=1cfbb48b RX_seed=b46f6f7f phase_ns=43517
+RESULT B7.02 32-bytes-p43517 checks=5824 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 4277561000 (1ps)
+exit=0

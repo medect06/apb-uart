@@ -1,0 +1,15 @@
+archived gold matched 10 V3 files; gate model 5064a89685304349c03942838acb0cb946770a8e742d10750000072a1af626f4 netlist 9da96c2e3a81b810d53d60951d89e89cf1899a1de2089e15a01bc8a82c24c946
+submitted gold matched 10 V3 files; gate model 5064a89685304349c03942838acb0cb946770a8e742d10750000072a1af626f4 netlist 930bffe9a7704d1238f28dcfad6313197705d814b87b4e6c2a01aa6d316d99b3
+review gold matched 10 V3 files; gate model 5064a89685304349c03942838acb0cb946770a8e742d10750000072a1af626f4 netlist 930bffe9a7704d1238f28dcfad6313197705d814b87b4e6c2a01aa6d316d99b3
+Proof identical across all three after normalizing only verilog paths
+SDC commands {'create_clock': 1, 'set_clock_transition': 1, 'set_clock_uncertainty': 1, 'set_input_delay': 18, 'set_output_delay': 24, 'set_load': 24, 'set_driving_cell': 19, 'set_timing_derate': 2, 'set_max_transition': 1, 'set_max_capacitance': 1, 'set_max_fanout': 1}
+create_clock -name clk -period 40.0000 [get_ports {clk}]
+set_clock_transition 0.1500 [get_clocks {clk}]
+set_clock_uncertainty 0.2500 clk
+set_load -pin_load 0.0334 [get_ports {uio_oe[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {clk}]
+set_timing_derate -early 0.9500
+set_timing_derate -late 1.0500
+set_max_transition 0.7500 [current_design]
+set_max_capacitance 0.2000 [current_design]
+set_max_fanout 10.0000 [current_design]

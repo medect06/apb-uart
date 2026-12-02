@@ -1,0 +1,11 @@
+
+VARIANT B3.04 217-to-216 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=85 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B3.04 --tuple 217-to-216
+$ vvp <LOCAL_PATH> +case=B3.04 +variant=217-to-216 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=85 +seed=0 +deadline=3682840
+OBS TX_DONE expected_end_ns=88020.000 last_busy_ns=87980.000 first_done_ns=88060.000
+OBS TX_BAUD clocks=217.000 nominal=115200 measured_rate=115207.373 measured_edges=10
+OBS TX_DONE expected_end_ns=175100.000 last_busy_ns=175100.000 first_done_ns=175180.000
+OBS TX_BAUD clocks=216.000 nominal=115200 measured_rate=115740.741 measured_edges=10
+RESULT B3.04 217-to-216 checks=515 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 175241000 (1ps)
+exit=0

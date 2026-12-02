@@ -1,0 +1,28 @@
+
+VARIANT B4.03 parity top=core a=1 b=0 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=17 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.03 --tuple parity
+$ vvp <LOCAL_PATH> +case=B4.03 +variant=parity +a=1 +b=0 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=150 +seed=0 +deadline=4391440
+RESULT B4.03 parity checks=36 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 218201000 (1ps)
+exit=0
+
+VARIANT B4.03 stop1 top=core a=0 b=1 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=17 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.03 --tuple stop1
+$ vvp <LOCAL_PATH> +case=B4.03 +variant=stop1 +a=0 +b=1 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=150 +seed=0 +deadline=4391440
+RESULT B4.03 stop1 checks=36 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 218201000 (1ps)
+exit=0
+
+VARIANT B4.03 stop2 top=core a=0 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=17 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.03 --tuple stop2
+$ vvp <LOCAL_PATH> +case=B4.03 +variant=stop2 +a=0 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=150 +seed=0 +deadline=4391440
+RESULT B4.03 stop2 checks=36 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 218201000 (1ps)
+exit=0
+
+VARIANT B4.03 both top=core a=1 b=2 c=0 cfg=31 code=36877 rate=115200 delta=0 phase=17 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=4391440
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B4.03 --tuple both
+$ vvp <LOCAL_PATH> +case=B4.03 +variant=both +a=1 +b=2 +c=0 +cfg=31 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=150 +seed=0 +deadline=4391440
+RESULT B4.03 both checks=36 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 218201000 (1ps)
+exit=0

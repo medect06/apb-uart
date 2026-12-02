@@ -1,0 +1,39 @@
+
+VARIANT SPI.04 duplex-p7 top=spi a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=7 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.04 --tuple duplex-p7
+$ vvp <LOCAL_PATH> +case=SPI.04 +variant=duplex-p7 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=150 +seed=0 +deadline=3682840
+OBS SPI_FRAME cmd=82 phase_ns=7 MOSI_data=00000003 MISO=00000000000000
+OBS SPI_FRAME cmd=86 phase_ns=7 MOSI_data=00000002 MISO=00000000000000
+OBS SPI_FRAME cmd=80 phase_ns=7 MOSI_data=00000096 MISO=00000000000000
+OBS SPI_FRAME cmd=83 phase_ns=7 MOSI_data=00000001 MISO=00000000000000
+OBS SPI_FRAME cmd=04 phase_ns=7 MOSI_data=00000000 MISO=00000000000300
+OBS SPI_FRAME cmd=01 phase_ns=7 MOSI_data=00000000 MISO=00000000006900
+RESULT SPI.04 duplex-p7 checks=23 errors=0 last=SPI_RXDATA_CLEARS_IRQ
+<LOCAL_PATH> $finish called at 219528000 (1ps)
+exit=0
+
+VARIANT SPI.04 duplex-p17 top=spi a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=17 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.04 --tuple duplex-p17
+$ vvp <LOCAL_PATH> +case=SPI.04 +variant=duplex-p17 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=150 +seed=0 +deadline=3682840
+OBS SPI_FRAME cmd=82 phase_ns=17 MOSI_data=00000003 MISO=00000000000000
+OBS SPI_FRAME cmd=86 phase_ns=17 MOSI_data=00000002 MISO=00000000000000
+OBS SPI_FRAME cmd=80 phase_ns=17 MOSI_data=00000096 MISO=00000000000000
+OBS SPI_FRAME cmd=83 phase_ns=17 MOSI_data=00000001 MISO=00000000000000
+OBS SPI_FRAME cmd=04 phase_ns=17 MOSI_data=00000000 MISO=00000000000300
+OBS SPI_FRAME cmd=01 phase_ns=17 MOSI_data=00000000 MISO=00000000006900
+RESULT SPI.04 duplex-p17 checks=23 errors=0 last=SPI_RXDATA_CLEARS_IRQ
+<LOCAL_PATH> $finish called at 219498000 (1ps)
+exit=0
+
+VARIANT SPI.04 duplex-p31 top=spi a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=31 payload=150 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.04 --tuple duplex-p31
+$ vvp <LOCAL_PATH> +case=SPI.04 +variant=duplex-p31 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=31 +payload=150 +seed=0 +deadline=3682840
+OBS SPI_FRAME cmd=82 phase_ns=31 MOSI_data=00000003 MISO=00000000000000
+OBS SPI_FRAME cmd=86 phase_ns=31 MOSI_data=00000002 MISO=00000000000000
+OBS SPI_FRAME cmd=80 phase_ns=31 MOSI_data=00000096 MISO=00000000000000
+OBS SPI_FRAME cmd=83 phase_ns=31 MOSI_data=00000001 MISO=00000000000000
+OBS SPI_FRAME cmd=04 phase_ns=31 MOSI_data=00000000 MISO=00000000000300
+OBS SPI_FRAME cmd=01 phase_ns=31 MOSI_data=00000000 MISO=00000000006900
+RESULT SPI.04 duplex-p31 checks=23 errors=0 last=SPI_RXDATA_CLEARS_IRQ
+<LOCAL_PATH> $finish called at 219512000 (1ps)
+exit=0

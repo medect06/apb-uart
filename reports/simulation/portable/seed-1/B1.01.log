@@ -1,0 +1,28 @@
+
+VARIANT B1.01 idle top=core a=0 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B1.01 --tuple idle
+$ vvp <LOCAL_PATH> +case=B1.01 +variant=idle +a=0 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B1.01 idle checks=2187 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 166921000 (1ps)
+exit=0
+
+VARIANT B1.01 tx-low top=core a=1 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B1.01 --tuple tx-low
+$ vvp <LOCAL_PATH> +case=B1.01 +variant=tx-low +a=1 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B1.01 tx-low checks=2197 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 167401000 (1ps)
+exit=0
+
+VARIANT B1.01 rx top=core a=2 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B1.01 --tuple rx
+$ vvp <LOCAL_PATH> +case=B1.01 +variant=rx +a=2 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B1.01 rx checks=2192 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 184401000 (1ps)
+exit=0
+
+VARIANT B1.01 irq top=core a=3 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B1.01 --tuple irq
+$ vvp <LOCAL_PATH> +case=B1.01 +variant=irq +a=3 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B1.01 irq checks=2192 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 167081000 (1ps)
+exit=0

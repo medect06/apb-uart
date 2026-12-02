@@ -1,0 +1,28 @@
+
+VARIANT B2.05 b900d-d0000-m1 top=core a=36877 b=0 c=1 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B2.05 --tuple b900d-d0000-m1
+$ vvp <LOCAL_PATH> +case=B2.05 +variant=b900d-d0000-m1 +a=36877 +b=0 +c=1 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B2.05 b900d-d0000-m1 checks=15 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 721000 (1ps)
+exit=0
+
+VARIANT B2.05 b900d-d0001-m1 top=core a=36877 b=1 c=1 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B2.05 --tuple b900d-d0001-m1
+$ vvp <LOCAL_PATH> +case=B2.05 +variant=b900d-d0001-m1 +a=36877 +b=1 +c=1 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B2.05 b900d-d0001-m1 checks=15 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 721000 (1ps)
+exit=0
+
+VARIANT B2.05 b9100-da000-m2 top=core a=37120 b=40960 c=2 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B2.05 --tuple b9100-da000-m2
+$ vvp <LOCAL_PATH> +case=B2.05 +variant=b9100-da000-m2 +a=37120 +b=40960 +c=2 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B2.05 b9100-da000-m2 checks=15 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 721000 (1ps)
+exit=0
+
+VARIANT B2.05 b9100-da001-m3 top=core a=37120 b=40961 c=3 cfg=0 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case B2.05 --tuple b9100-da001-m3
+$ vvp <LOCAL_PATH> +case=B2.05 +variant=b9100-da001-m3 +a=37120 +b=40961 +c=3 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=2620000
+RESULT B2.05 b9100-da001-m3 checks=15 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 721000 (1ps)
+exit=0

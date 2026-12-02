@@ -1,0 +1,592 @@
+
+VARIANT B2.04 idle-m0 top=core a=0 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m0
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m0 +a=0 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m0 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m1 top=core a=0 b=1 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m1
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m1 +a=0 +b=1 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m1 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m2 top=core a=0 b=2 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m2
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m2 +a=0 +b=2 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m2 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m3 top=core a=0 b=3 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m3
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m3 +a=0 +b=3 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m3 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m4 top=core a=0 b=4 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m4
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m4 +a=0 +b=4 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m4 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m5 top=core a=0 b=5 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m5
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m5 +a=0 +b=5 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m5 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m6 top=core a=0 b=6 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m6
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m6 +a=0 +b=6 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m6 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m7 top=core a=0 b=7 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m7
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m7 +a=0 +b=7 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m7 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m8 top=core a=0 b=8 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m8
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m8 +a=0 +b=8 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m8 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-m9 top=core a=0 b=9 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-m9
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-m9 +a=0 +b=9 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-m9 checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-ma top=core a=0 b=10 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-ma
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-ma +a=0 +b=10 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-ma checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-mb top=core a=0 b=11 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-mb
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-mb +a=0 +b=11 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-mb checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-mc top=core a=0 b=12 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-mc
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-mc +a=0 +b=12 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-mc checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-md top=core a=0 b=13 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-md
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-md +a=0 +b=13 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-md checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-me top=core a=0 b=14 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-me
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-me +a=0 +b=14 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-me checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 idle-mf top=core a=0 b=15 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple idle-mf
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=idle-mf +a=0 +b=15 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 idle-mf checks=28 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 1081000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m0-cfg-first top=core a=1 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m0-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m0-cfg-first +a=1 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m0-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m0-baud-first top=core a=1 b=0 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m0-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m0-baud-first +a=1 +b=0 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m0-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m1-cfg-first top=core a=1 b=1 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m1-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m1-cfg-first +a=1 +b=1 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m1-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m1-baud-first top=core a=1 b=1 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m1-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m1-baud-first +a=1 +b=1 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m1-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m2-cfg-first top=core a=1 b=2 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m2-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m2-cfg-first +a=1 +b=2 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m2-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m2-baud-first top=core a=1 b=2 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m2-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m2-baud-first +a=1 +b=2 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m2-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m3-cfg-first top=core a=1 b=3 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m3-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m3-cfg-first +a=1 +b=3 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m3-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m3-baud-first top=core a=1 b=3 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m3-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m3-baud-first +a=1 +b=3 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m3-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m4-cfg-first top=core a=1 b=4 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m4-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m4-cfg-first +a=1 +b=4 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m4-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m4-baud-first top=core a=1 b=4 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m4-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m4-baud-first +a=1 +b=4 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m4-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m5-cfg-first top=core a=1 b=5 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m5-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m5-cfg-first +a=1 +b=5 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m5-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m5-baud-first top=core a=1 b=5 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m5-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m5-baud-first +a=1 +b=5 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m5-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m6-cfg-first top=core a=1 b=6 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m6-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m6-cfg-first +a=1 +b=6 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m6-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m6-baud-first top=core a=1 b=6 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m6-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m6-baud-first +a=1 +b=6 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m6-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m7-cfg-first top=core a=1 b=7 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m7-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m7-cfg-first +a=1 +b=7 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m7-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m7-baud-first top=core a=1 b=7 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m7-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m7-baud-first +a=1 +b=7 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m7-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m8-cfg-first top=core a=1 b=8 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m8-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m8-cfg-first +a=1 +b=8 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m8-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m8-baud-first top=core a=1 b=8 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m8-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m8-baud-first +a=1 +b=8 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m8-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m9-cfg-first top=core a=1 b=9 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m9-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m9-cfg-first +a=1 +b=9 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m9-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-m9-baud-first top=core a=1 b=9 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-m9-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-m9-baud-first +a=1 +b=9 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-m9-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-ma-cfg-first top=core a=1 b=10 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-ma-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-ma-cfg-first +a=1 +b=10 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-ma-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-ma-baud-first top=core a=1 b=10 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-ma-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-ma-baud-first +a=1 +b=10 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-ma-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-mb-cfg-first top=core a=1 b=11 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-mb-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-mb-cfg-first +a=1 +b=11 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-mb-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-mb-baud-first top=core a=1 b=11 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-mb-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-mb-baud-first +a=1 +b=11 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-mb-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-mc-cfg-first top=core a=1 b=12 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-mc-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-mc-cfg-first +a=1 +b=12 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-mc-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-mc-baud-first top=core a=1 b=12 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-mc-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-mc-baud-first +a=1 +b=12 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-mc-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-md-cfg-first top=core a=1 b=13 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-md-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-md-cfg-first +a=1 +b=13 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-md-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-md-baud-first top=core a=1 b=13 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-md-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-md-baud-first +a=1 +b=13 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-md-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-me-cfg-first top=core a=1 b=14 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-me-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-me-cfg-first +a=1 +b=14 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-me-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-me-baud-first top=core a=1 b=14 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-me-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-me-baud-first +a=1 +b=14 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-me-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-mf-cfg-first top=core a=1 b=15 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-mf-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-mf-cfg-first +a=1 +b=15 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-mf-cfg-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 tx-mf-baud-first top=core a=1 b=15 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple tx-mf-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=tx-mf-baud-first +a=1 +b=15 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+RESULT B2.04 tx-mf-baud-first checks=66 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 88601000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m0-cfg-first top=core a=2 b=0 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m0-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m0-cfg-first +a=2 +b=0 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m0-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m0-baud-first top=core a=2 b=0 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m0-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m0-baud-first +a=2 +b=0 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m0-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m1-cfg-first top=core a=2 b=1 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m1-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m1-cfg-first +a=2 +b=1 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m1-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m1-baud-first top=core a=2 b=1 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m1-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m1-baud-first +a=2 +b=1 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m1-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m2-cfg-first top=core a=2 b=2 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m2-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m2-cfg-first +a=2 +b=2 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m2-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m2-baud-first top=core a=2 b=2 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m2-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m2-baud-first +a=2 +b=2 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m2-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m3-cfg-first top=core a=2 b=3 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m3-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m3-cfg-first +a=2 +b=3 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m3-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m3-baud-first top=core a=2 b=3 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m3-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m3-baud-first +a=2 +b=3 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m3-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m4-cfg-first top=core a=2 b=4 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m4-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m4-cfg-first +a=2 +b=4 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m4-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m4-baud-first top=core a=2 b=4 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m4-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m4-baud-first +a=2 +b=4 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m4-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m5-cfg-first top=core a=2 b=5 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m5-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m5-cfg-first +a=2 +b=5 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m5-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m5-baud-first top=core a=2 b=5 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m5-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m5-baud-first +a=2 +b=5 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m5-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m6-cfg-first top=core a=2 b=6 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m6-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m6-cfg-first +a=2 +b=6 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m6-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m6-baud-first top=core a=2 b=6 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m6-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m6-baud-first +a=2 +b=6 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m6-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m7-cfg-first top=core a=2 b=7 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m7-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m7-cfg-first +a=2 +b=7 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m7-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m7-baud-first top=core a=2 b=7 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m7-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m7-baud-first +a=2 +b=7 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m7-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m8-cfg-first top=core a=2 b=8 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m8-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m8-cfg-first +a=2 +b=8 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m8-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m8-baud-first top=core a=2 b=8 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m8-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m8-baud-first +a=2 +b=8 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m8-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m9-cfg-first top=core a=2 b=9 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m9-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m9-cfg-first +a=2 +b=9 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m9-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-m9-baud-first top=core a=2 b=9 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-m9-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-m9-baud-first +a=2 +b=9 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-m9-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-ma-cfg-first top=core a=2 b=10 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-ma-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-ma-cfg-first +a=2 +b=10 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-ma-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-ma-baud-first top=core a=2 b=10 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-ma-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-ma-baud-first +a=2 +b=10 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-ma-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-mb-cfg-first top=core a=2 b=11 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-mb-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-mb-cfg-first +a=2 +b=11 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-mb-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-mb-baud-first top=core a=2 b=11 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-mb-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-mb-baud-first +a=2 +b=11 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-mb-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-mc-cfg-first top=core a=2 b=12 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-mc-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-mc-cfg-first +a=2 +b=12 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-mc-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-mc-baud-first top=core a=2 b=12 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-mc-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-mc-baud-first +a=2 +b=12 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-mc-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-md-cfg-first top=core a=2 b=13 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-md-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-md-cfg-first +a=2 +b=13 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-md-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-md-baud-first top=core a=2 b=13 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-md-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-md-baud-first +a=2 +b=13 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-md-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-me-cfg-first top=core a=2 b=14 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-me-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-me-cfg-first +a=2 +b=14 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-me-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-me-baud-first top=core a=2 b=14 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-me-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-me-baud-first +a=2 +b=14 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-me-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-mf-cfg-first top=core a=2 b=15 c=0 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-mf-cfg-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-mf-cfg-first +a=2 +b=15 +c=0 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-mf-cfg-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0
+
+VARIANT B2.04 rx-mf-baud-first top=core a=2 b=15 c=1 cfg=3 code=36877 rate=115200 delta=0 phase=0 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=3682840
+REPRODUCE python3 verification/boundary/run.py --seed 1 --case B2.04 --tuple rx-mf-baud-first
+$ vvp <LOCAL_PATH> +case=B2.04 +variant=rx-mf-baud-first +a=2 +b=15 +c=1 +cfg=3 +code=36877 +rate=115200 +delta=0 +phase=0 +payload=0 +seed=0 +deadline=3682840
+OBS UNRESOLVED E4_RX_EXACT_IDLE last_busy_STAT_ns=82620.000 first_idle_STAT_ns=82700.000 first_following_write_ns=82820.000
+RESULT B2.04 rx-mf-baud-first checks=2474 errors=0 last=APB_IDLE
+<LOCAL_PATH> $finish called at 87401000 (1ps)
+exit=0

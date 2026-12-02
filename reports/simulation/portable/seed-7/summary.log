@@ -1,0 +1,37 @@
+seed=7 planned=1234 selected=1234 skipped=0 completed=1234 missing=0 duplicates=0 checks=1182195
+DIAGNOSTIC=6
+PASS=1228
+observations_OPEN_SOURCE=6
+observations_UNRESOLVED=32
+B1.01 selected=4 completed=4 PASS=4
+B1.02 selected=80 completed=80 PASS=80
+B1.03 selected=1 completed=1 PASS=1
+B2.01 selected=80 completed=80 PASS=80
+B2.02 selected=32 completed=32 PASS=32
+B2.03 selected=32 completed=32 PASS=32
+B2.04 selected=80 completed=80 PASS=80
+B2.05 selected=4 completed=4 PASS=4
+B3.01 selected=168 completed=168 PASS=168
+B3.02 selected=72 completed=72 PASS=72
+B3.03 selected=5 completed=5 PASS=5
+B3.04 selected=1 completed=1 PASS=1
+B3.05 selected=3 completed=3 PASS=3
+B3.06 selected=2 completed=2 PASS=2
+B4.01 selected=504 completed=504 PASS=504
+B4.02 selected=8 completed=8 PASS=8
+B4.03 selected=4 completed=4 PASS=4
+B4.04 selected=3 completed=3 PASS=3
+B4.05 selected=1 completed=1 PASS=1
+B4.06 selected=6 completed=6 PASS=6
+B5.01 selected=4 completed=4 PASS=4
+B5.02 selected=6 completed=6 DIAGNOSTIC=6
+B6.01 selected=40 completed=40 PASS=40
+B6.02 selected=64 completed=64 PASS=64
+B7.01 selected=1 completed=1 PASS=1
+B7.02 selected=3 completed=3 PASS=3
+SPI.01 selected=6 completed=6 PASS=6
+SPI.02 selected=6 completed=6 PASS=6
+SPI.03 selected=3 completed=3 PASS=3
+SPI.04 selected=3 completed=3 PASS=3
+SPI.05 selected=6 completed=6 PASS=6
+SPI.06 selected=2 completed=2 PASS=2

@@ -1,0 +1,78 @@
+
+VARIANT SPI.02 write-n47-p7 top=spi a=47 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.02 --tuple write-n47-p7
+$ vvp <LOCAL_PATH> +case=SPI.02 +variant=write-n47-p7 +a=47 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=2620000
+OBS SPI_FRAME cmd=85 phase_ns=7 MOSI_data=0000800d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=7 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_ABORT cmd=85 rises=47 phase_ns=7 hold_pclk=16 rx_done=0
+OBS SPI_FRAME cmd=05 phase_ns=7 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_FRAME cmd=85 phase_ns=7 MOSI_data=0000900d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=7 MOSI_data=00000000 MISO=00000000900d00
+RESULT SPI.02 write-n47-p7 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 133008000 (1ps)
+exit=0
+
+VARIANT SPI.02 write-n48-p7 top=spi a=48 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=7 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.02 --tuple write-n48-p7
+$ vvp <LOCAL_PATH> +case=SPI.02 +variant=write-n48-p7 +a=48 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=7 +payload=0 +seed=0 +deadline=2620000
+OBS SPI_FRAME cmd=85 phase_ns=7 MOSI_data=0000800d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=7 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_ABORT cmd=85 rises=48 phase_ns=7 hold_pclk=16 rx_done=0
+OBS SPI_FRAME cmd=05 phase_ns=7 MOSI_data=00000000 MISO=00000000c0a200
+OBS SPI_FRAME cmd=85 phase_ns=7 MOSI_data=0000900d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=7 MOSI_data=00000000 MISO=00000000900d00
+RESULT SPI.02 write-n48-p7 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 133408000 (1ps)
+exit=0
+
+VARIANT SPI.02 write-n47-p17 top=spi a=47 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.02 --tuple write-n47-p17
+$ vvp <LOCAL_PATH> +case=SPI.02 +variant=write-n47-p17 +a=47 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=2620000
+OBS SPI_FRAME cmd=85 phase_ns=17 MOSI_data=0000800d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=17 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_ABORT cmd=85 rises=47 phase_ns=17 hold_pclk=16 rx_done=0
+OBS SPI_FRAME cmd=05 phase_ns=17 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_FRAME cmd=85 phase_ns=17 MOSI_data=0000900d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=17 MOSI_data=00000000 MISO=00000000900d00
+RESULT SPI.02 write-n47-p17 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 133018000 (1ps)
+exit=0
+
+VARIANT SPI.02 write-n48-p17 top=spi a=48 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=17 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.02 --tuple write-n48-p17
+$ vvp <LOCAL_PATH> +case=SPI.02 +variant=write-n48-p17 +a=48 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=17 +payload=0 +seed=0 +deadline=2620000
+OBS SPI_FRAME cmd=85 phase_ns=17 MOSI_data=0000800d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=17 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_ABORT cmd=85 rises=48 phase_ns=17 hold_pclk=16 rx_done=0
+OBS SPI_FRAME cmd=05 phase_ns=17 MOSI_data=00000000 MISO=00000000c0a200
+OBS SPI_FRAME cmd=85 phase_ns=17 MOSI_data=0000900d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=17 MOSI_data=00000000 MISO=00000000900d00
+RESULT SPI.02 write-n48-p17 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 133418000 (1ps)
+exit=0
+
+VARIANT SPI.02 write-n47-p31 top=spi a=47 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=31 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.02 --tuple write-n47-p31
+$ vvp <LOCAL_PATH> +case=SPI.02 +variant=write-n47-p31 +a=47 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=31 +payload=0 +seed=0 +deadline=2620000
+OBS SPI_FRAME cmd=85 phase_ns=31 MOSI_data=0000800d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=31 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_ABORT cmd=85 rises=47 phase_ns=31 hold_pclk=16 rx_done=0
+OBS SPI_FRAME cmd=05 phase_ns=31 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_FRAME cmd=85 phase_ns=31 MOSI_data=0000900d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=31 MOSI_data=00000000 MISO=00000000900d00
+RESULT SPI.02 write-n47-p31 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 133032000 (1ps)
+exit=0
+
+VARIANT SPI.02 write-n48-p31 top=spi a=48 b=0 c=0 cfg=0 code=36877 rate=115200 delta=0 phase=31 payload=0 random=False diagnostic=False frame_budget=40 fixed_ns=100000 seed=n/a deadline_ns=2620000
+REPRODUCE python3 verification/boundary/run.py --seed 7 --case SPI.02 --tuple write-n48-p31
+$ vvp <LOCAL_PATH> +case=SPI.02 +variant=write-n48-p31 +a=48 +b=0 +c=0 +cfg=0 +code=36877 +rate=115200 +delta=0 +phase=31 +payload=0 +seed=0 +deadline=2620000
+OBS SPI_FRAME cmd=85 phase_ns=31 MOSI_data=0000800d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=31 MOSI_data=00000000 MISO=00000000800d00
+OBS SPI_ABORT cmd=85 rises=48 phase_ns=31 hold_pclk=16 rx_done=0
+OBS SPI_FRAME cmd=05 phase_ns=31 MOSI_data=00000000 MISO=00000000c0a200
+OBS SPI_FRAME cmd=85 phase_ns=31 MOSI_data=0000900d MISO=00000000000000
+OBS SPI_FRAME cmd=05 phase_ns=31 MOSI_data=00000000 MISO=00000000900d00
+RESULT SPI.02 write-n48-p31 checks=12 errors=0 last=SPI_ALL_SEVEN_BYTES
+<LOCAL_PATH> $finish called at 133432000 (1ps)
+exit=0

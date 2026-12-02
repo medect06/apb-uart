@@ -1,0 +1,13 @@
+Failed to load tclreadline.tcl
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+CORNER=tt setup_ws=23.4015 setup_tns=0.0000 hold_ws=0.0958 hold_tns=0.0000 max_slew=0 max_cap=0 max_fanout=0
+worst slack max 23.4015
+worst slack min 0.0958
+tns max 0.0000
+tns min 0.0000

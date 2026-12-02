@@ -1,0 +1,3895 @@
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 17:58:17 on Dec 01,2026
+vcover report -details -codeAll merged.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /tb_top/apb
+=== Design Unit: work.apb_if
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       7         7         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/apb --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/apb_if.sv
+    18              1                    2775009     
+    18              2                    2775009     
+    21              1                     458878     
+    24              1                         27     
+    27              1                         27     
+    27              2                         27     
+    27              3                         27     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_rx_sync
+=== Design Unit: work.uart_sync_2ff
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         3         3         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_rx_sync
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------IF Branch------------------------------------
+    11                                      2669     Count coming in to IF
+    11              1                         54     
+    14              1                          6     
+    17              1                       2609     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       7         7         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_rx_sync --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    10              1                       2669     
+    12              1                         54     
+    13              1                         54     
+    15              1                          6     
+    16              1                          6     
+    18              1                       2609     
+    19              1                       2609     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_cts_sync
+=== Design Unit: work.uart_sync_2ff
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         3         3         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_cts_sync
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------IF Branch------------------------------------
+    11                                       136     Count coming in to IF
+    11              1                         54     
+    14              1                         12     
+    17              1                         70     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       7         7         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_cts_sync --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    10              1                        136     
+    12              1                         54     
+    13              1                         54     
+    15              1                         12     
+    16              1                         12     
+    18              1                         70     
+    19              1                         70     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_apb_regs/u_apb_if
+=== Design Unit: work.uart_apb_decode
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        16        16         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_apb_regs/u_apb_if
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------IF Branch------------------------------------
+    24                                      1705     Count coming in to IF
+    24              1                        980     
+    24              2                        725     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    25                                      1705     Count coming in to IF
+    25              1                        975     
+    25              2                        730     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    30                                    918633     Count coming in to IF
+    30              1                     459210     
+                                          459423     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    31                                    459210     Count coming in to IF
+    31              1                         12     
+    32              1                       1201     
+                                          457997     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    33                                      1201     Count coming in to IF
+    33              1                         22     
+    35              1                        162     
+    39              1                         10     
+    43              1                         14     
+                                             993     All False Count
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    56                                    921220     Count coming in to IF
+    56              1                     458003     
+    56              2                     463217     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      20        20         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_core/u_apb_regs/u_apb_if --
+
+  File <LOCAL_PATH>
+----------------Focused Condition View-------------------
+Line       30 Item    1  (access_en && ~reset_cmd)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       33 Item    1  ((paddr == 4) || (paddr == 16))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       35 Item    1  (~tx_done && (((paddr == 0) && pstrb[0]) || (((paddr == 12) && pstrb[0]) && pwdata[0])))
+Condition totals: 5 of 5 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       39 Item    1  ((~tx_done || rx_busy) && (((paddr == 8) && pstrb[0]) || ((paddr == 20) && |pstrb[1:0])))
+Condition totals: 6 of 6 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       43 Item    1  ((paddr == 20) && (baud_next[11:0] == 0))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       56 Item    1  ((pwrite ~| pslverr) && access_en)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     41        40         1    97.56%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_core/u_apb_regs/u_apb_if --
+
+  File <LOCAL_PATH>
+----------------Focused Expression View-----------------
+Line       18 Item    1  (((~reset_hold && presetn) && psel) && penable)
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       19 Item    1  (((((((paddr == 0) || (paddr == 4)) || (paddr == 8)) || (paddr == 12)) || (paddr == 16)) || (paddr == 20)) || (paddr == 24))
+Expression totals: 7 of 7 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       23 Item    1  (((pwrite && (paddr == 12)) && pstrb[1]) && pwdata[8])
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       48 Item    1  (((access_en && pwrite) && ~pslverr) && ~reset_cmd)
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       49 Item    1  ((write_ok && (paddr == 0)) && pstrb[0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       50 Item    1  ((write_ok && (paddr == 8)) && pstrb[0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       51 Item    1  ((write_ok && (paddr == 20)) && |pstrb[1:0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       52 Item    1  ((write_ok && (paddr == 24)) && pstrb[0])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       53 Item    1  (((write_ok && (paddr == 12)) && pstrb[0]) && pwdata[0])
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       54 Item    1  (access_en && reset_cmd)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       55 Item    1  (((access_en && ~pwrite) && (paddr == 4)) && ~pslverr)
+Expression totals: 3 of 4 input terms covered = 75.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+     access_en         Y
+        pwrite         Y
+  (paddr == 4)         Y
+       pslverr         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         27  access_en_0           -                             
+  Row   2:         16  access_en_1           (~pslverr && (paddr == 4) && ~pwrite)
+  Row   3:         16  pwrite_0              (~pslverr && (paddr == 4) && access_en)
+  Row   4:         25  pwrite_1              access_en                     
+  Row   5:         26  (paddr == 4)_0        (access_en && ~pwrite)        
+  Row   6:         16  (paddr == 4)_1        (~pslverr && (access_en && ~pwrite))
+  Row   7:         16  pslverr_0             ((access_en && ~pwrite) && (paddr == 4))
+  Row   8:    ***0***  pslverr_1             ((access_en && ~pwrite) && (paddr == 4))
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      21        21         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_apb_regs/u_apb_if --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    18              1                     918020     
+    19              1                       1212     
+    23              1                       2060     
+    24              1                       1705     
+    27              1                     918633     
+    29              1                     918633     
+    31              1                         12     
+    34              1                         22     
+    38              1                        162     
+    42              1                         10     
+    44              1                         14     
+    48              1                     919240     
+    49              1                       4125     
+    50              1                       4125     
+    51              1                       4125     
+    52              1                       4125     
+    53              1                       4151     
+    54              1                     917777     
+    55              1                     920001     
+    56              1                     921220     
+    58              1                       1484     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_apb_regs
+=== Design Unit: work.apb_regs
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        27        27         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_apb_regs
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------CASE Branch------------------------------------
+    45                                      2652     Count coming in to CASE
+    46              1                        456     
+    47              1                        446     
+    48              1                        230     
+    49              1                        337     
+    50              1                        963     
+    52              1                        176     
+    53              1                         38     
+    54              1                          6     
+Branch totals: 8 hits of 8 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                        93     Count coming in to IF
+    58              1                         54     
+    59              1                         39     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                      4456     Count coming in to IF
+    62              1                         54     
+    73              1                         12     
+    84              1                       4390     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    85                                      4390     Count coming in to IF
+    85              1                        262     
+                                            4128     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                      4390     Count coming in to IF
+    86              1                        155     
+                                            4235     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    87                                      4390     Count coming in to IF
+    87              1                        167     
+                                            4223     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    88                                      4390     Count coming in to IF
+    88              1                        112     
+                                            4278     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    89                                      4390     Count coming in to IF
+    89              1                        222     
+                                            4168     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    97                                      4390     Count coming in to IF
+    97              1                        221     
+                                            4169     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    98                                       221     Count coming in to IF
+    98              1                        217     
+    103             1                          4     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         1         1    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_core/u_apb_regs --
+
+  File <LOCAL_PATH>
+----------------Focused Condition View-------------------
+Line       98 Item    1  (~rx_done || rxdata_rd)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+     rx_done         Y
+   rxdata_rd         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         14  rx_done_0             -                             
+  Row   2:          3  rx_done_1             ~rxdata_rd                    
+  Row   3:          3  rxdata_rd_0           rx_done                       
+  Row   4:    ***0***  rxdata_rd_1           rx_done                       
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     10        10         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_core/u_apb_regs --
+
+  File <LOCAL_PATH>
+----------------Focused Expression View-----------------
+Line       31 Item    1  (soft_req || reset_hold)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       107 Item    1  (((ier[0] && tx_done) || (ier[1] && rx_done)) || (ier[2] && ((parity_err || frame_err) || overrun)))
+Expression totals: 8 of 8 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      49        49         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_apb_regs --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    31              1                        105     
+    41              1                       2652     
+    44              1                       2652     
+    46              1                        456     
+    47              1                        446     
+    48              1                        230     
+    49              1                        337     
+    50              1                        963     
+    52              1                        176     
+    53              1                         38     
+    54              1                          6     
+    57              1                         93     
+    58              1                         54     
+    59              1                         39     
+    61              1                       4456     
+    63              1                         54     
+    64              1                         54     
+    65              1                         54     
+    66              1                         54     
+    67              1                         54     
+    68              1                         54     
+    69              1                         54     
+    70              1                         54     
+    71              1                         54     
+    72              1                         54     
+    74              1                         12     
+    75              1                         12     
+    76              1                         12     
+    77              1                         12     
+    78              1                         12     
+    79              1                         12     
+    80              1                         12     
+    81              1                         12     
+    82              1                         12     
+    83              1                         12     
+    85              1                        262     
+    86              1                        155     
+    87              1                        167     
+    88              1                        112     
+    90              1                        222     
+    91              1                        222     
+    92              1                        222     
+    93              1                        222     
+    99              1                        217     
+    100             1                        217     
+    101             1                        217     
+    102             1                        217     
+    104             1                          4     
+    107             1                       4390     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_baud_gen
+=== Design Unit: work.baud_gen
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_baud_gen
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------IF Branch------------------------------------
+    13                                   2775352     Count coming in to IF
+    13              1                    1035411     
+    13              2                    1739941     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    19                                   2774974     Count coming in to IF
+    19              1                         54     
+    22              1                        179     
+    25              1                      54879     
+    28              1                    2719862     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       2         2         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_core/u_baud_gen --
+
+  File <LOCAL_PATH>
+----------------Focused Condition View-------------------
+Line       22 Item    1  (soft_rst || baud_wr)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      3         3         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_core/u_baud_gen --
+
+  File <LOCAL_PATH>
+----------------Focused Expression View-----------------
+Line       17 Item    1  ((soft_rst ~| baud_wr) && (cnt == terminal))
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      10        10         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_baud_gen --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    11              1                      55052     
+    17              1                    2775379     
+    18              1                    2774974     
+    20              1                         54     
+    21              1                         54     
+    23              1                        179     
+    24              1                        179     
+    26              1                      54879     
+    27              1                      54879     
+    29              1                    2719862     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_uart_tx
+=== Design Unit: work.uart_tx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        33        33         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_uart_tx
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------CASE Branch------------------------------------
+    19                                       296     Count coming in to CASE
+    20              1                        101     
+    21              1                         26     
+    22              1                          4     
+    23              1                        165     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    28                                    110506     Count coming in to IF
+    28              1                         54     
+    36              1                         12     
+    44              1                     110440     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    45                                    110440     Count coming in to CASE
+    57              1                        953     
+    67              1                       5056     
+    67              2                      38531     
+    67              3                        608     
+    67              4                       5408     
+    48              1                      59884     
+Branch totals: 6 hits of 6 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    51                                     59884     Count coming in to IF
+    51              1                        158     
+                                           59726     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    59                                       953     Count coming in to IF
+    59              1                        158     
+                                             795     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                     49603     Count coming in to IF
+    68              1                      24800     
+                                           24803     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                     24800     Count coming in to IF
+    70              1                       1549     
+                                           23251     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    72                                      1549     Count coming in to CASE
+    73              1                        158     
+    78              1                       1203     
+    87              1                         19     
+    88              1                        169     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                      1203     Count coming in to IF
+    79              1                        156     
+    82              1                       1047     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                       156     Count coming in to IF
+    80              1                         19     
+    80              2                        137     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                       156     Count coming in to IF
+    81              1                         19     
+    81              2                        137     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    89                                       169     Count coming in to IF
+    89              1                         13     
+    90              1                        156     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       8         7         1    87.50%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_core/u_uart_tx --
+
+  File <LOCAL_PATH>
+----------------Focused Condition View-------------------
+Line       51 Item    1  (start && ~tx_dis)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+       start         Y
+      tx_dis         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         27  start_0               -                             
+  Row   2:         13  start_1               ~tx_dis                       
+  Row   3:         13  tx_dis_0              start                         
+  Row   4:    ***0***  tx_dis_1              start                         
+
+----------------Focused Condition View-------------------
+Line       59 Item    1  (tick && ~cts_s)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       70 Item    1  (tick_cnt == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (bit_idx == nbits)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       89 Item    1  (stop_bits && ~stop_idx)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      5         5         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_core/u_uart_tx --
+
+  File <LOCAL_PATH>
+----------------Focused Expression View-----------------
+Line       26 Item    1  (state == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       53 Item    1  (^masked_data ^ ~parity_type)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       80 Item    1  (parity_en? parity_bit: 1'b1)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       6         6         0   100.00%
+    FSM Transitions                 16         8         8    50.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/dut/u_core/u_uart_tx --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  73               START                   2
+  78                DATA                   3
+  90                STOP                   5
+  87              PARITY                   4
+  54                IDLE                   0
+  90            WAIT_CTS                   1
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                   START                 158          
+                    DATA                 158          
+                    STOP                 156          
+                  PARITY                  19          
+                    IDLE               59948          
+                WAIT_CTS                 158          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  76                   0                 158          START -> DATA                 
+  81                   4                 137          DATA -> STOP                  
+  81                   5                  19          DATA -> PARITY                
+  90                   6                   2          DATA -> IDLE                  
+  90                   7                 156          STOP -> IDLE                  
+  87                  10                  19          PARITY -> STOP                
+  54                  13                 158          IDLE -> WAIT_CTS              
+  64                  15                 158          WAIT_CTS -> START             
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  90                   1          START -> IDLE       
+  87                   2          START -> STOP       
+  81                   3          START -> PARITY     
+  81                   8          STOP -> PARITY      
+  76                   9          STOP -> DATA        
+  90                  11          PARITY -> IDLE      
+  76                  12          PARITY -> DATA      
+  90                  14          WAIT_CTS -> IDLE    
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   6         6         0   100.00%
+        FSM Transitions             16         8         8    50.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      45        45         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_uart_tx --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    16              1                        174     
+    18              1                        296     
+    20              1                        101     
+    21              1                         26     
+    22              1                          4     
+    23              1                        165     
+    26              1                        861     
+    27              1                     110506     
+    29              1                         54     
+    30              1                         54     
+    31              1                         54     
+    32              1                         54     
+    33              1                         54     
+    34              1                         54     
+    35              1                         54     
+    37              1                         12     
+    38              1                         12     
+    39              1                         12     
+    40              1                         12     
+    41              1                         12     
+    42              1                         12     
+    43              1                         12     
+    49              1                      59884     
+    50              1                      59884     
+    52              1                        158     
+    53              1                        158     
+    54              1                        158     
+    60              1                        158     
+    61              1                        158     
+    62              1                        158     
+    63              1                        158     
+    64              1                        158     
+    69              1                      24800     
+    71              1                       1549     
+    74              1                        158     
+    75              1                        158     
+    76              1                        158     
+    80              1                        156     
+    81              1                        156     
+    83              1                       1047     
+    84              1                       1047     
+    87              1                         19     
+    87              2                         19     
+    89              1                         13     
+    90              1                        156     
+
+=================================================================================
+=== Instance: /tb_top/dut/u_core/u_uart_rx
+=== Design Unit: work.uart_rx
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        30        30         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/dut/u_core/u_uart_rx
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+------------------------------------IF Branch------------------------------------
+    25                                    111162     Count coming in to IF
+    25              1                         54     
+    37              1                         12     
+    49              1                     111096     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    52                                    111096     Count coming in to IF
+    52              1                         61     
+    55              1                      54863     
+                                           56172     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    57                                     54863     Count coming in to IF
+    57              1                      21341     
+    69              1                      33522     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                     21341     Count coming in to IF
+    58              1                        224     
+                                           21117     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                     33522     Count coming in to IF
+    73              1                        221     
+                                           33301     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    78                                     33522     Count coming in to IF
+    78              1                       1999     
+                                           31523     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    79                                      1999     Count coming in to CASE
+    80              1                        224     
+    81              1                       1696     
+    85              1                         50     
+    86              1                         29     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                       224     Count coming in to IF
+    80              2                          2     
+                                             222     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    90                                     33522     Count coming in to IF
+    90              1                       1997     
+                                           31525     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    92                                      1997     Count coming in to CASE
+    93              1                        222     
+    94              1                       1696     
+    95              1                         50     
+    96              1                         29     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                      1696     Count coming in to IF
+    94              2                        221     
+                                            1475     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    94                                       221     Count coming in to IF
+    94              3                         50     
+    94              4                        171     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       9         9         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_top/dut/u_core/u_uart_rx --
+
+  File <LOCAL_PATH>
+----------------Focused Condition View-------------------
+Line       57 Item    1  (state == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       58 Item    1  (rx_prev && ~rx_s)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  (((state == 4) && last_stop) && (tick_cnt == 7))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       78 Item    1  (tick_cnt == 8)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       90 Item    1  (tick_cnt == 15)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       94 Item    1  (bit_idx == nbits)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     18        17         1    94.44%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/dut/u_core/u_uart_rx --
+
+  File <LOCAL_PATH>
+----------------Focused Expression View-----------------
+Line       19 Item    1  (~stop_bits || stop_idx)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       21 Item    1  (((((state == 2) || (state == 3)) || (state == 4)) || ((state == 1) && (tick_cnt > 8))) || rx_valid)
+Expression totals: 6 of 6 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       23 Item    1  ((reset_guard || rx_dis) || rx_done)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       74 Item    1  (frame_err || ~rx_s)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       83 Item    1  (parity_acc ^ rx_s)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       85 Item    1  (rx_s != (parity_acc ^ ~parity_type))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       87 Item    1  (frame_err || ~rx_s)
+Expression totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   frame_err         N  '_1' not hit             Hit '_1'
+        rx_s         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          4  frame_err_0           rx_s                          
+  Row   2:    ***0***  frame_err_1           -                             
+  Row   3:          3  rx_s_0                ~frame_err                    
+  Row   4:          4  rx_s_1                ~frame_err                    
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       5         5         0   100.00%
+    FSM Transitions                  9         8         1    88.88%
+
+================================FSM Details================================
+
+FSM Coverage for instance /tb_top/dut/u_core/u_uart_rx --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  93               START                   1
+  94                DATA                   2
+  73                STOP                   4
+  95              PARITY                   3
+  57                IDLE                   0
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                   START                 224          
+                    DATA                 222          
+                    STOP                 221          
+                  PARITY                  50          
+                    IDLE                 350          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  93                   0                 222          START -> DATA                 
+  80                   1                   2          START -> IDLE                 
+  94                   2                 171          DATA -> STOP                  
+  94                   3                  50          DATA -> PARITY                
+  53                   4                   1          DATA -> IDLE                  
+  76                   5                 221          STOP -> IDLE                  
+  95                   6                  50          PARITY -> STOP                
+  59                   8                 224          IDLE -> START                 
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  53                   7          PARITY -> IDLE      
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   5         5         0   100.00%
+        FSM Transitions              9         8         1    88.88%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      55        55         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/dut/u_core/u_uart_rx --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File <LOCAL_PATH>
+    16              1                        174     
+    17              1                       2259     
+    19              1                        229     
+    21              1                      34022     
+    23              1                        641     
+    24              1                     111162     
+    26              1                         54     
+    27              1                         54     
+    28              1                         54     
+    29              1                         54     
+    30              1                         54     
+    31              1                         54     
+    32              1                         54     
+    33              1                         54     
+    34              1                         54     
+    35              1                         54     
+    36              1                         54     
+    38              1                         12     
+    39              1                         12     
+    40              1                         12     
+    41              1                         12     
+    42              1                         12     
+    43              1                         12     
+    44              1                         12     
+    45              1                         12     
+    46              1                         12     
+    47              1                         12     
+    48              1                         12     
+    50              1                     111096     
+    51              1                     111096     
+    53              1                         61     
+    54              1                         61     
+    56              1                      54863     
+    59              1                        224     
+    61              1                        224     
+    62              1                        224     
+    63              1                        224     
+    64              1                        224     
+    65              1                        224     
+    66              1                        224     
+    67              1                        224     
+    70              1                      33522     
+    74              1                        221     
+    75              1                        221     
+    76              1                        221     
+    80              1                          2     
+    82              1                       1696     
+    83              1                       1696     
+    85              1                         50     
+    87              1                         29     
+    91              1                       1997     
+    93              1                        222     
+    94              1                        221     
+    95              1                         50     
+    96              1                         29     
+
+=================================================================================
+=== Instance: /tb_top/chk
+=== Design Unit: work.tb_checker
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_top/chk
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/checker.sv
+------------------------------------IF Branch------------------------------------
+    45                                       105     Count coming in to IF
+    45              1                         54     
+    46              1                         51     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tb_top/chk --
+
+  File tb/checker.sv
+----------------Focused Expression View-----------------
+Line       43 Item    1  (((((psel && penable) && pwrite) && (paddr == 12)) && pstrb[1]) && pwdata[8])
+Expression totals: 6 of 6 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top/chk --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/checker.sv
+    43              1                     919987     
+    44              1                        105     
+    45              1                         54     
+    46              1                         51     
+
+=================================================================================
+=== Instance: /tb_top
+=== Design Unit: work.tb_top
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       3         3         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_top --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/tb_top.sv
+    8               1                    5550020     
+    8               2                    5549993     
+    49              1                         27     
+
+=================================================================================
+=== Instance: /tb_pkg
+=== Design Unit: work.tb_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        20        11         9    55.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tb_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/tb_pkg.sv
+------------------------------------IF Branch------------------------------------
+    96                                        69     Count coming in to IF
+    96              1                         46     
+    96              2                         23     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                       86     Count coming in to IF
+    100             1                         52     
+    100             4                         34     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                       52     Count coming in to IF
+    100             2                         29     
+    100             3                         23     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    152                                  1377759     Count coming in to IF
+    152             1                    ***0***     
+                                         1377759     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    157                                      732     Count coming in to IF
+    157             1                    ***0***     
+                                             732     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    162                                  ***0***     Count coming in to IF
+    162             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    165                                  ***0***     Count coming in to IF
+    165             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    179                                       27     Count coming in to IF
+    179             1                         27     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    180                                       27     Count coming in to IF
+    180             1                    ***0***     
+    180             2                         27     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    183                                       27     Count coming in to IF
+    183             1                         27     
+    186             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       5         0         5     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tb_pkg --
+
+  File tb/tb_pkg.sv
+----------------Focused Condition View-------------------
+Line       157 Item    1  (got !== exp)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (got !== exp)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         26  (got !== exp)_0       -                             
+  Row   2:    ***0***  (got !== exp)_1       -                             
+
+----------------Focused Condition View-------------------
+Line       165 Item    1  (sva_cnt[name] <= 5)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+            Input Term   Covered  Reason for no coverage   Hint
+           -----------  --------  -----------------------  --------------
+  (sva_cnt[name] <= 5)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target              Non-masking condition(s)      
+ ---------  ---------  --------------------    -------------------------     
+  Row   1:    ***0***  (sva_cnt[name] <= 5)_0  -                             
+  Row   2:    ***0***  (sva_cnt[name] <= 5)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       179 Item    1  (fd != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (fd != 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (fd != 0)_0           -                             
+  Row   2:         27  (fd != 0)_1           -                             
+
+----------------Focused Condition View-------------------
+Line       180 Item    1  (n_errors != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (n_errors != 0)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         27  (n_errors != 0)_0     -                             
+  Row   2:    ***0***  (n_errors != 0)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       183 Item    1  (n_errors == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (n_errors == 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (n_errors == 0)_0     -                             
+  Row   2:         27  (n_errors == 0)_1     -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      41        29        12    70.73%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tb_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/tb_pkg.sv
+    59              1                         96     
+    60              1                         96     
+    61              1                         96     
+    62              1                         96     
+    63              1                         96     
+    64              1                         96     
+    65              1                         96     
+    70              1                          8     
+    71              1                          8     
+    72              1                          8     
+    73              1                          8     
+    77              1                         57     
+    81              1                        994     
+    86              1                        528     
+    90              1                        652     
+    95              1                         69     
+    96              1                         69     
+    100             1                         86     
+    101             1                         86     
+    116             1                        153     
+    142             1                    ***0***     
+    146             1                    ***0***     
+    147             1                    ***0***     
+    151             1                    1377759     
+    152             1                    ***0***     
+    156             1                        732     
+    157             1                    ***0***     
+    162             1                    ***0***     
+    163             1                    ***0***     
+    164             1                    ***0***     
+    166             1                    ***0***     
+    170             1                         27     
+    176             1                         27     
+    177             1                    ***0***     
+    178             1                         27     
+    180             1                         27     
+    181             1                         27     
+    184             1                         27     
+    185             1                         27     
+    187             1                    ***0***     
+    188             1                    ***0***     
+
+=================================================================================
+=== Instance: /coverage_pkg
+=== Design Unit: work.coverage_pkg
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        16         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /coverage_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/coverage.sv
+    9               1                         27     
+    10              1                         27     
+    11              1                         27     
+    12              1                         27     
+    53              1                         27     
+    54              1                         27     
+    55              1                         27     
+    56              1                         27     
+    60              1                         28     
+    61              1                         28     
+    62              1                         28     
+    63              1                         28     
+    67              1                         19     
+    68              1                         19     
+    72              1                          1     
+    73              1                          1     
+
+=================================================================================
+=== Instance: /scoreboard_pkg
+=== Design Unit: work.scoreboard_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         1         1    50.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /scoreboard_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/scoreboard.sv
+------------------------------------IF Branch------------------------------------
+    35                                       205     Count coming in to IF
+    35              1                    ***0***     
+                                             205     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         0         1     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /scoreboard_pkg --
+
+  File tb/scoreboard.sv
+----------------Focused Condition View-------------------
+Line       35 Item    1  (size(this.q) == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+           Input Term   Covered  Reason for no coverage   Hint
+          -----------  --------  -----------------------  --------------
+  (size(this.q) == 0)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target             Non-masking condition(s)      
+ ---------  ---------  --------------------   -------------------------     
+  Row   1:         12  (size(this.q) == 0)_0  -                             
+  Row   2:    ***0***  (size(this.q) == 0)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      16        13         3    81.25%
+
+================================Statement Details================================
+
+Statement Coverage for instance /scoreboard_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/scoreboard.sv
+    20              1                        205     
+    21              1                        205     
+    22              1                        205     
+    23              1                        205     
+    24              1                        205     
+    25              1                        205     
+    29              1                    ***0***     
+    36              1                    ***0***     
+    37              1                    ***0***     
+    39              1                        205     
+    40              1                        205     
+    41              1                        205     
+    42              1                        205     
+    43              1                        205     
+    44              1                        205     
+    45              1                        205     
+
+=================================================================================
+=== Instance: /uart_ext_rx_pkg
+=== Design Unit: work.uart_ext_rx_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         8         7         1    87.50%
+
+================================Branch Details================================
+
+Branch Coverage for instance /uart_ext_rx_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/uart_ext_rx.sv
+------------------------------------IF Branch------------------------------------
+    66                                       158     Count coming in to IF
+    66              1                         19     
+                                             139     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                       158     Count coming in to IF
+    72              1                         13     
+                                             145     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    82                                       158     Count coming in to IF
+    82              1                         19     
+    82              2                        139     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    85                                       158     Count coming in to IF
+    85              1                        158     
+    85              2                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         0         1     0.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /uart_ext_rx_pkg --
+
+  File tb/uart_ext_rx.sv
+----------------Focused Condition View-------------------
+Line       85 Item    1  (k_last > 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (k_last > 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (k_last > 0)_0        -                             
+  Row   2:         13  (k_last > 0)_1        -                             
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         0         6     0.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /uart_ext_rx_pkg --
+
+  File tb/uart_ext_rx.sv
+----------------Focused Expression View-----------------
+Line       81 Item    1  (st === 1'b0)
+Expression totals: 0 of 1 input term covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (st === 1'b0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (st === 1'b0)_0       -                             
+  Row   2:         13  (st === 1'b0)_1       -                             
+
+----------------Focused Expression View-----------------
+Line       82 Item    1  (c.parity_en? (p === parity_bit(c,bits)): 1'b1)
+Expression totals: 0 of 2 input terms covered = 0.00%
+
+                  Input Term   Covered  Reason for no coverage   Hint
+                 -----------  --------  -----------------------  --------------
+                 c.parity_en         N  '_1' not hit             Hit '_1'
+  (p === parity_bit(c,bits))         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target                    Non-masking condition(s)      
+ ---------  ---------  --------------------          -------------------------     
+  Row   1:         13  c.parity_en_0                 -                             
+  Row   2:    ***0***  c.parity_en_1                 ~(p === parity_bit(c,bits))   
+  Row   3:    ***0***  (p === parity_bit(c,bits))_0  c.parity_en                   
+  Row   4:          2  (p === parity_bit(c,bits))_1  c.parity_en                   
+
+----------------Focused Expression View-----------------
+Line       83 Item    1  ((s1 === 1'b1) && (~c.stop_bits || (s2 === 1'b1)))
+Expression totals: 0 of 3 input terms covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  (s1 === 1'b1)         N  '_0' not hit             Hit '_0'
+    c.stop_bits         N  '_1' not hit             Hit '_1'
+  (s2 === 1'b1)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (s1 === 1'b1)_0       -                             
+  Row   2:         13  (s1 === 1'b1)_1       (~c.stop_bits || (s2 === 1'b1))
+  Row   3:         13  c.stop_bits_0         (s1 === 1'b1)                 
+  Row   4:    ***0***  c.stop_bits_1         ((s1 === 1'b1) && ~(s2 === 1'b1))
+  Row   5:    ***0***  (s2 === 1'b1)_0       ((s1 === 1'b1) && c.stop_bits)
+  Row   6:          2  (s2 === 1'b1)_1       ((s1 === 1'b1) && c.stop_bits)
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      52        52         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /uart_ext_rx_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/uart_ext_rx.sv
+    11              1                         27     
+    13              1                         27     
+    16              1                         27     
+    17              1                         27     
+    18              1                         27     
+    22              1                         53     
+    23              1                         53     
+    27              1                         28     
+    31              1                        324     
+    40              1                        185     
+    41              1                        185     
+    41              2                        185     
+    41              3                        185     
+    41              4                        185     
+    43              1                        185     
+    44              1                        185     
+    45              1                        185     
+    46              1                        158     
+    47              1                        158     
+    48              1                        158     
+    49              1                        158     
+    50              1                        158     
+    53              1                        158     
+    54              1                        904     
+    55              1                        746     
+    56              1                        746     
+    60              1                        158     
+    61              1                        158     
+    62              1                        158     
+    62              2                       1216     
+    63              1                       1216     
+    64              1                       1216     
+    67              1                         19     
+    68              1                         19     
+    70              1                        158     
+    71              1                        158     
+    73              1                         13     
+    74              1                         13     
+    78              1                        158     
+    79              1                        158     
+    80              1                        158     
+    81              1                        158     
+    82              1                        158     
+    83              1                        158     
+    84              1                        158     
+    85              1                        158     
+    86              1                        158     
+    87              1                        158     
+    92              1                         27     
+    93              1                        185     
+    94              1                        158     
+    95              1                        158     
+
+=================================================================================
+=== Instance: /uart_ext_tx_pkg
+=== Design Unit: work.uart_ext_tx_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /uart_ext_tx_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/uart_ext_tx.sv
+------------------------------------IF Branch------------------------------------
+    30                                       222     Count coming in to IF
+    30              1                         50     
+                                             172     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    36                                       222     Count coming in to IF
+    36              1                         29     
+                                             193     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    42                                       222     Count coming in to IF
+    42              1                        215     
+                                               7     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       1         1         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /uart_ext_tx_pkg --
+
+  File tb/uart_ext_tx.sv
+----------------Focused Condition View-------------------
+Line       42 Item    1  (gap_bits > 0.000000)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /uart_ext_tx_pkg --
+
+  File tb/uart_ext_tx.sv
+-----------Focused Expression View (Bimodal)------------
+Line       31 Item    1  (parity_bit(cfg,dm) ^ inj_par)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      23        23         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /uart_ext_tx_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/uart_ext_tx.sv
+    9               1                         27     
+    12              1                         27     
+    16              1                          4     
+    22              1                        222     
+    23              1                        222     
+    24              1                        222     
+    25              1                        222     
+    26              1                        222     
+    26              2                       1701     
+    27              1                       1701     
+    28              1                       1701     
+    31              1                         50     
+    32              1                         50     
+    34              1                        222     
+    35              1                        222     
+    37              1                         29     
+    38              1                         29     
+    40              1                        222     
+    41              1                        222     
+    42              1                        215     
+    47              1                          2     
+    48              1                          2     
+    49              1                          2     
+
+=================================================================================
+=== Instance: /reg_model_pkg
+=== Design Unit: work.reg_model_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        37        25        12    67.56%
+
+================================Branch Details================================
+
+Branch Coverage for instance /reg_model_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/reg_model.sv
+------------------------------------IF Branch------------------------------------
+    31                                      1088     Count coming in to IF
+    31              1                        256     
+                                             832     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    41                                       300     Count coming in to CASE
+    42              1                         75     
+    43              1                         75     
+    44              1                    ***0***     
+    45              1                         75     
+    46              1                         75     
+    47              1                    ***0***     
+    48              1                    ***0***     
+    49              1                    ***0***     
+Branch totals: 4 hits of 8 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                      3568     Count coming in to IF
+    55              1                       2866     
+                                             702     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    64                                       256     Count coming in to IF
+    64              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                       256     Count coming in to IF
+    65              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    66                                       256     Count coming in to IF
+    66              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                       256     Count coming in to IF
+    67              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                       256     Count coming in to IF
+    68              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                       256     Count coming in to IF
+    69              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                       256     Count coming in to IF
+    70              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    71                                       256     Count coming in to IF
+    71              1                    ***0***     
+                                             256     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    72                                       256     Count coming in to IF
+    72              1                         64     
+                                             192     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                        64     Count coming in to IF
+    74              1                          8     
+                                              56     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    81                                       999     Count coming in to CASE
+    82              1                        299     
+    83              1                        193     
+    84              1                        188     
+    85              1                        148     
+    86              1                        171     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      24         3        21    12.50%
+
+================================Condition Details================================
+
+Condition Coverage for instance /reg_model_pkg --
+
+  File tb/reg_model.sv
+----------------Focused Condition View-------------------
+Line       31 Item    1  (a == REG_ADDR[i])
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       66 Item    1  ((a == 4) || (a == 16))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (a == 4)         N  '_1' not hit             Hit '_1'
+   (a == 16)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (a == 4)_0            ~(a == 16)                    
+  Row   2:    ***0***  (a == 4)_1            -                             
+  Row   3:          1  (a == 16)_0           ~(a == 4)                     
+  Row   4:    ***0***  (a == 16)_1           ~(a == 4)                     
+
+----------------Focused Condition View-------------------
+Line       67 Item    1  (((a == 12) && strb[1]) && wdata[8])
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (a == 12)         N  '_1' not hit             Hit '_1'
+     strb[1]         N  No hits                  Hit '_0' and '_1'
+    wdata[8]         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (a == 12)_0           -                             
+  Row   2:    ***0***  (a == 12)_1           (wdata[8] && strb[1])         
+  Row   3:    ***0***  strb[1]_0             (a == 12)                     
+  Row   4:    ***0***  strb[1]_1             (wdata[8] && (a == 12))       
+  Row   5:    ***0***  wdata[8]_0            ((a == 12) && strb[1])        
+  Row   6:    ***0***  wdata[8]_1            ((a == 12) && strb[1])        
+
+----------------Focused Condition View-------------------
+Line       68 Item    1  ((a == 0) && strb[0] && ~this.tx_done)
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+      (a == 0)         N  '_1' not hit             Hit '_1'
+       strb[0]         N  '_1' not hit             Hit '_1'
+  this.tx_done         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (a == 0)_0            -                             
+  Row   2:    ***0***  (a == 0)_1            (strb[0] && ~this.tx_done)    
+  Row   3:          1  strb[0]_0             (a == 0)                      
+  Row   4:    ***0***  strb[0]_1             ((a == 0) && ~this.tx_done)   
+  Row   5:    ***0***  this.tx_done_0        ((a == 0) && strb[0])         
+  Row   6:          1  this.tx_done_1        ((a == 0) && strb[0])         
+
+----------------Focused Condition View-------------------
+Line       69 Item    1  ((a == 12) && strb[0] && wdata[0] && ~this.tx_done)
+Condition totals: 0 of 4 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+     (a == 12)         N  '_1' not hit             Hit '_1'
+       strb[0]         N  No hits                  Hit '_0' and '_1'
+      wdata[0]         N  No hits                  Hit '_0' and '_1'
+  this.tx_done         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (a == 12)_0           -                             
+  Row   2:    ***0***  (a == 12)_1           (strb[0] && (wdata[0] && ~this.tx_done))
+  Row   3:    ***0***  strb[0]_0             (a == 12)                     
+  Row   4:    ***0***  strb[0]_1             ((a == 12) && (wdata[0] && ~this.tx_done))
+  Row   5:    ***0***  wdata[0]_0            ((a == 12) && strb[0])        
+  Row   6:    ***0***  wdata[0]_1            ((a == 12) && strb[0] && ~this.tx_done)
+  Row   7:    ***0***  this.tx_done_0        ((a == 12) && strb[0] && wdata[0])
+  Row   8:    ***0***  this.tx_done_1        ((a == 12) && strb[0] && wdata[0])
+
+----------------Focused Condition View-------------------
+Line       70 Item    1  ((a == 8) && strb[0] && (~this.tx_done || this.rx_busy))
+Condition totals: 0 of 4 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+      (a == 8)         N  '_1' not hit             Hit '_1'
+       strb[0]         N  '_1' not hit             Hit '_1'
+  this.tx_done         N  '_0' not hit             Hit '_0'
+  this.rx_busy         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (a == 8)_0            -                             
+  Row   2:    ***0***  (a == 8)_1            (strb[0] && (~this.tx_done || this.rx_busy))
+  Row   3:          1  strb[0]_0             (a == 8)                      
+  Row   4:    ***0***  strb[0]_1             ((a == 8) && (~this.tx_done || this.rx_busy))
+  Row   5:    ***0***  this.tx_done_0        ((a == 8) && strb[0])         
+  Row   6:          1  this.tx_done_1        ((a == 8) && strb[0] && ~this.rx_busy)
+  Row   7:          1  this.rx_busy_0        ((a == 8) && strb[0] && this.tx_done)
+  Row   8:    ***0***  this.rx_busy_1        ((a == 8) && strb[0] && this.tx_done)
+
+----------------Focused Condition View-------------------
+Line       71 Item    1  ((a == 20) && (strb[0] || strb[1]) && (~this.tx_done || this.rx_busy))
+Condition totals: 0 of 5 input terms covered = 0.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+     (a == 20)         N  '_1' not hit             Hit '_1'
+       strb[0]         N  '_1' not hit             Hit '_1'
+       strb[1]         N  '_1' not hit             Hit '_1'
+  this.tx_done         N  '_0' not hit             Hit '_0'
+  this.rx_busy         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (a == 20)_0           -                             
+  Row   2:    ***0***  (a == 20)_1           ((strb[0] || strb[1]) && (~this.tx_done || this.rx_busy))
+  Row   3:          1  strb[0]_0             ((a == 20) && ~strb[1])       
+  Row   4:    ***0***  strb[0]_1             ((a == 20) && (~this.tx_done || this.rx_busy))
+  Row   5:          1  strb[1]_0             ((a == 20) && ~strb[0])       
+  Row   6:    ***0***  strb[1]_1             ((a == 20) && (~this.tx_done || this.rx_busy) && ~strb[0])
+  Row   7:    ***0***  this.tx_done_0        ((a == 20) && (strb[0] || strb[1]))
+  Row   8:          1  this.tx_done_1        ((a == 20) && (strb[0] || strb[1]) && ~this.rx_busy)
+  Row   9:          1  this.rx_busy_0        ((a == 20) && (strb[0] || strb[1]) && this.tx_done)
+ Row   10:    ***0***  this.rx_busy_1        ((a == 20) && (strb[0] || strb[1]) && this.tx_done)
+
+----------------Focused Condition View-------------------
+Line       72 Item    1  (a == 20)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       74 Item    1  (m[11:0] == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      43        29        14    67.44%
+
+================================Statement Details================================
+
+Statement Coverage for instance /reg_model_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/reg_model.sv
+    9               1                         27     
+    10              1                         27     
+    13              1                         27     
+    17              1                         59     
+    18              1                         59     
+    19              1                         59     
+    20              1                         59     
+    21              1                         59     
+    22              1                         59     
+    26              1                     457262     
+    27              1                     457262     
+    31              1                       1088     
+    31              2                        256     
+    32              1                    ***0***     
+    36              1                    ***0***     
+    42              1                         75     
+    43              1                         75     
+    44              1                    ***0***     
+    45              1                         75     
+    46              1                         75     
+    47              1                    ***0***     
+    48              1                    ***0***     
+    49              1                    ***0***     
+    54              1                        892     
+    55              1                        892     
+    55              2                       3568     
+    55              3                       2866     
+    56              1                        892     
+    64              1                    ***0***     
+    65              1                    ***0***     
+    66              1                    ***0***     
+    67              1                    ***0***     
+    68              1                    ***0***     
+    69              1                    ***0***     
+    70              1                    ***0***     
+    71              1                    ***0***     
+    73              1                         64     
+    74              1                          8     
+    76              1                        248     
+    82              1                        299     
+    83              1                        193     
+    84              1                        188     
+    85              1                        148     
+
+=================================================================================
+=== Instance: /apb_master_pkg
+=== Design Unit: work.apb_master_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        13         8         5    61.53%
+
+================================Branch Details================================
+
+Branch Coverage for instance /apb_master_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/apb_master.sv
+------------------------------------IF Branch------------------------------------
+    28                                    458878     Count coming in to IF
+    28              1                        185     
+                                          458693     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    38                                    458878     Count coming in to CASE
+    39              1                    ***0***     
+    40              1                    ***0***     
+    41              1                     458878     
+Branch totals: 1 hit of 3 branches = 33.33%
+
+------------------------------------IF Branch------------------------------------
+    47                                    458878     Count coming in to IF
+    47              1                       1055     
+    47              2                     457823     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                    458878     Count coming in to IF
+    65              1                     458878     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                    458878     Count coming in to IF
+    69              1                     457817     
+                                            1061     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                   ***0***     Count coming in to IF
+    73              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       3         2         1    66.66%
+
+================================Condition Details================================
+
+Condition Coverage for instance /apb_master_pkg --
+
+  File tb/apb_master.sv
+----------------Focused Condition View-------------------
+Line       69 Item    1  (write ~| exp_err)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  (this.vif.cb.pslverr === 1'b1)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                      Input Term   Covered  Reason for no coverage   Hint
+                     -----------  --------  -----------------------  --------------
+  (this.vif.cb.pslverr === 1'b1)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                        Non-masking condition(s)      
+ ---------  ---------  --------------------              -------------------------     
+  Row   1:    ***0***  (this.vif.cb.pslverr === 1'b1)_0  -                             
+  Row   2:    ***0***  (this.vif.cb.pslverr === 1'b1)_1  -                             
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      60        54         6    90.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /apb_master_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/apb_master.sv
+    11              1                         27     
+    12              1                         27     
+    13              1                         27     
+    14              1                         27     
+    15              1                         27     
+    16              1                         27     
+    17              1                         27     
+    18              1                         27     
+    22              1                         27     
+    23              1                         27     
+    28              1                        185     
+    32              1                          3     
+    33              1                          6     
+    33              2                          6     
+    34              1                          3     
+    39              1                    ***0***     
+    40              1                    ***0***     
+    40              2                    ***0***     
+    47              1                     458878     
+    48              1                     458878     
+    49              1                     458878     
+    50              1                     458878     
+    51              1                     458878     
+    52              1                     458878     
+    53              1                     458878     
+    54              1                     458878     
+    55              1                     458878     
+    56              1                     458878     
+    57              1                     458878     
+    58              1                     458878     
+    58              2                     458878     
+    59              1                     458878     
+    60              1                     458878     
+    61              1                     458878     
+    62              1                     458878     
+    63              1                     458878     
+    64              1                     458878     
+    66              1                     458878     
+    67              1                     458878     
+    69              1                     457817     
+    71              1                    ***0***     
+    72              1                    ***0***     
+    73              1                    ***0***     
+    75              1                     458878     
+    76              1                     458878     
+    77              1                     458878     
+    83              1                       1055     
+    88              1                     457823     
+    93              1                         26     
+    94              1                         26     
+    95              1                         26     
+    96              1                         26     
+    97              1                         78     
+    97              2                         78     
+    98              1                         26     
+    99              1                         26     
+    100             1                         26     
+    104             1                          1     
+    108             1                          1     
+    109             1                          1     
+
+=================================================================================
+=== Instance: /tests_pkg
+=== Design Unit: work.tests_pkg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                       109        60        49    55.04%
+
+================================Branch Details================================
+
+Branch Coverage for instance /tests_pkg
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/tests_pkg.sv
+------------------------------------IF Branch------------------------------------
+    34                                      1055     Count coming in to IF
+    34              1                        999     
+                                              56     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    39                                    457823     Count coming in to IF
+    39              1                     457262     
+                                             561     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    86                                    457001     Count coming in to IF
+    86              1                        371     
+                                          456630     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    90                                    456630     Count coming in to IF
+    90              1                    ***0***     
+                                          456630     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                    456630     Count coming in to IF
+    91              1                    ***0***     
+                                          456630     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    112                                      156     Count coming in to IF
+    112             1                        156     
+    115             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    125                                      156     Count coming in to IF
+    125             1                        156     
+    125             2                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    143                                      123     Count coming in to IF
+    143             1                        123     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    170                                  ***0***     Count coming in to IF
+    170             1                    ***0***     
+    171             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    175                                  ***0***     Count coming in to IF
+    175             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    182                                  ***0***     Count coming in to IF
+    182             1                    ***0***     
+    185             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    184                                  ***0***     Count coming in to IF
+    184             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    187                                  ***0***     Count coming in to IF
+    187             1                    ***0***     
+    187             2                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------CASE Branch------------------------------------
+    226                                       27     Count coming in to CASE
+    254             1                    ***0***     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+    307             1                          1     
+Branch totals: 27 hits of 28 branches = 96.42%
+
+------------------------------------IF Branch------------------------------------
+    262                                       27     Count coming in to IF
+    262             1                    ***0***     
+                                              27     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    273                                       27     Count coming in to IF
+    273             1                    ***0***     
+                                              27     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    274                                       27     Count coming in to IF
+    274             1                    ***0***     
+                                              27     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    280                                       27     Count coming in to IF
+    280             1                         27     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    299                                       27     Count coming in to IF
+    299             1                    ***0***     
+                                              27     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/h_lib.sv
+------------------------------------IF Branch------------------------------------
+    22                                   ***0***     Count coming in to IF
+    22              1                    ***0***     
+    22              2                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    84                                   ***0***     Count coming in to IF
+    84              1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    109                                  ***0***     Count coming in to IF
+    109             1                    ***0***     
+    114             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    121                                  ***0***     Count coming in to IF
+    121             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    155                                  ***0***     Count coming in to IF
+    155             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    172                                  ***0***     Count coming in to IF
+    172             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    180                                  ***0***     Count coming in to IF
+    180             1                    ***0***     
+                                         ***0***     All False Count
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------CASE Branch------------------------------------
+    181                                  ***0***     Count coming in to CASE
+    182             1                    ***0***     
+    183             1                    ***0***     
+    184             1                    ***0***     
+Branch totals: 0 hits of 3 branches = 0.00%
+
+
+  File tb/tests/t_p1_1.sv
+------------------------------------IF Branch------------------------------------
+    26                                         5     Count coming in to IF
+    26              1                          4     
+                                               1     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+  File tb/tests/t_p1_3.sv
+------------------------------------IF Branch------------------------------------
+    14                                        16     Count coming in to IF
+    14              1                          4     
+                                              12     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+  File tb/tests/t_p2_2.sv
+------------------------------------IF Branch------------------------------------
+    28                                         1     Count coming in to IF
+    28              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/t_p3_2.sv
+------------------------------------IF Branch------------------------------------
+    25                                         2     Count coming in to IF
+    25              1                          2     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/t_p3_3.sv
+------------------------------------IF Branch------------------------------------
+    27                                         1     Count coming in to IF
+    27              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    38                                         1     Count coming in to IF
+    38              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/t_p6_1.sv
+------------------------------------IF Branch------------------------------------
+    28                                         1     Count coming in to IF
+    28              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/t_d_e4.sv
+------------------------------------IF Branch------------------------------------
+    35                                         1     Count coming in to IF
+    35              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    48                                         1     Count coming in to IF
+    48              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/t_d_6bit.sv
+------------------------------------IF Branch------------------------------------
+    20                                        24     Count coming in to IF
+    20              1                         24     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    43                                         6     Count coming in to IF
+    43              1                          4     
+                                               2     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+  File tb/tests/t_d_lane.sv
+------------------------------------IF Branch------------------------------------
+    59                                         1     Count coming in to IF
+    59              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    76                                         1     Count coming in to IF
+    76              1                          1     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+  File tb/tests/t_d_err.sv
+------------------------------------IF Branch------------------------------------
+    27                                         6     Count coming in to IF
+    27              1                          6     
+                                         ***0***     All False Count
+Branch totals: 1 hit of 2 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      21         4        17    19.04%
+
+================================Condition Details================================
+
+Condition Coverage for instance /tests_pkg --
+
+  File tb/tests_pkg.sv
+----------------Focused Condition View-------------------
+Line       39 Item    1  ((addr == 16) && ~exp_err)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (addr == 16)         Y
+       exp_err         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         22  (addr == 16)_0        -                             
+  Row   2:         24  (addr == 16)_1        ~exp_err                      
+  Row   3:         24  exp_err_0             (addr == 16)                  
+  Row   4:    ***0***  exp_err_1             (addr == 16)                  
+
+----------------Focused Condition View-------------------
+Line       86 Item    1  (s[bitpos] === val)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       90 Item    1  ($realtime() > t_lim)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+             Input Term   Covered  Reason for no coverage   Hint
+            -----------  --------  -----------------------  --------------
+  ($realtime() > t_lim)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target               Non-masking condition(s)      
+ ---------  ---------  --------------------     -------------------------     
+  Row   1:         14  ($realtime() > t_lim)_0  -                             
+  Row   2:    ***0***  ($realtime() > t_lim)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       91 Item    1  (poll_gap_ns > 0.000000)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                Input Term   Covered  Reason for no coverage   Hint
+               -----------  --------  -----------------------  --------------
+  (poll_gap_ns > 0.000000)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target                  Non-masking condition(s)      
+ ---------  ---------  --------------------        -------------------------     
+  Row   1:         14  (poll_gap_ns > 0.000000)_0  -                             
+  Row   2:    ***0***  (poll_gap_ns > 0.000000)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       111 Item    1  ((pending(urx) == 0) && ($realtime() < t_lim))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+             Input Term   Covered  Reason for no coverage   Hint
+            -----------  --------  -----------------------  --------------
+    (pending(urx) == 0)         N  '_1' not hit             Hit '_1'
+  ($realtime() < t_lim)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target               Non-masking condition(s)      
+ ---------  ---------  --------------------     -------------------------     
+  Row   1:         13  (pending(urx) == 0)_0    -                             
+  Row   2:    ***0***  (pending(urx) == 0)_1    ($realtime() < t_lim)         
+  Row   3:    ***0***  ($realtime() < t_lim)_0  (pending(urx) == 0)           
+  Row   4:    ***0***  ($realtime() < t_lim)_1  (pending(urx) == 0)           
+
+----------------Focused Condition View-------------------
+Line       112 Item    1  (pending(urx) > 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+          Input Term   Covered  Reason for no coverage   Hint
+         -----------  --------  -----------------------  --------------
+  (pending(urx) > 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (pending(urx) > 0)_0  -                             
+  Row   2:         13  (pending(urx) > 0)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       125 Item    1  (f.k_last > 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  (f.k_last > 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (f.k_last > 0)_0      -                             
+  Row   2:         13  (f.k_last > 0)_1      -                             
+
+----------------Focused Condition View-------------------
+Line       170 Item    1  ($urandom_range(0,9) < 7)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+                 Input Term   Covered  Reason for no coverage   Hint
+                -----------  --------  -----------------------  --------------
+  ($urandom_range(0,9) < 7)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                   Non-masking condition(s)      
+ ---------  ---------  --------------------         -------------------------     
+  Row   1:    ***0***  ($urandom_range(0,9) < 7)_0  -                             
+  Row   2:    ***0***  ($urandom_range(0,9) < 7)_1  -                             
+
+----------------Focused Condition View-------------------
+Line       175 Item    1  (a == 12)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (a == 12)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (a == 12)_0           -                             
+  Row   2:    ***0***  (a == 12)_1           -                             
+
+----------------Focused Condition View-------------------
+Line       262 Item    1  (dt < 1.000000)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (dt < 1.000000)         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:         27  (dt < 1.000000)_0     -                             
+  Row   2:    ***0***  (dt < 1.000000)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       280 Item    1  (fd != 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+   (fd != 0)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (fd != 0)_0           -                             
+  Row   2:         27  (fd != 0)_1           -                             
+
+
+----------------Focused Condition View-------------------
+Line       22 Item    1  (p == 0)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (p == 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (p == 0)_0            -                             
+  Row   2:    ***0***  (p == 0)_1            -                             
+
+----------------Focused Condition View-------------------
+Line       107 Item    1  (~seen && ($realtime() < (t_fall + (n+2 * b))))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+                            Input Term   Covered  Reason for no coverage   Hint
+                           -----------  --------  -----------------------  --------------
+                                  seen         N  No hits                  Hit '_0' and '_1'
+  ($realtime() < (t_fall + (n+2 * b)))         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                              Non-masking condition(s)      
+ ---------  ---------  --------------------                    -------------------------     
+  Row   1:    ***0***  seen_0                                  ($realtime() < (t_fall + (n+2 * b)))
+  Row   2:    ***0***  seen_1                                  -                             
+  Row   3:    ***0***  ($realtime() < (t_fall + (n+2 * b)))_0  ~seen                         
+  Row   4:    ***0***  ($realtime() < (t_fall + (n+2 * b)))_1  ~seen                         
+
+----------------Focused Condition View-------------------
+Line       109 Item    1  (s[1] === 1'b1)
+Condition totals: 0 of 1 input term covered = 0.00%
+
+       Input Term   Covered  Reason for no coverage   Hint
+      -----------  --------  -----------------------  --------------
+  (s[1] === 1'b1)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (s[1] === 1'b1)_0     -                             
+  Row   2:    ***0***  (s[1] === 1'b1)_1     -                             
+
+----------------Focused Condition View-------------------
+Line       180 Item    1  ((err_pct > 0) && ($urandom_range(0,99) < err_pct))
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+                        Input Term   Covered  Reason for no coverage   Hint
+                       -----------  --------  -----------------------  --------------
+                     (err_pct > 0)         N  No hits                  Hit '_0' and '_1'
+  ($urandom_range(0,99) < err_pct)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target                          Non-masking condition(s)      
+ ---------  ---------  --------------------                -------------------------     
+  Row   1:    ***0***  (err_pct > 0)_0                     -                             
+  Row   2:    ***0***  (err_pct > 0)_1                     ($urandom_range(0,99) < err_pct)
+  Row   3:    ***0***  ($urandom_range(0,99) < err_pct)_0  (err_pct > 0)                 
+  Row   4:    ***0***  ($urandom_range(0,99) < err_pct)_1  (err_pct > 0)                 
+
+
+----------------Focused Condition View-------------------
+Line       26 Item    1  (i >= 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+----------------Focused Condition View-------------------
+Line       14 Item    1  (regs[r] == 20)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      1         0         1     0.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /tests_pkg --
+
+  File tb/tests_pkg.sv
+----------------Focused Expression View-----------------
+Line       180 Item    1  (e != 0)
+Expression totals: 0 of 1 input term covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    (e != 0)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  (e != 0)_0            -                             
+  Row   2:    ***0***  (e != 0)_1            -                             
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     912       771       141    84.53%
+
+================================Statement Details================================
+
+Statement Coverage for instance /tests_pkg --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File tb/tests_pkg.sv
+    27              1                         26     
+    28              1                         26     
+    29              1                         26     
+    33              1                       1055     
+    34              1                        999     
+    38              1                     457823     
+    39              1                     457262     
+    44              1                        349     
+    45              1                        349     
+    49              1                     457249     
+    54              1                          5     
+    55              1                          5     
+    56              1                          5     
+    57              1                          5     
+    58              1                          5     
+    63              1                         53     
+    64              1                         53     
+    65              1                         53     
+    69              1                        157     
+    70              1                        157     
+    75              1                          1     
+    76              1                          1     
+    77              1                          1     
+    82              1                        371     
+    83              1                        371     
+    84              1                        371     
+    85              1                     457001     
+    87              1                        371     
+    88              1                        371     
+    90              1                    ***0***     
+    91              1                    ***0***     
+    98              1                        156     
+    99              1                        156     
+    104             1                        208     
+    105             1                        208     
+    110             1                        156     
+    111             1                        156     
+    111             2                    ***0***     
+    113             1                        156     
+    114             1                        156     
+    116             1                    ***0***     
+    117             1                    ***0***     
+    124             1                        156     
+    125             1                        156     
+    126             1                        156     
+    127             1                        156     
+    128             1                        156     
+    129             1                        156     
+    130             1                        156     
+    139             1                        123     
+    140             1                        123     
+    141             1                        123     
+    142             1                        123     
+    143             1                        123     
+    150             1                        203     
+    151             1                        203     
+    152             1                        203     
+    153             1                        203     
+    154             1                        203     
+    155             1                        203     
+    156             1                        203     
+    157             1                        203     
+    169             1                    ***0***     
+    169             2                    ***0***     
+    170             1                    ***0***     
+    171             1                    ***0***     
+    172             1                    ***0***     
+    173             1                    ***0***     
+    174             1                    ***0***     
+    176             1                    ***0***     
+    177             1                    ***0***     
+    179             1                    ***0***     
+    180             1                    ***0***     
+    181             1                    ***0***     
+    183             1                    ***0***     
+    184             1                    ***0***     
+    186             1                    ***0***     
+    187             1                    ***0***     
+    188             1                    ***0***     
+    225             1                         27     
+    227             1                          1     
+    228             1                          1     
+    229             1                          1     
+    230             1                          1     
+    231             1                          1     
+    232             1                          1     
+    233             1                          1     
+    234             1                          1     
+    235             1                          1     
+    236             1                          1     
+    237             1                          1     
+    238             1                          1     
+    239             1                          1     
+    240             1                          1     
+    241             1                          1     
+    242             1                          1     
+    243             1                          1     
+    244             1                          1     
+    245             1                          1     
+    246             1                          1     
+    247             1                          1     
+    248             1                          1     
+    249             1                          1     
+    250             1                          1     
+    251             1                          1     
+    252             1                          1     
+    253             1                          1     
+    254             1                    ***0***     
+    260             1                         27     
+    261             1                         27     
+    262             1                    ***0***     
+    263             1                         27     
+    265             1                    ***0***     
+    273             1                    ***0***     
+    274             1                    ***0***     
+    275             1                         27     
+    276             1                         27     
+    277             1                         27     
+    278             1                         27     
+    279             1                         27     
+    281             1                         27     
+    282             1                         27     
+    284             1                         27     
+    285             1                         27     
+    286             1                         27     
+    287             1                         27     
+    288             1                         27     
+    289             1                         27     
+    290             1                         27     
+    291             1                         27     
+    292             1                         27     
+    294             1                         27     
+    298             1                         27     
+    299             1                    ***0***     
+    301             1                         27     
+    303             1                         27     
+    304             1                         27     
+  File tb/tests/h_lib.sv
+    5               1                    ***0***     
+    9               1                    ***0***     
+    14              1                    ***0***     
+    17              1                    ***0***     
+    18              1                    ***0***     
+    18              2                    ***0***     
+    19              1                    ***0***     
+    20              1                    ***0***     
+    21              1                    ***0***     
+    21              2                    ***0***     
+    22              1                    ***0***     
+    23              1                    ***0***     
+    25              1                    ***0***     
+    27              1                    ***0***     
+    33              1                    ***0***     
+    34              1                    ***0***     
+    34              2                    ***0***     
+    35              1                    ***0***     
+    36              1                    ***0***     
+    37              1                    ***0***     
+    40              1                    ***0***     
+    40              2                    ***0***     
+    43              1                    ***0***     
+    43              2                    ***0***     
+    44              1                    ***0***     
+    45              1                    ***0***     
+    46              1                    ***0***     
+    50              1                    ***0***     
+    55              1                    ***0***     
+    57              1                    ***0***     
+    58              1                    ***0***     
+    58              2                    ***0***     
+    59              1                    ***0***     
+    60              1                    ***0***     
+    61              1                    ***0***     
+    62              1                    ***0***     
+    64              1                    ***0***     
+    69              1                    ***0***     
+    70              1                    ***0***     
+    75              1                    ***0***     
+    76              1                    ***0***     
+    77              1                    ***0***     
+    78              1                    ***0***     
+    79              1                    ***0***     
+    80              1                    ***0***     
+    81              1                    ***0***     
+    82              1                    ***0***     
+    83              1                    ***0***     
+    85              1                    ***0***     
+    86              1                    ***0***     
+    94              1                    ***0***     
+    95              1                    ***0***     
+    98              1                    ***0***     
+    99              1                    ***0***     
+    100             1                    ***0***     
+    101             1                    ***0***     
+    102             1                    ***0***     
+    103             1                    ***0***     
+    105             1                    ***0***     
+    107             1                    ***0***     
+    108             1                    ***0***     
+    110             1                    ***0***     
+    111             1                    ***0***     
+    112             1                    ***0***     
+    113             1                    ***0***     
+    114             1                    ***0***     
+    118             1                    ***0***     
+    119             1                    ***0***     
+    120             1                    ***0***     
+    122             1                    ***0***     
+    124             1                    ***0***     
+    125             1                    ***0***     
+    130             1                    ***0***     
+    131             1                    ***0***     
+    132             1                    ***0***     
+    133             1                    ***0***     
+    139             1                    ***0***     
+    140             1                    ***0***     
+    146             1                    ***0***     
+    147             1                    ***0***     
+    148             1                    ***0***     
+    149             1                    ***0***     
+    150             1                    ***0***     
+    153             1                    ***0***     
+    154             1                    ***0***     
+    156             1                    ***0***     
+    157             1                    ***0***     
+    158             1                    ***0***     
+    167             1                    ***0***     
+    167             2                    ***0***     
+    168             1                    ***0***     
+    169             1                    ***0***     
+    170             1                    ***0***     
+    171             1                    ***0***     
+    172             1                    ***0***     
+    177             1                    ***0***     
+    177             2                    ***0***     
+    178             1                    ***0***     
+    179             1                    ***0***     
+    179             2                    ***0***     
+    179             3                    ***0***     
+    182             1                    ***0***     
+    183             1                    ***0***     
+    184             1                    ***0***     
+    187             1                    ***0***     
+    188             1                    ***0***     
+    189             1                    ***0***     
+    190             1                    ***0***     
+    191             1                    ***0***     
+    192             1                    ***0***     
+    196             1                    ***0***     
+    197             1                    ***0***     
+    198             1                    ***0***     
+  File tb/tests/t_p1_1.sv
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    11              2                          5     
+    12              1                          5     
+    13              1                          5     
+    14              1                          5     
+    15              1                          5     
+    16              1                          5     
+    17              1                          5     
+    19              1                          1     
+    20              1                          1     
+    20              2                          5     
+    21              1                          5     
+    22              1                          5     
+    23              1                          5     
+    24              1                          5     
+    25              1                          5     
+    27              1                          4     
+  File tb/tests/t_p1_2.sv
+    5               1                          1     
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+  File tb/tests/t_p1_3.sv
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          5     
+    12              1                          4     
+    12              2                         16     
+    13              1                         16     
+    14              1                          4     
+    15              1                         16     
+    16              1                         16     
+    18              1                          4     
+    19              1                          4     
+    21              1                          5     
+    22              1                          4     
+    23              1                          4     
+    25              1                          1     
+  File tb/tests/t_p2_1.sv
+    6               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          7     
+    15              1                          6     
+    16              1                          6     
+    17              1                          6     
+    18              1                          6     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+  File tb/tests/t_p2_2.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+  File tb/tests/t_p2_3.sv
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          5     
+    12              1                          4     
+    13              1                          4     
+    14              1                          4     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+  File tb/tests/t_p3_1.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          3     
+    12              1                          2     
+    13              1                          8     
+    14              1                          6     
+    15              1                          6     
+    18              1                          1     
+    19              1                          1     
+  File tb/tests/t_p3_2.sv
+    7               1                          1     
+    8               1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          3     
+    17              1                          2     
+    18              1                          2     
+    19              1                          2     
+    20              1                          2     
+    21              1                          2     
+    22              1                          2     
+    23              1                          2     
+    24              1                          2     
+    26              1                          2     
+    27              1                          2     
+  File tb/tests/t_p3_3.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    18              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+  File tb/tests/t_p3_4.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    13              1                          1     
+    15              1                          1     
+    16              1                          1     
+    19              1                          1     
+    20              1                          2     
+    20              2                          2     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+  File tb/tests/t_p4_1.sv
+    6               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    11              2                          8     
+    12              1                          8     
+    13              1                          8     
+    14              1                          8     
+    15              1                          8     
+    16              1                          8     
+  File tb/tests/t_p4_2.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          3     
+    13              1                          2     
+    14              1                          2     
+    15              1                          2     
+    16              1                          2     
+    17              1                          2     
+    19              1                          1     
+  File tb/tests/t_p4_3.sv
+    6               1                          1     
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          3     
+    12              1                          2     
+    13              1                          2     
+    14              1                          2     
+    15              1                          2     
+    16              1                          2     
+  File tb/tests/t_p4_4.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+  File tb/tests/t_p4_5.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+    39              1                          1     
+    40              1                          1     
+  File tb/tests/t_p5_1.sv
+    6               1                          1     
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+  File tb/tests/t_p5_2.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          2     
+    21              2                          2     
+    22              1                          1     
+    23              1                          1     
+  File tb/tests/t_p6_1.sv
+    6               1                          1     
+    7               1                          1     
+    8               1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          2     
+    15              2                          2     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          2     
+    20              2                          2     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          2     
+    24              2                          2     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          2     
+    30              2                          2     
+    31              1                          1     
+    32              1                          1     
+  File tb/tests/t_p6_2.sv
+    9               1                          1     
+    10              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          2     
+    18              2                          2     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+  File tb/tests/t_p7_1.sv
+    6               1                          1     
+    7               1                          1     
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    15              1                          1     
+    15              2                        100     
+    16              1                        100     
+    17              1                        100     
+    21              1                          1     
+    21              2                        100     
+    22              1                        100     
+    23              1                        100     
+    24              1                        100     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+  File tb/tests/t_d_e2.sv
+    9               1                          1     
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          6     
+    22              1                          5     
+    23              1                          5     
+    24              1                          5     
+    25              1                          5     
+    26              1                          5     
+    27              1                          5     
+    28              1                          5     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+    39              1                          1     
+    40              1                          1     
+    41              1                          1     
+  File tb/tests/t_d_e4.sv
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    30              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+    40              1                          1     
+    42              1                          1     
+    46              1                          1     
+    47              1                          1     
+    49              1                          1     
+    50              1                          1     
+    51              1                          1     
+    52              1                          1     
+    53              1                          1     
+    54              1                          1     
+    55              1                          1     
+    56              1                          1     
+    57              1                          1     
+    58              1                          1     
+    59              1                          1     
+    60              1                          1     
+    64              1                          1     
+    65              1                          1     
+    66              1                          1     
+  File tb/tests/t_d_6bit.sv
+    9               1                         24     
+    14              1                         24     
+    15              1                         24     
+    16              1                         24     
+    17              1                         24     
+    18              1                         24     
+    19              1                         24     
+    21              1                         24     
+    22              1                         24     
+    28              1                          1     
+    29              1                          1     
+    31              1                          1     
+    32              1                          1     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    35              2                          3     
+    36              1                          3     
+    36              2                          6     
+    37              1                          6     
+    38              1                          6     
+    39              1                         30     
+    40              1                         24     
+    41              1                         24     
+    44              1                          4     
+    45              1                          6     
+    46              1                          6     
+  File tb/tests/t_d_lane.sv
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    15              1                          1     
+    16              1                          1     
+    17              1                          1     
+    18              1                          1     
+    23              1                          1     
+    24              1                          1     
+    26              1                          5     
+    27              1                          4     
+    27              2                         16     
+    28              1                         16     
+    28              2                        256     
+    29              1                        256     
+    30              1                        256     
+    31              1                        256     
+    32              1                        256     
+    36              1                          1     
+    37              1                          1     
+    38              1                          1     
+    39              1                          1     
+    41              1                          1     
+    42              1                          1     
+    43              1                          1     
+    44              1                          1     
+    45              1                          1     
+    46              1                          1     
+    47              1                          1     
+    48              1                          1     
+    49              1                          1     
+    50              1                          1     
+    51              1                          1     
+    52              1                          1     
+    53              1                          1     
+    54              1                          1     
+    55              1                          1     
+    56              1                          1     
+    57              1                          1     
+    58              1                          1     
+    59              1                          1     
+    60              1                          1     
+    61              1                          1     
+    62              1                          1     
+    64              1                          1     
+    65              1                          1     
+    66              1                          1     
+    67              1                          1     
+    68              1                          1     
+    69              1                          1     
+    70              1                          1     
+    71              1                          1     
+    72              1                          1     
+    73              1                          1     
+    74              1                          1     
+    75              1                          1     
+    76              1                          1     
+    77              1                          1     
+    78              1                          1     
+  File tb/tests/t_d_err.sv
+    11              1                         32     
+    11              2                         32     
+    12              1                         16     
+    13              1                         16     
+    19              1                          6     
+    21              1                          6     
+    25              1                          6     
+    26              1                          6     
+    27              1                          6     
+    33              1                          1     
+    34              1                          1     
+    35              1                          1     
+    37              1                          1     
+    38              1                          1     
+    40              1                          1     
+    41              1                          1     
+    42              1                          1     
+    43              1                          1     
+    44              1                          1     
+    45              1                          1     
+    46              1                          1     
+    48              1                          1     
+    49              1                          1     
+    50              1                          1     
+    51              1                          1     
+    52              1                          1     
+    53              1                          1     
+    54              1                          1     
+    55              1                          1     
+    56              1                          1     
+    57              1                          1     
+    58              1                          1     
+    59              1                          2     
+    59              2                          2     
+    60              1                          1     
+    61              1                          1     
+    62              1                          1     
+    64              1                          1     
+    65              1                          1     
+    66              1                          1     
+    67              1                          1     
+    68              1                          1     
+    69              1                          1     
+    70              1                          1     
+    71              1                          1     
+    72              1                          1     
+    73              1                          1     
+    74              1                          1     
+    75              1                          1     
+    76              1                          1     
+    77              1                          1     
+    78              1                          1     
+    79              1                          1     
+    80              1                          1     
+    81              1                          1     
+    82              1                          1     
+    83              1                          1     
+    84              1                          1     
+    85              1                          1     
+    86              1                          1     
+    87              1                          1     
+    88              1                          1     
+    89              1                          1     
+    90              1                          1     
+    91              1                          1     
+    92              1                          1     
+    93              1                          1     
+    94              1                          1     
+    95              1                          1     
+    96              1                          1     
+    97              1                          1     
+  File tb/tests/t_d_baud.sv
+    7               1                          1     
+    8               1                          1     
+    9               1                          1     
+    10              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    14              2                          7     
+    15              1                          7     
+    16              1                          7     
+    17              1                         21     
+    18              1                         14     
+    19              1                         28     
+    20              1                         63     
+    21              1                         42     
+    24              1                          7     
+  File tb/tests/t_d_rst.sv
+    10              1                          1     
+    11              1                          1     
+    12              1                          1     
+    13              1                          1     
+    14              1                          1     
+    16              1                          1     
+    17              1                          1     
+    19              1                          1     
+    20              1                          1     
+    21              1                          1     
+    22              1                          1     
+    23              1                          1     
+    24              1                          1     
+    25              1                          1     
+    26              1                          1     
+    27              1                          1     
+    28              1                          1     
+    29              1                          1     
+    31              1                          1     
+    33              1                          1     
+    35              1                          1     
+    36              1                          1     
+    39              1                          1     
+    40              1                          1     
+    41              1                          2     
+    41              2                          2     
+    42              1                          1     
+    43              1                          1     
+    44              1                          1     
+    45              1                          1     
+    46              1                          1     
+    47              1                          1     
+    48              1                          1     
+    49              1                          1     
+    53              1                          1     
+    54              1                          1     
+    57              1                          1     
+    58              1                          1     
+    59              1                          1     
+    60              1                          1     
+    61              1                          1     
+    62              1                          1     
+    63              1                          1     
+    66              1                          1     
+    67              1                          1     
+    68              1                          1     
+    69              1                          1     
+
+
+Total Coverage By Instance (filtered view): 77.90%
+
+End time: 17:58:17 on Dec 01,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
