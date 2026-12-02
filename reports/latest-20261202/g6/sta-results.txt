@@ -1,0 +1,7 @@
+design corner slew cap fanout setup_WS setup_TNS hold_WS hold_TNS (ns)
+baseline tt 252 1 21 23.4015 0.0000 0.0958 0.0000
+baseline ss 356 2 21 16.7798 0.0000 0.4235 0.0000
+baseline ff 218 1 21 23.5269 0.0000 -0.0207 -0.0476
+candidate tt 0 0 0 23.4015 0.0000 0.0958 0.0000
+candidate ss 0 0 0 19.8000 0.0000 0.4235 0.0000
+candidate ff 0 0 0 23.5269 0.0000 -0.0207 -0.0476

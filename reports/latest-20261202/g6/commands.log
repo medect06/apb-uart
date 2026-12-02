@@ -1,0 +1,304 @@
++ top=tt_um_hust_apb_uart
++ proofdir=eqy-tt_um_hust_apb_uart
++ source <LOCAL_PATH>
+++ export PATH=<LOCAL_PATH>
+++ PATH=<LOCAL_PATH>
+++ export PATH=<LOCAL_PATH>
+++ PATH=<LOCAL_PATH>
+++ export PATH=<LOCAL_PATH>
+++ PATH=<LOCAL_PATH>
++ exec
++ export LC_ALL=C TMPDIR=/proc/20148/fd/10/tmp
++ LC_ALL=C
++ TMPDIR=/proc/20148/fd/10/tmp
++ mkdir -p /proc/20148/fd/10/tmp <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH>
++ date -Is
+2026-12-01T23:06:58+07:00
++ yosys -V
+Yosys 0.70+240 (git sha1 5cdfd1241, Release, Clang /usr/bin/clang++ 21.1.8)
++ sta -version
+2.7.0
++ cd <LOCAL_PATH>
++ sha256sum -c SHA256SUMS.txt
++ for variant in baseline candidate
++ cp -a <LOCAL_PATH> baseline/rtl
++ diff -qr baseline/rtl <LOCAL_PATH>
++ cd baseline/rtl
++ sha256sum -c <LOCAL_PATH>
+apb_regs.v: OK
+apb_uart.v: OK
+apb_uart_core.v: OK
+baud_gen.v: OK
+spi2apb.v: OK
+tt_um_hust_apb_uart.v: OK
+uart_apb_decode.v: OK
+uart_rx.v: OK
+uart_sync_2ff.v: OK
+uart_tx.v: OK
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> baseline/sta/
++ cmp baseline/sta/Makefile <LOCAL_PATH>
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> baseline/sta/
++ cmp baseline/sta/sta.tcl <LOCAL_PATH>
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> baseline/sta/
++ cmp baseline/sta/synth.tcl <LOCAL_PATH>
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> baseline/sta/
++ cmp baseline/sta/tt_wrapper.sdc <LOCAL_PATH>
++ cd baseline
++ sha256sum -c <LOCAL_PATH>
+sta/Makefile: OK
+sta/sta.tcl: OK
+sta/synth.tcl: OK
+sta/tt_wrapper.sdc: OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
++ for variant in baseline candidate
++ cp -a <LOCAL_PATH> candidate/rtl
++ diff -qr candidate/rtl <LOCAL_PATH>
++ cd candidate/rtl
++ sha256sum -c <LOCAL_PATH>
+apb_regs.v: OK
+apb_uart.v: OK
+apb_uart_core.v: OK
+baud_gen.v: OK
+spi2apb.v: OK
+tt_um_hust_apb_uart.v: OK
+uart_apb_decode.v: OK
+uart_rx.v: OK
+uart_sync_2ff.v: OK
+uart_tx.v: OK
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> candidate/sta/
++ cmp candidate/sta/Makefile <LOCAL_PATH>
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> candidate/sta/
++ cmp candidate/sta/sta.tcl <LOCAL_PATH>
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> candidate/sta/
++ cmp candidate/sta/synth.tcl <LOCAL_PATH>
++ for script in Makefile sta.tcl synth.tcl tt_wrapper.sdc
++ cp <LOCAL_PATH> candidate/sta/
++ cmp candidate/sta/tt_wrapper.sdc <LOCAL_PATH>
++ cd candidate
++ sha256sum -c <LOCAL_PATH>
+sta/Makefile: OK
+sta/sta.tcl: OK
+sta/synth.tcl: OK
+sta/tt_wrapper.sdc: OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
+<LOCAL_PATH> OK
++ cp <LOCAL_PATH> candidate/sta/out/tt_um_hust_apb_uart.v
++ cp <LOCAL_PATH> <LOCAL_PATH> .
++ cd candidate
++ sha256sum -c <LOCAL_PATH>
+sta/out/tt_um_hust_apb_uart.v: OK
++ mapfile -t sources
++ test 10 -eq 10
++ timeout --kill-after=5s 45s make -C baseline/sta all TOP=tt_um_hust_apb_uart 'SRCS=<LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH>' PDK_ROOT=<LOCAL_PATH>
+make: Entering directory '<LOCAL_PATH>'
+cat <LOCAL_PATH> <LOCAL_PATH> | sed -E 's/#.*//; s/[[:space:]]+//g' | grep -v '^$' | LC_ALL=C sort -u > out/dont_use.txt
+dont_use: 236 ô (no_synth.cells và drc_exclude.cells của PDK, như LibreLane)
+TOP=tt_um_hust_apb_uart LIB=<LOCAL_PATH> DONT_USE=<LOCAL_PATH> OUT_V=out/tt_um_hust_apb_uart.v SRCS="<LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH>" \
+  yosys -q -l out/synth_tt_um_hust_apb_uart.log -c synth.tcl
+synth.tcl: TOP=tt_um_hust_apb_uart LIB=<LOCAL_PATH> dont_use=236 ô
+      814 1.08E+04 cells
+   Chip area for module '\tt_um_hust_apb_uart': 10830.387200
+CORNER=tt LIB=<LOCAL_PATH> NETLIST=out/tt_um_hust_apb_uart.v SDC=tt_wrapper.sdc OUT=out/tt TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit sta.tcl > out/sta_tt.log 2>&1
+CORNER=tt setup_ws=23.4015 setup_tns=0.0000 hold_ws=0.0958 hold_tns=0.0000 max_slew=252 max_cap=1 max_fanout=21
+CORNER=ss LIB=<LOCAL_PATH> NETLIST=out/tt_um_hust_apb_uart.v SDC=tt_wrapper.sdc OUT=out/ss TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit sta.tcl > out/sta_ss.log 2>&1
+CORNER=ss setup_ws=16.7798 setup_tns=0.0000 hold_ws=0.4235 hold_tns=0.0000 max_slew=356 max_cap=2 max_fanout=21
+CORNER=ff LIB=<LOCAL_PATH> NETLIST=out/tt_um_hust_apb_uart.v SDC=tt_wrapper.sdc OUT=out/ff TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit sta.tcl > out/sta_ff.log 2>&1
+CORNER=ff setup_ws=23.5269 setup_tns=0.0000 hold_ws=-0.0207 hold_tns=-0.0476 max_slew=218 max_cap=1 max_fanout=21
+make: Leaving directory '<LOCAL_PATH>'
++ cmp baseline/sta/out/tt_um_hust_apb_uart.v <LOCAL_PATH>
++ cmp baseline/sta/out/tt_um_hust_apb_uart.v <LOCAL_PATH>
++ python3 eco.py baseline/sta/out/tt_um_hust_apb_uart.v baseline/sta/out regenerated.v
++ cmp regenerated.v candidate/sta/out/tt_um_hust_apb_uart.v
++ diff -u --label baseline.v --label candidate.v baseline/sta/out/tt_um_hust_apb_uart.v candidate/sta/out/tt_um_hust_apb_uart.v
++ test 1 -eq 1
++ cmp netlist-local.diff netlist.diff
++ python3 <LOCAL_PATH> baseline/sta/out/tt_um_hust_apb_uart.v candidate/sta/out/tt_um_hust_apb_uart.v
+Inserted buf_2=86, original roots=26, rewired load pins=536, rst_n load pins=200, depth histogram={1: 336, 2: 200}
++ sha256sum baseline/sta/out/tt_um_hust_apb_uart.v candidate/sta/out/tt_um_hust_apb_uart.v netlist-local.diff
+9da96c2e3a81b810d53d60951d89e89cf1899a1de2089e15a01bc8a82c24c946  baseline/sta/out/tt_um_hust_apb_uart.v
+930bffe9a7704d1238f28dcfad6313197705d814b87b4e6c2a01aa6d316d99b3  candidate/sta/out/tt_um_hust_apb_uart.v
+b37066d9304c4f9ace53a0fe20832a49c02dc0b9e59876ea234108655e5be24c  netlist-local.diff
++ for c in tt ss ff
++ make -C candidate/sta sta TOP=tt_um_hust_apb_uart CORNER=tt PDK_ROOT=<LOCAL_PATH>
+make: Entering directory '<LOCAL_PATH>'
+CORNER=tt LIB=<LOCAL_PATH> NETLIST=out/tt_um_hust_apb_uart.v SDC=tt_wrapper.sdc OUT=out/tt TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit sta.tcl > out/sta_tt.log 2>&1
+CORNER=tt setup_ws=23.4015 setup_tns=0.0000 hold_ws=0.0958 hold_tns=0.0000 max_slew=0 max_cap=0 max_fanout=0
+make: Leaving directory '<LOCAL_PATH>'
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/tt/setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/tt/setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/tt/setup.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/tt/hold.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/tt/hold.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/tt/hold.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/tt/checks.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/tt/checks.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/tt/checks.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/tt/check_setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/tt/check_setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/tt/check_setup.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/tt/summary.txt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/tt/summary.txt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/tt/summary.txt <LOCAL_PATH>
++ for c in tt ss ff
++ make -C candidate/sta sta TOP=tt_um_hust_apb_uart CORNER=ss PDK_ROOT=<LOCAL_PATH>
+make: Entering directory '<LOCAL_PATH>'
+CORNER=ss LIB=<LOCAL_PATH> NETLIST=out/tt_um_hust_apb_uart.v SDC=tt_wrapper.sdc OUT=out/ss TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit sta.tcl > out/sta_ss.log 2>&1
+CORNER=ss setup_ws=19.8000 setup_tns=0.0000 hold_ws=0.4235 hold_tns=0.0000 max_slew=0 max_cap=0 max_fanout=0
+make: Leaving directory '<LOCAL_PATH>'
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ss/setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ss/setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ss/setup.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ss/hold.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ss/hold.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ss/hold.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ss/checks.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ss/checks.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ss/checks.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ss/check_setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ss/check_setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ss/check_setup.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ss/summary.txt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ss/summary.txt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ss/summary.txt <LOCAL_PATH>
++ for c in tt ss ff
++ make -C candidate/sta sta TOP=tt_um_hust_apb_uart CORNER=ff PDK_ROOT=<LOCAL_PATH>
+make: Entering directory '<LOCAL_PATH>'
+CORNER=ff LIB=<LOCAL_PATH> NETLIST=out/tt_um_hust_apb_uart.v SDC=tt_wrapper.sdc OUT=out/ff TOP=tt_um_hust_apb_uart \
+  sta -no_splash -exit sta.tcl > out/sta_ff.log 2>&1
+CORNER=ff setup_ws=23.5269 setup_tns=0.0000 hold_ws=-0.0207 hold_tns=-0.0476 max_slew=0 max_cap=0 max_fanout=0
+make: Leaving directory '<LOCAL_PATH>'
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ff/setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ff/setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ff/setup.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ff/hold.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ff/hold.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ff/hold.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ff/checks.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ff/checks.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ff/checks.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ff/check_setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ff/check_setup.rpt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ff/check_setup.rpt <LOCAL_PATH>
++ for report in setup.rpt hold.rpt checks.rpt check_setup.rpt summary.txt
++ cmp baseline/sta/out/ff/summary.txt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp candidate/sta/out/ff/summary.txt <LOCAL_PATH>
++ for variant in candidate baseline
++ cmp baseline/sta/out/ff/summary.txt <LOCAL_PATH>
++ python3 <LOCAL_PATH> <LOCAL_PATH>
++ tee sta-results.txt
+design corner slew cap fanout setup_WS setup_TNS hold_WS hold_TNS (ns)
+baseline tt 252 1 21 23.4015 0.0000 0.0958 0.0000
+baseline ss 356 2 21 16.7798 0.0000 0.4235 0.0000
+baseline ff 218 1 21 23.5269 0.0000 -0.0207 -0.0476
+candidate tt 0 0 0 23.4015 0.0000 0.0958 0.0000
+candidate ss 0 0 0 19.8000 0.0000 0.4235 0.0000
+candidate ff 0 0 0 23.5269 0.0000 -0.0207 -0.0476
++ audit=<LOCAL_PATH>
++ export PATH=<LOCAL_PATH>
++ PATH=<LOCAL_PATH>
++ export PYTHONPATH=<LOCAL_PATH>
++ PYTHONPATH=<LOCAL_PATH>
++ yosys -V
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
++ eqy --version
+EQY v0.54
++ sby --version
+SBY v0.52
++ z3 --version
+Z3 version 4.13.3 - 64 bit
++ cd <LOCAL_PATH>
++ cp <LOCAL_PATH> .
++ cmp sky130_functional.v <LOCAL_PATH>
++ cmp sky130_functional.v <LOCAL_PATH>
++ sed -e 's|<LOCAL_PATH>' -e 's|<LOCAL_PATH>' -e 's|<LOCAL_PATH>' <LOCAL_PATH>
++ for proof in proof.eqy "$submitted/candidate/$proofdir/proof.eqy"
++ sed '/^read_verilog /s|\([^ ]*/\)\([^ /]*\)|\2|g' proof.eqy
++++ dirname proof.eqy
+++ basename .
++ for proof in proof.eqy "$submitted/candidate/$proofdir/proof.eqy"
++ sed '/^read_verilog /s|\([^ ]*/\)\([^ /]*\)|\2|g' <LOCAL_PATH>
++++ dirname <LOCAL_PATH>
+++ basename <LOCAL_PATH>
++ cmp ..normalized eqy-tt_um_hust_apb_uart.normalized
++ sha256sum sky130_functional.v proof.eqy
+5064a89685304349c03942838acb0cb946770a8e742d10750000072a1af626f4  sky130_functional.v
+16a58eca84ac9252ed9f7b7a2893d60cdbcb230fe838f5ad90955691b1dd9617  proof.eqy
++ timeout --kill-after=10s 300s eqy -j 2 -d work proof.eqy
++ tail -10 eqy.log
+EQY 23:08:08 [work] run: make -f strategies.mk summary
+EQY 23:08:08 [work] run: make[1]: Entering directory '<LOCAL_PATH>'
+EQY 23:08:08 [work] run: make[1]: Leaving directory '<LOCAL_PATH>'
+EQY 23:08:08 [work] run: make: Leaving directory '<LOCAL_PATH>'
+EQY 23:08:08 [work] run: finished (returncode=0)
+EQY 23:08:08 [work] Successfully proved equivalence of partition tt_um_hust_apb_uart.paddr.0
+EQY 23:08:08 [work] Successfully proved designs equivalent
+EQY 23:08:08 [work] summary: Elapsed clock time [H:MM:SS (secs)]: 0:01:04 (64)
+EQY 23:08:08 [work] summary: Elapsed process time [H:MM:SS (secs)]: 0:01:03 (63)
+EQY 23:08:08 [work] DONE (PASS, rc=0)
++ python3 <LOCAL_PATH> <LOCAL_PATH>
++ tee eqy-results.txt
+EQY PASS uio_oe=8/8 uio_out=8/8 uo_out=8/8 24/24
++ date -Is
+2026-12-01T23:08:08+07:00

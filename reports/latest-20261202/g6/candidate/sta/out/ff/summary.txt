@@ -1,0 +1,1 @@
+CORNER=ff setup_ws=23.5269 setup_tns=0.0000 hold_ws=-0.0207 hold_tns=-0.0476 max_slew=0 max_cap=0 max_fanout=0

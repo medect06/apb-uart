@@ -1,5 +1,7 @@
 # Architecture
 
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+
 The source-of-truth implementation is the ten V3 `.v` files under `rtl/`. There are two integration tops:
 
 | Top | Purpose | Main instances |

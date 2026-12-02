@@ -1,0 +1,14 @@
+PASS ECO reproduction: netlist, power netlist, post-CTS DEF, ODB, SDC byte-identical; full-die TritonRoute DRC report empty.
+PASS same 10 RTL, 72 configs, 12 SDCs, 33 constraint traces, 16 final artifacts, 3 independently extracted SPEFs (date excluded).
+PASS 9x baseline/candidate/reviewer corners and timing constraints. Worst setup/hold 20.536856352346607 0.10974410579803999
+min_tt_025C_1v80 39 0 2 0 0 0 22.898892319354776 0.3446543148430494 0.0 0.0
+min_ss_100C_1v60 225 0 2 0 0 0 21.002506994682808 0.8846832405945511 0.0 0.0
+min_ff_n40C_1v95 0 0 2 0 0 0 23.19345492422228 0.10974410579803999 0.0 0.0
+nom_tt_025C_1v80 39 0 2 0 0 0 22.87670917451696 0.348319716262514 0.0 0.0
+nom_ss_100C_1v60 266 0 2 0 0 0 20.75760777573583 0.8945240357185402 0.0 0.0
+nom_ff_n40C_1v95 0 0 2 0 0 0 23.17805746270289 0.11153278616360092 0.0 0.0
+max_tt_025C_1v80 50 0 2 0 0 0 22.853104944167438 0.3520365210094725 0.0 0.0
+max_ss_100C_1v60 318 2 2 0 0 0 20.536856352346607 0.9025787039899973 0.0 0.0
+max_ff_n40C_1v95 0 0 2 0 0 0 23.162034723558346 0.11352247241345506 0.0 0.0
+PASS route DRC evidence and checker, independent extracted LVS, Magic DRC, antenna, 199-state SAT transition miter
+Electrical acceptance: PASS

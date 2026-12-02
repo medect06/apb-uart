@@ -1,5 +1,7 @@
 # APB register map
 
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+
 Addresses are byte addresses on `paddr[11:0]`. Only the seven aligned addresses below are valid. `pwdata/prdata` are 32 bits, and `pstrb[3:0]` enables the corresponding byte lanes. Reserved bits read as zero and have no effect when written. Hardware and software reset use the defaults below.
 
 | Offset | Register | Access | Reset | Meaning |

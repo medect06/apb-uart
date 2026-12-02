@@ -2,7 +2,9 @@
 
 A configurable UART peripheral in Verilog, with an APB4 register interface and a SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
 
-**Start here:** [run the RTL](#quick-start) · [read the register map](docs/registers.md) · [inspect genuine test logs](reports/simulation/README.md) · [review physical results](docs/physical-design.md) · [G1–G9 checklist](docs/milestones.md).
+**Current snapshot — 2 December 2026:** approved G6/G7 electrical repair retains the same V3 RTL; G8 APB timing GLS is **TT 20/20, SS 20/20, FF 11/20** and remains open. [Latest stage-specific evidence](reports/latest-20261202/README.md).
+
+**Start here:** [design contract](SPEC.md) · [run the RTL](#quick-start) · [read the register map](docs/registers.md) · [inspect genuine test logs](reports/simulation/README.md) · [review physical results](docs/physical-design.md) · [G1–G9 checklist](docs/milestones.md).
 
 ## Contents
 
@@ -14,6 +16,30 @@ A configurable UART peripheral in Verilog, with an APB4 register interface and a
 - [Repository map](#repository-map)
 - [Limitations](#limitations)
 - [Credits and rights](#credits-and-rights)
+
+## How to read this project
+
+Follow one path, then use the code map to move between a requirement, its implementation and its evidence.
+
+| Reader | Reading path |
+|---|---|
+| Beginner | [SPEC](SPEC.md) → [architecture](docs/architecture.md) → [registers](docs/registers.md) / [pinout](docs/pinout.md) → code map below → [test scope](docs/verification.md) → [one public case log](reports/simulation/rtl-public/P1.1-seed1/sim.log) → [milestones](docs/milestones.md) |
+| Interviewer / reviewer | [Contract and limits](SPEC.md) → [design decisions](docs/design-decisions.md) → [latest evidence](reports/latest-20261202/README.md) → [G1–G9 criteria](docs/milestones.md); distinguish local evidence from instructor acceptance |
+| RTL engineer | [Interface invariants](SPEC.md#interfaces-and-invariants) → [APB fields/errors](docs/registers.md) → `apb_uart_core` → decode/registers → baud/TX/RX → [SPI protocol](docs/pinout.md) → related TB and logs below |
+| Reproduce results | [Quick start](#quick-start) → [verification commands and scope](docs/verification.md) → [runner](verification/boundary/run.py) → [archived portable results](reports/simulation/portable/README.md); physical/formal logs require external toolchains for a full rerun |
+
+## Follow the code
+
+| Purpose | Exact source | Related portable TB | Evidence / explanation |
+|---|---|---|---|
+| APB integration and shared wiring | [apb_uart.v](rtl/apb_uart.v), [apb_uart_core.v](rtl/apb_uart_core.v) | [core.sv](verification/boundary/core.sv) | [Architecture](docs/architecture.md), [public RTL logs](reports/simulation/rtl-public/README.md) |
+| APB decode, errors, lanes and register priorities | [uart_apb_decode.v](rtl/uart_apb_decode.v), [apb_regs.v](rtl/apb_regs.v) | [core.sv](verification/boundary/core.sv) | [Register contract](docs/registers.md), [coverage](reports/coverage/README.md) |
+| Fractional baud tick | [baud_gen.v](rtl/baud_gen.v) | [core.sv](verification/boundary/core.sv) | [Equation](docs/architecture.md#uart-timing), [BAUD table](docs/milestones.md#g1--design-documentation) |
+| Transmit / receive framing and flow control | [uart_tx.v](rtl/uart_tx.v), [uart_rx.v](rtl/uart_rx.v) | [core.sv](verification/boundary/core.sv) | [Verification matrix](docs/verification.md), [decisions / SI-08](docs/design-decisions.md) |
+| Asynchronous input sampling | [uart_sync_2ff.v](rtl/uart_sync_2ff.v) | [core.sv](verification/boundary/core.sv) | [Clock-domain boundary](docs/architecture.md#clock-domain-boundary), [G8 failures](reports/latest-20261202/g8/README.md) |
+| SPI bridge and tile mapping | [spi2apb.v](rtl/spi2apb.v), [tt_um_hust_apb_uart.v](rtl/tt_um_hust_apb_uart.v) | [spi.sv](verification/boundary/spi.sv) | [Protocol/pins](docs/pinout.md), [latest routed wrapper evidence](reports/latest-20261202/g7/README.md) |
+
+The testbenches share included helpers listed in [verification/boundary](verification/boundary/). Public instructor case logs are archived evidence; the corresponding instructor source is excluded.
 
 ## Architecture
 
@@ -65,9 +91,9 @@ The checklist below marks only the bounded local criteria named in each line. Se
 - [ ] **G3 — RTL verification:** 20/20 public PASS; decode branch 87.50% requires clarification against the 90% coverage criterion.
 - [x] **G4 — public netlist simulation:** 20/20 PASS on the synthesized netlist, seed 1; separate from timing GLS.
 - [ ] **G5 — optional DFT:** not implemented; detailed bonus rubric unavailable.
-- [ ] **G6 — timing and equivalence:** EQY PASS and local routed timing positive; negative pre-route FF hold and official flow/electrical closure remain qualified.
-- [x] **G7 — local layout/timing:** TT tile 1 × 1 flow complete, post-route setup/hold positive; electrical sign-off remains open.
-- [ ] **G8 — post-route timing GLS:** TT/SS/FF SDF-annotated public tests pending.
+- [ ] **G6 — timing and equivalence:** EQY PASS and local routed timing positive; negative pre-route FF hold and official flow acceptance remain qualified; optimized electrical counts are zero.
+- [x] **G7 — local layout/timing:** TT tile 1 × 1 flow complete, post-route setup/hold positive; electrical repair approved 2 December; KLayout/official sign-off remains open.
+- [ ] **G8 — post-route timing GLS:** APB slew03 TT/SS 20/20; FF 11/20; wrapper supplemental 26/26 per corner with local sampling adjustment; original preflight still fails.
 - [ ] **G9 — sign-off/report:** KLayout DRC skipped; TT physical CI and complete section-E report unresolved.
 
 ## Quick start
@@ -101,7 +127,7 @@ The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenan
 
 ## Results and evidence
 
-All historical rows below refer to the exact ten-file **approved V3** baseline identified by [RTL_SHA256SUMS.txt](RTL_SHA256SUMS.txt), dated **1 December 2026**. Newly generated portable logs are separate from these archived results.
+**Historical baseline, 1 December:** the rows below retain their original mapped netlists and values. They are superseded for current wrapper electrical/timing status by the [approved 2 December G6/G7 evidence](reports/latest-20261202/README.md). All historical rows below refer to the exact ten-file **approved V3** baseline identified by [RTL_SHA256SUMS.txt](RTL_SHA256SUMS.txt), dated **1 December 2026**. Newly generated portable logs are separate from these archived results.
 
 | Evidence | Result | Tool / scope | Read the actual output |
 |---|---|---|---|
@@ -131,7 +157,8 @@ reports/
   simulation/            RTL public / netlist public / team logs, each with its CSV
   coverage/              Genuine Questa text reports
   formal/                Actual EQY proof logs, one directory per top
-  timing/                Nine-corner CSV, metrics, flow log, post-route STA evidence
+  timing/                Historical 1 December timing baseline
+  latest-20261202/        Approved G6/G7 repair + current failing G8 GLS logs
 RTL_SHA256SUMS.txt        Stable source identity
 provenance.json          Original/published hashes and path-redaction counts
 ```
@@ -142,7 +169,7 @@ provenance.json          Original/published hashes and path-redaction counts
 - The portable suite also retains 32 `UNRESOLVED` observation rows about the exact RX busy-to-idle edge in B2.04; sampled APB polling does not locate that edge exactly. These are disclosed separately from functional PASS/FAIL.
 - The public RTL coverage has `uart_apb_decode` branch coverage **87.50%**. Aggregate coverage refers to six instrumented RTL modules, not all ten sources or all testbench units. Team TX/RX state coverage reaches 100%, while transition coverage is TX 8/16 and RX 8/9.
 - A phase-shifted 4,800-baud 8E2 start case can put ACCESS 9.5 ns early relative to the helper's window; that exploration lies outside the approved helper-sequence acceptance scope.
-- Positive setup/hold timing does not close electrical sign-off. Baseline max slew, capacitance and fanout violations remain. KLayout DRC was disabled. Team physical-flow CI sign-off and G8 post-route SDF simulation are incomplete.
+- The 1 December baseline had electrical violations; the approved 2 December wrapper G6/G7 repair has zero slew/cap/fanout violations at its measured corners. KLayout DRC was disabled. TT physical CI remains pending; current APB timing GLS fails nine FF cases. See [latest evidence](reports/latest-20261202/README.md).
 - The local layout is for `tt_um_hust_apb_uart`; the public APB tests instantiate `apb_uart`. Public netlist simulation is a synthesized-netlist result, not post-route SDF simulation.
 - PDKs, cell models, tools, commercial runtimes and their licenses are not bundled. Full formal/physical reruns require the original toolchains and inputs; this repository makes portable RTL simulation reproducible and preserves historical evidence.
 

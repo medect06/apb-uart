@@ -1,5 +1,7 @@
 # Verification guide
 
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+
 ## Reproducible portable suite
 
 From the repository root, `make check`, `make smoke`, then `make test SEED=1` or `make regression`. The runner checks all ten approved V3 RTL hashes, creates an isolated temporary RTL copy, snapshots testbench hashes, captures simulator versions and compiles the core/SPI test tops with `iverilog -g2012`. It runs each variant with its own simulation deadline and wall timeout, then writes a CSV with expected versus completed variants.
@@ -46,3 +48,7 @@ The [simulation index](../reports/simulation/README.md) contains original result
 [Coverage reports](../reports/coverage/README.md) come from genuine Questa `vcover` reports, not Icarus coverage. The reported RTL aggregate sums bins over six instrumented RTL modules; raw files also contain teacher testbench units and their tool-generated statistics. Those statistics do not publish their source code.
 
 [Formal logs](../reports/formal/README.md) record historical EQY equivalence against synthesized mapped netlists. [Timing reports](../reports/timing/README.md) record a separate local physical run. Portable simulation does not rerun these tool flows or establish physical sign-off.
+
+## Latest timing GLS · 2 December
+
+APB `slew03`, user local Questa Sim-64 2021.2_1, original public P suite seed 1 with timing checks enabled: **TT 20/20, SS 20/20, FF 11/20**. All 60 cases annotate 1089 timing checks. Eight FF failures are timing-only at CTS/RX first synchronizer stages; P7.1 adds X propagation and 301783 functional errors. [Actual logs/status/rc, annotation, failure classification](../reports/latest-20261202/g8/README.md). Local runs are reference evidence; official lab acceptance pending. Wrapper supplemental tests have separate limited sampling-window acceptance. Historical G4 public netlist results are not routed/SDF GLS. No RTL/TB/runner behavior was changed by this documentation update.

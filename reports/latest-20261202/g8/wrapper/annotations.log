@@ -1,0 +1,6 @@
+apb_uart tt {'vsim-SDF-16107': 17, 'vsim-SDF-3438': 20} reset-only empty rising Q edges 107
+apb_uart ss {'vsim-SDF-16107': 17, 'vsim-SDF-3438': 20} reset-only empty rising Q edges 107
+apb_uart ff {'vsim-SDF-16107': 17, 'vsim-SDF-3438': 20} reset-only empty rising Q edges 107
+tt_um_hust_apb_uart tt {'vsim-SDF-3438': 7, 'vsim-SDF-16107': 17} reset-only empty rising Q edges 183
+tt_um_hust_apb_uart ss {'vsim-SDF-3438': 7, 'vsim-SDF-16107': 17} reset-only empty rising Q edges 183
+tt_um_hust_apb_uart ff {'vsim-SDF-3438': 7, 'vsim-SDF-16107': 17} reset-only empty rising Q edges 183

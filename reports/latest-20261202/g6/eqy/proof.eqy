@@ -1,0 +1,175 @@
+[gold]
+read_verilog <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH> <LOCAL_PATH>
+prep -top tt_um_hust_apb_uart -flatten
+async2sync
+opt_clean
+
+
+[gate]
+read_verilog <LOCAL_PATH> <LOCAL_PATH>
+prep -top tt_um_hust_apb_uart -flatten
+select -assert-none t:sky130_fd_sc_hd__*
+delete =sky130_fd_sc_hd__*
+async2sync
+opt_clean
+
+
+[match *]
+nodefault
+gold-match clk
+gold-match ena
+gold-match paddr
+gold-match pwrite
+gold-match rst_n
+gold-match u_apb_uart_core.cts_s
+gold-match u_apb_uart_core.data_bits
+gold-match u_apb_uart_core.div_frac
+gold-match u_apb_uart_core.div_int
+gold-match u_apb_uart_core.irq
+gold-match u_apb_uart_core.paddr
+gold-match u_apb_uart_core.parity_en
+gold-match u_apb_uart_core.parity_err
+gold-match u_apb_uart_core.parity_type
+gold-match u_apb_uart_core.pwrite
+gold-match u_apb_uart_core.rx_data
+gold-match u_apb_uart_core.rx_dis
+gold-match u_apb_uart_core.rx_done
+gold-match u_apb_uart_core.rx_frame_err
+gold-match u_apb_uart_core.rx_parity_err
+gold-match u_apb_uart_core.rx_s
+gold-match u_apb_uart_core.rx_valid
+gold-match u_apb_uart_core.stop_bits
+gold-match u_apb_uart_core.tx
+gold-match u_apb_uart_core.tx_data
+gold-match u_apb_uart_core.tx_dis
+gold-match u_apb_uart_core.u_apb_regs.baud
+gold-match u_apb_uart_core.u_apb_regs.baud_next
+gold-match u_apb_uart_core.u_apb_regs.cfg
+gold-match u_apb_uart_core.u_apb_regs.data_bits
+gold-match u_apb_uart_core.u_apb_regs.div_frac
+gold-match u_apb_uart_core.u_apb_regs.div_int
+gold-match u_apb_uart_core.u_apb_regs.frame_err
+gold-match u_apb_uart_core.u_apb_regs.ier
+gold-match u_apb_uart_core.u_apb_regs.irq
+gold-match u_apb_uart_core.u_apb_regs.overrun
+gold-match u_apb_uart_core.u_apb_regs.paddr
+gold-match u_apb_uart_core.u_apb_regs.parity_en
+gold-match u_apb_uart_core.u_apb_regs.parity_err
+gold-match u_apb_uart_core.u_apb_regs.parity_type
+gold-match u_apb_uart_core.u_apb_regs.pwrite
+gold-match u_apb_uart_core.u_apb_regs.reset_hold
+gold-match u_apb_uart_core.u_apb_regs.rx_data
+gold-match u_apb_uart_core.u_apb_regs.rx_dis
+gold-match u_apb_uart_core.u_apb_regs.rx_done
+gold-match u_apb_uart_core.u_apb_regs.rx_frame_err
+gold-match u_apb_uart_core.u_apb_regs.rx_parity_err
+gold-match u_apb_uart_core.u_apb_regs.rx_valid
+gold-match u_apb_uart_core.u_apb_regs.rxdata
+gold-match u_apb_uart_core.u_apb_regs.stop_bits
+gold-match u_apb_uart_core.u_apb_regs.tx_data
+gold-match u_apb_uart_core.u_apb_regs.tx_dis
+gold-match u_apb_uart_core.u_apb_regs.u_apb_if.baud
+gold-match u_apb_uart_core.u_apb_regs.u_apb_if.baud_next
+gold-match u_apb_uart_core.u_apb_regs.u_apb_if.paddr
+gold-match u_apb_uart_core.u_apb_regs.u_apb_if.pwrite
+gold-match u_apb_uart_core.u_apb_regs.u_apb_if.reset_hold
+gold-match u_apb_uart_core.u_baud_gen.acc
+gold-match u_apb_uart_core.u_baud_gen.cnt
+gold-match u_apb_uart_core.u_baud_gen.div_frac
+gold-match u_apb_uart_core.u_baud_gen.div_int
+gold-match u_apb_uart_core.u_cts_sync.meta
+gold-match u_apb_uart_core.u_cts_sync.sync_ff
+gold-match u_apb_uart_core.u_cts_sync.sync_out
+gold-match u_apb_uart_core.u_rx_sync.meta
+gold-match u_apb_uart_core.u_rx_sync.sync_ff
+gold-match u_apb_uart_core.u_rx_sync.sync_out
+gold-match u_apb_uart_core.u_uart_rx.bit_idx
+gold-match u_apb_uart_core.u_uart_rx.data_bits
+gold-match u_apb_uart_core.u_uart_rx.frame_err
+gold-match u_apb_uart_core.u_uart_rx.parity_acc
+gold-match u_apb_uart_core.u_uart_rx.parity_en
+gold-match u_apb_uart_core.u_uart_rx.parity_err
+gold-match u_apb_uart_core.u_uart_rx.parity_type
+gold-match u_apb_uart_core.u_uart_rx.reset_guard
+gold-match u_apb_uart_core.u_uart_rx.rx_data
+gold-match u_apb_uart_core.u_uart_rx.rx_dis
+gold-match u_apb_uart_core.u_uart_rx.rx_done
+gold-match u_apb_uart_core.u_uart_rx.rx_prev
+gold-match u_apb_uart_core.u_uart_rx.rx_s
+gold-match u_apb_uart_core.u_uart_rx.rx_valid
+gold-match u_apb_uart_core.u_uart_rx.shift_reg
+gold-match u_apb_uart_core.u_uart_rx.state
+gold-match u_apb_uart_core.u_uart_rx.stop_bits
+gold-match u_apb_uart_core.u_uart_rx.stop_idx
+gold-match u_apb_uart_core.u_uart_rx.tick_cnt
+gold-match u_apb_uart_core.u_uart_tx.bit_idx
+gold-match u_apb_uart_core.u_uart_tx.cts_s
+gold-match u_apb_uart_core.u_uart_tx.data_bits
+gold-match u_apb_uart_core.u_uart_tx.parity_bit
+gold-match u_apb_uart_core.u_uart_tx.parity_en
+gold-match u_apb_uart_core.u_uart_tx.parity_type
+gold-match u_apb_uart_core.u_uart_tx.shift_reg
+gold-match u_apb_uart_core.u_uart_tx.state
+gold-match u_apb_uart_core.u_uart_tx.stop_bits
+gold-match u_apb_uart_core.u_uart_tx.stop_idx
+gold-match u_apb_uart_core.u_uart_tx.tick_cnt
+gold-match u_apb_uart_core.u_uart_tx.tx
+gold-match u_apb_uart_core.u_uart_tx.tx_data
+gold-match u_apb_uart_core.u_uart_tx.tx_dis
+gold-match u_apb_uart_core.unused_frame_err
+gold-match u_apb_uart_core.unused_overrun
+gold-match u_spi2apb.apb_error
+gold-match u_spi2apb.apb_state
+gold-match u_spi2apb.bit_count
+gold-match u_spi2apb.cmd
+gold-match u_spi2apb.cmd_err
+gold-match u_spi2apb.cmd_shift
+gold-match u_spi2apb.cs_s
+gold-match u_spi2apb.data_shift
+gold-match u_spi2apb.miso_ff
+gold-match u_spi2apb.mosi_s
+gold-match u_spi2apb.paddr
+gold-match u_spi2apb.pwrite
+gold-match u_spi2apb.read_data
+gold-match u_spi2apb.request
+gold-match u_spi2apb.sclk_prev
+gold-match u_spi2apb.sclk_s
+gold-match u_spi2apb.u_cs_sync.meta
+gold-match u_spi2apb.u_cs_sync.sync_ff
+gold-match u_spi2apb.u_cs_sync.sync_out
+gold-match u_spi2apb.u_mosi_sync.meta
+gold-match u_spi2apb.u_mosi_sync.sync_ff
+gold-match u_spi2apb.u_mosi_sync.sync_out
+gold-match u_spi2apb.u_sclk_sync.meta
+gold-match u_spi2apb.u_sclk_sync.sync_ff
+gold-match u_spi2apb.u_sclk_sync.sync_out
+gold-match ui_in
+gold-match uio_in
+gold-match uio_oe
+gold-match uio_out
+gold-match uo_out
+
+[recode tt_um_hust_apb_uart u_apb_uart_core.u_uart_rx.state]
+000 00001
+100 00010
+010 00100
+001 01000
+011 10000
+
+[recode tt_um_hust_apb_uart u_apb_uart_core.u_uart_tx.state]
+000 000001
+100 000010
+010 000100
+001 001000
+101 010000
+011 100000
+
+
+[collect *]
+group *
+
+[strategy pdr]
+use sby
+engine abc pdr
+option aigsmt z3
+timeout 240

@@ -1,5 +1,7 @@
 # Tiny Tapeout pinout and SPI protocol
 
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+
 Top: `tt_um_hust_apb_uart`. System clock `clk` is 25 MHz in the archived physical run (40 ns period); `rst_n` is active-low asynchronous reset. `ena` is unused by this wrapper, rather than a clock gate.
 
 | Port | Signal |
@@ -38,4 +40,4 @@ For example, read STAT: MOSI bytes `04 00 00 00 00 00 00`. Write TXDATA=`0x55`: 
 
 ## Timing scope
 
-This is a sampled-input bridge, not an SCLK-clocked shift register. CS, SCLK and MOSI cross two-flop synchronizers before edge detection. The host must allow sampling latency, data settling and APB turnaround; no production maximum SPI frequency is claimed. The internal SPI boundary tests exercise edge counts, phase offsets, response bits, duplex operation and reset. See `verification/boundary/spi.sv` for the exact tested stimulus timing.
+This is a sampled-input bridge, not an SCLK-clocked shift register. CS, SCLK and MOSI cross two-flop synchronizers before edge detection. The host must allow sampling latency, data settling and APB turnaround; guide 1.1 `#spi` specifies `f_SCLK ≤ f_pclk/10` (2.5 MHz at 25 MHz). This intended interface bound is not a silicon-qualified maximum-frequency measurement. The internal SPI boundary tests exercise edge counts, phase offsets, response bits, duplex operation and reset. See `verification/boundary/spi.sv` for the exact tested stimulus timing.

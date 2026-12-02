@@ -1,5 +1,7 @@
 # Project gates G1–G9 and instructor criteria
 
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+
 Updated **2 December 2026**. This checklist maps the supplied instructor requirements to the **approved V3** sources and actual evidence in this portfolio. It reports engineering progress, not academic marks or instructor acceptance. Historical due dates belong to the November 2026 course plan; completion now does not establish on-time submission.
 
 **Two different naming systems:** project **gates G1–G9** below are the specification→sign-off milestones. The testplan also calls its seven **functional scoring groups G1–G7**; those mean reset/errors/TX/RX/etc. and are listed separately under [scoring](#scoring-criteria-found-in-the-supplied-files). They are not the project gates.
@@ -10,15 +12,15 @@ Updated **2 December 2026**. This checklist maps the supplied instructor require
 
 | Project gate | Instructor requirement | Evidence and current state | Remaining work |
 |---|---|---|---|
-| G1 · design specification | Seven-register map; seven-rate BAUD/error table at 25 MHz; fractional accumulator; named-signal block diagram; requirement-to-test plan | **Documentation present, traceability partial.** [Registers](registers.md), [architecture](architecture.md), [baud table below](#g1--design-documentation), [test scope](verification.md) | Complete clause-by-clause traceability against full specification 1.2; resolve version differences |
+| G1 · design specification | Seven-register map; seven-rate BAUD/error table at 25 MHz; fractional accumulator; named-signal block diagram; requirement-to-test plan | **Documentation present, traceability partial.** [Registers](registers.md), [architecture](architecture.md), [baud table below](#g1--design-documentation), [test scope](verification.md) | [Public design contract and requirement IDs](../SPEC.md) added; complete 1.2 traceability remains open |
 | G2 · RTL and lint | Correct top/ports; Verilator `-Wall` zero warnings; zero inferred latches; one clock net; two-FF RX/CTS synchronization; synthesizable RTL restrictions | **Lint evidenced; full structural evidence partial.** [Both V3 lint logs](../reports/lint/README.md); [RTL](../rtl/) | Consolidate latch/netlist clock/CDC structural audit for this exact V3; lint alone is insufficient |
 | G3 · RTL verification | 20 public tests pass on RTL; statement and branch coverage ≥ 90%; DUT access only through ports | **Public tests met; coverage interpretation open.** [20/20](../reports/simulation/rtl-public/README.md); aggregate statement 98.40%, branch97.39%; **decode branch87.50%** | Confirm whether ≥ 90% is per module or aggregate; retain per-module shortfall; obtain official hidden results |
 | G4 · netlist verification | 20 public tests pass on Yosys netlist | **Public simulation criterion met locally.** [20/20 successful synthesized-netlist run](../reports/simulation/netlist-public/README.md) | Instructor acceptance; no substitution for G8 post-route/SDF simulation |
 | G5 · optional DFT | DFT is listed as bonus work | **Not implemented/evidenced.** Reserved pins are tied/unused | Obtain detailed DFT rubric before claiming its criteria or points |
-| G6 · STA and equivalence | 40 ns SDC with IO delays; setup SS ≥ 0; hold ≥ 0 at all corners; EQY equivalence; detailed STA guide uses post-route timing | **Local timing/equivalence evidence available, scope qualified.** EQY both tops PASS; pre-route FF hold −0.0207 ns; G7 all nine post-route corners positive | Keep stages/tool/SDC/cell exclusions distinct; close electrical limits and official flow acceptance |
-| G7 · layout | Complete LibreLane flow on TT template, tile 1 × 1; post-route setup/hold ≥ 0 | **Local flow/tile/timing criteria met.** [Actual layout, flow and nine-corner STA](physical-design.md) | Electrical slew/cap/fanout issues remain; local results are not full sign-off |
-| G8 · timing GLS | 20 public tests with post-route SDF at TT, SS and FF | **Pending.** No timing-annotated result set here | Confirm top/fixture; run correct post-route netlist + cell models + matching SDF at all three corners |
-| G9 · sign-off and report | Magic DRC = 0; KLayout DRC = 0; matching LVS; antenna = 0; green TT physical CI; report with all 10 section-E items | **Incomplete.** Local Magic/LVS/antenna counts 0; KLayout DRC skipped; physical TT CI not established; full E rubric unavailable | Run required KLayout DRC, close electrical issues, provide TT physical CI for exact source, complete E checklist |
+| G6 · STA and equivalence | 40 ns SDC with IO delays; setup SS ≥ 0; hold ≥ 0 at all corners; EQY equivalence; detailed STA guide uses post-route timing | **Local timing/equivalence evidence available, scope qualified.** EQY both tops PASS; pre-route FF hold −0.0207 ns; G7 all nine post-route corners positive | Approved repair: zero electrical violations at 3 corners, EQY 24/24; keep negative pre-route hold and official acceptance qualified |
+| G7 · layout | Complete LibreLane flow on TT template, tile 1 × 1; post-route setup/hold ≥ 0 | **Local flow/tile/timing criteria met.** [Actual layout, flow and nine-corner STA](physical-design.md) | Approved dien03: zero electrical violations at 9 corners; KLayout and official sign-off remain open |
+| G8 · timing GLS | 20 public tests with post-route SDF at TT, SS and FF | **Open / failing FF.** APB slew03 TT20/20, SS20/20, FF11/20; [60 cases](../reports/latest-20261202/g8/README.md) | Debug 9 FF failures; wrapper supplemental 26/26 per corner has a local 10 ns sampling adjustment needing acceptance |
+| G9 · sign-off and report | Magic DRC = 0; KLayout DRC = 0; matching LVS; antenna = 0; green TT physical CI; report with all 10 section-E items | **Incomplete.** Local Magic/LVS/antenna counts 0; KLayout DRC skipped; physical TT CI not established; full E rubric unavailable | Run required KLayout DRC, provide TT physical CI for exact source, complete E checklist |
 
 ## G1 · design documentation
 
@@ -73,32 +75,19 @@ Source: specification guide `#tong-quan` lists G5 DFT as bonus. `#cong` reserves
 
 ## G6 · timing and equivalence
 
-Source: specification guide `#kiem-tra`; **HD-STA.html#s1** clarifies that grading timing is measured after route: setup SS ≥ 0, hold ≥ 0 at all corners, clock 40 ns. Sections `#s2`/`#s3` identify the flow and cell exclusions; `#s6` treats negative pre-route hold as a warning to be assessed after route.
+Source: specification checklist and STA guide `#s1` / `#s6`: 40 ns; grading timing measured after route, setup SS ≥ 0 and hold ≥ 0 at all corners. The [approved 2 December G6 record](../reports/latest-20261202/g6/README.md) has 0 slew/cap/fanout at TT/SS/FF, SS setup +19.8000 ns, FF hold **−0.0207 ns** / TNS −0.0476 ns. EQY 0.54/Yosys 0.52 proves all 24 wrapper output bits; synthesis is Yosys 0.70+240/OpenSTA 2.7.0. Guide tested Yosys 0.70+255 differs from actual +240. Keep stages, SDC and exclusions distinct.
 
-- [x] G6 pre-route run uses teacher wrapper SDC with IO delays, OpenSTA 2.7.0, synthesis Yosys 0.70+240 and Sky130A. [Captured input hashes and versions](../reports/timing/README.md#separate-pre-route-g6-measurements) identify its four flow files, three Liberty corners and two cell-exclusion inputs.
-- [x] Actual pre-route SS setup +16.7798 ns, FF hold **−0.0207 ns** ([FF summary](../reports/timing/preroute/ff/summary.txt)); that result remains negative in the archive.
-- [x] EQY 0.54 proofs on both tops PASS; proof engine uses Yosys 0.52, separate from synthesis 0.70+240. [Actual proof logs and versions](../reports/formal/README.md).
-- [x] G7 local post-route timing meets the detailed guide's nonnegative timing criterion: nominal-RC SS setup +16.787992 ns; all 9 corner worst setup +16.359519 ns, worst hold +0.108816 ns.
-- [ ] Official common-flow acceptance and complete electrical closure remain open. A blanket claim that every pre-route G6 hold is positive would be false.
-
-The supplied STA guide's tested Yosys version is **0.70+255**; the G6 run actually used **0.70+240**. Its `dont_use` list is the union of PDK `no_synth.cells` and `drc_exclude.cells`. The local G7 flow uses bundled Yosys 0.62 and the TT/LibreLane configuration. These are different mapped flows despite identical RTL. Do not combine their cell counts or timing values without naming the stage, SDC and cell exclusions; hashes support input identification, not a claim of identical netlists. Older audit-flow positive numbers are not substituted for these approved V3 measurements.
+Historical 1 December G6 SS setup +16.7798 ns and both-top EQY remain in [baseline timing](../reports/timing/README.md) / [formal logs](../reports/formal/README.md). They are not the optimized netlist's measurements. Negative pre-route hold is disclosed separately from positive routed hold.
 
 ## G7 · local layout
 
-Source: specification guide `#tong-quan`/`#kiem-tra`, STA guide `#s7`.
-
-- [x] LibreLane 3.0.14 completed locally on the TT template, Sky130A, tile 1 × 1, 40 ns clock: [flow and artifact evidence](../reports/timing/README.md).
-- [x] Post-route setup/hold positive on all 9 PVT × RC corners; both TNS 0.
-- [x] Actual [layout image](assets/layout.png) and [physical documentation](physical-design.md).
-- [ ] Baseline maxslew/cap/fanout remain violated. Positive timing and an image do not establish sign-off or fabricated silicon.
+Approved `dien03`, same V3 RTL, TT tile 1×1, 40 ns, LibreLane 3.0.14/Sky130A: **0 slew/cap/fanout on all 9 corners**, worst setup **+20.536856 ns**, hold **+0.109744 ns**, all TNS 0. Route/Magic DRC, LVS, antenna 0; SAT compares 24 outputs plus controls/data of 199 FF. [CSV, checks, constraints and proof](../reports/latest-20261202/g7/README.md). KLayout disabled; local checks do not establish full sign-off. [Historical 1 December layout/timing](../reports/timing/README.md) is retained with baseline values.
 
 ## G8 · post-route timing GLS
 
-Source: specification guide `#kiem-tra` requires 20 public tests with SDF at TT/SS/FF. **No such complete result set is provided.** The G4 synthesized-netlist run has no post-route SDF. G7's top is `tt_um_hust_apb_uart`, while public tests connect directly to `apb_uart`; the instructor must confirm the fixture/top before running the intended timing GLS. A routed SDF file existing in the source project does not establish successful annotation or tests.
+The source checklist requires 20 public tests with SDF at TT/SS/FF. **Not passed.** APB `slew03`, local Questa 2021.2_1, public suite seed 1, timing checks ON: **TT 20/20, SS 20/20, FF 11/20**, all 60 cases annotate 1089 timing checks each. Eight FF failures have timing errors only; P7.1 also has X on STAT read and 301783 functional errors. [Full cases, summaries, failures and validation](../reports/latest-20261202/g8/README.md). Matched eco01/slew03 comparison remains necessary before assigning cause to ECO. Official lab acceptance pending.
 
-- [ ] Confirm compatible top, cell models, post-route netlist and SDF.
-- [ ] Capture annotation logs and 20 test outcomes at each of TT/SS/FF.
-- [ ] Archive stage-specific results and exact source identity.
+Wrapper `dien03` is separate: original SPI.03 has 1/2/1 failed checks; supplemental GLS with two sampling points 10 ns later passes 26/26 variants / 361 checks per corner, independently audited. Settling-window acceptance needs instructor confirmation. Static equivalence and G4 synthesized-netlist tests cannot replace these timing GLS results.
 
 ## G9 · sign-off and complete report
 
@@ -106,7 +95,7 @@ Source: specification guide `#kiem-tra`.
 
 - [x] Local G7 reports Magic DRC 0, matching LVS and antenna 0: [metrics and warnings](../reports/timing/README.md).
 - [ ] **KLayout DRC was disabled/skipped**, so required KLayout DRC 0 is not established. XOR was also disabled.
-- [ ] Resolve electrical slew/cap/fanout issues rather than treating setup/hold as complete electrical sign-off.
+- [x] Approved wrapper electrical repair meets the measured three-/nine-corner limits; APB slew03 retains one clock-root fanout violation per corner (16 against 10), separate from wrapper closure.
 - [ ] Provide a green **TT physical-flow** GitHub Actions run tied to the final source. The [portable Icarus run 46761659390](https://github.com/medect06/apb-uart/actions/runs/46761659390) passed both seeds, but is a different flow and cannot satisfy this item.
 - [ ] Complete all 10 section-E report items against the original rubric. The supplied guides identify E4 testplan, E5 simulation results and E7 critical-path analysis, but do not supply the complete ten-item list or its weighting.
 

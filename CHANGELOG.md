@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-02 · contract, navigation and current evidence
+
+Added the public V3 SPEC and reading paths from requirements through exact RTL/TB files to logs. Preserved the 1 December baseline and added approved 2 December G6/G7 electrical-repair evidence plus all 60 latest APB slew03 GLS cases. G8 remains open (TT20/SS20/FF11); wrapper supplemental sampling-window results have separate scope. No RTL, TB or runner behavior changed. `make check` validates 689 copied artifacts, baseline results and latest failure classifications; 10 RTL and six TB/include files retain their bytes.
+
 ## Portfolio snapshot — 2026-12-02
 
 - Package the exact ten approved V3 RTL sources, with per-file SHA-256 identity.

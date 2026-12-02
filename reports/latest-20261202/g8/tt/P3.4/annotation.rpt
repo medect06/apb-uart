@@ -1,0 +1,221 @@
+Unannotated Specify Objects Report:
+===================================
+(UASP) = Unannotated specify path.
+(UATC) = Unannotated timing check.
+(IATE) = Incompletely annotated specify path transition edges.
+-------------------------------------------------------------
+/tb_top/dut/_1002_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1003_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1004_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1005_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1006_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1007_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1008_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1009_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1010_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1011_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1012_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1013_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1014_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1015_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1016_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1018_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1021_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1022_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1023_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1024_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1025_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1026_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1027_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1028_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1030_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1031_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1033_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1034_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1035_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1036_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1037_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1038_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1039_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1040_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1041_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1042_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1043_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1044_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1045_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1046_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1047_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1048_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1049_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1050_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1051_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1052_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1053_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1054_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1055_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1056_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1057_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1058_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1059_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1060_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1061_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1062_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1063_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1064_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1065_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1067_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1068_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1070_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1071_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1072_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1073_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1074_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1075_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1076_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1077_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1078_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1079_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1080_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1081_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1082_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1083_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1084_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1085_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1086_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1087_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1089_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1090_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1091_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1092_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1093_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1095_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1096_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1097_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1098_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1099_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1101_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1102_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1103_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1104_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1105_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1106_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1107_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1108_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1109_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1110_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1111_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1112_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1113_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1114_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1115_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1116_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1117_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+/tb_top/dut/_1118_: ( [sky130_fd_sc_hd__dfrtp_2(fast):<LOCAL_PATH>)]):
+  (negedge RESET_B => Q) = (0, 0) : (IATE:01)
+Found 107 instances with unannotated or incompletely annotated specify block objects.

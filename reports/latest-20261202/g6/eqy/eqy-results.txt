@@ -1,0 +1,1 @@
+EQY PASS uio_oe=8/8 uio_out=8/8 uo_out=8/8 24/24
