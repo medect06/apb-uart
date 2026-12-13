@@ -4845,6 +4845,76 @@
       "source_sha256": "d2ef3c851865922e7e8e8d420a044cb6bcae90129b8ce0e114681f0fe6b972fb",
       "published_sha256": "d2ef3c851865922e7e8e8d420a044cb6bcae90129b8ce0e114681f0fe6b972fb",
       "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/max_ff_n40C_1v95/power.rpt",
+      "destination": "reports/ppa/max_ff_n40C_1v95/power.rpt",
+      "source_sha256": "03e1e5aa3b8c3169d61fb7e6d432627af4630ababf8f4bab743a137bd218d990",
+      "published_sha256": "03e1e5aa3b8c3169d61fb7e6d432627af4630ababf8f4bab743a137bd218d990",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/max_ss_100C_1v60/power.rpt",
+      "destination": "reports/ppa/max_ss_100C_1v60/power.rpt",
+      "source_sha256": "7bac52273f17f35d8077194feb4f19a381140fe44bafe6681b83087b5ed09d53",
+      "published_sha256": "7bac52273f17f35d8077194feb4f19a381140fe44bafe6681b83087b5ed09d53",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/max_tt_025C_1v80/power.rpt",
+      "destination": "reports/ppa/max_tt_025C_1v80/power.rpt",
+      "source_sha256": "3bf316dc9099807a34f0fe2738f8526e17fa859da8b8166f75da983eb04d308b",
+      "published_sha256": "3bf316dc9099807a34f0fe2738f8526e17fa859da8b8166f75da983eb04d308b",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/min_ff_n40C_1v95/power.rpt",
+      "destination": "reports/ppa/min_ff_n40C_1v95/power.rpt",
+      "source_sha256": "cb5341cd4ac4d680ceb23acb6c756d56a5fb80af56d1d18286e4845f46e18c97",
+      "published_sha256": "cb5341cd4ac4d680ceb23acb6c756d56a5fb80af56d1d18286e4845f46e18c97",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/min_ss_100C_1v60/power.rpt",
+      "destination": "reports/ppa/min_ss_100C_1v60/power.rpt",
+      "source_sha256": "b70c80db77371ce7302e7a42e5a2a6bca43c99a0634067ae627dbcb8fc88e8d0",
+      "published_sha256": "b70c80db77371ce7302e7a42e5a2a6bca43c99a0634067ae627dbcb8fc88e8d0",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/min_tt_025C_1v80/power.rpt",
+      "destination": "reports/ppa/min_tt_025C_1v80/power.rpt",
+      "source_sha256": "fc3dccccb5ed9182d3a0fa716a3b00c2d6168f2d1ec2963caa75b483fecc319a",
+      "published_sha256": "fc3dccccb5ed9182d3a0fa716a3b00c2d6168f2d1ec2963caa75b483fecc319a",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/nom_ff_n40C_1v95/power.rpt",
+      "destination": "reports/ppa/nom_ff_n40C_1v95/power.rpt",
+      "source_sha256": "bdeb6fdd562e448d98963e27eb3b714007f33a5646bf96bc0e2a8b13a5e25f2d",
+      "published_sha256": "bdeb6fdd562e448d98963e27eb3b714007f33a5646bf96bc0e2a8b13a5e25f2d",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/nom_ss_100C_1v60/power.rpt",
+      "destination": "reports/ppa/nom_ss_100C_1v60/power.rpt",
+      "source_sha256": "5e7194f2ccacc0ba59c7e65c2edf7268f8e34b2187f8194356443b3fe8293acc",
+      "published_sha256": "5e7194f2ccacc0ba59c7e65c2edf7268f8e34b2187f8194356443b3fe8293acc",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/55-openroad-stapostpnr/nom_tt_025C_1v80/power.rpt",
+      "destination": "reports/ppa/nom_tt_025C_1v80/power.rpt",
+      "source_sha256": "5a125fef2307fe238045933a2a50108edce06639da2d7fe88ab1c2c40ec16ef3",
+      "published_sha256": "5a125fef2307fe238045933a2a50108edce06639da2d7fe88ab1c2c40ec16ef3",
+      "path_replacements": 0
+    },
+    {
+      "source": "goi-rtl-v3/kiem-chung-dien-g6-g7/g7/design/runs/dien03/final/metrics.json",
+      "destination": "reports/ppa/metrics.json",
+      "source_sha256": "23ce8c3b397c2589081149df6ab151934b0cd0cd794578203aeed19879b0784c",
+      "published_sha256": "23ce8c3b397c2589081149df6ab151934b0cd0cd794578203aeed19879b0784c",
+      "path_replacements": 0
     }
   ],
   "derived_artifacts": [
@@ -4862,6 +4932,11 @@
         }
       ],
       "changes": "Standalone ten-RTL manifest, package-relative paths/reproduction command, remove optional unpublished SI08 helper probe and dead SI08-only parser paths. Default core/SPI variants, checkers and mutation controls preserved."
+    },
+    {
+      "destination": "reports/ppa/sta-excerpts.txt",
+      "published_sha256": "3e7a8d25300300b847ae30fce5563175345d47e890d1d58fdc52ba4fbeaaa51d",
+      "description": "Selected original lines of nine dien03 STA logs; source names, original line numbers and SHA-256 in file; extraction 2026-12-13."
     }
   ],
   "documentation_sources": [

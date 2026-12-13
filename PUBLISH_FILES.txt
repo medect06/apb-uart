@@ -14,6 +14,7 @@ docs/design-decisions.md
 docs/milestones.md
 docs/physical-design.md
 docs/pinout.md
+docs/ppa.md
 docs/references.md
 docs/registers.md
 docs/verification.md
@@ -328,6 +329,18 @@ reports/lint/README.md
 reports/lint/lint-apb_uart.log
 reports/lint/lint-tt_um_hust_apb_uart.log
 reports/lint/verilator-version.log
+reports/ppa/README.md
+reports/ppa/max_ff_n40C_1v95/power.rpt
+reports/ppa/max_ss_100C_1v60/power.rpt
+reports/ppa/max_tt_025C_1v80/power.rpt
+reports/ppa/metrics.json
+reports/ppa/min_ff_n40C_1v95/power.rpt
+reports/ppa/min_ss_100C_1v60/power.rpt
+reports/ppa/min_tt_025C_1v80/power.rpt
+reports/ppa/nom_ff_n40C_1v95/power.rpt
+reports/ppa/nom_ss_100C_1v60/power.rpt
+reports/ppa/nom_tt_025C_1v80/power.rpt
+reports/ppa/sta-excerpts.txt
 reports/simulation/README.md
 reports/simulation/netlist-public/P1.1-seed1/sim.log
 reports/simulation/netlist-public/P1.1-seed1/sim.status

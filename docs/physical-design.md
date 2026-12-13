@@ -4,6 +4,8 @@
 
 ## Current approved result · 2 December
 
+[PPA table, measurement conditions and limits](ppa.md) · [nine-corner power reports and current area metrics](../reports/ppa/README.md). The nominal-RC TT flow power estimate is 0.520666 mW at 25 MHz; activity assumptions are unrecorded.
+
 Same ten V3 RTL sources, wrapper `dien03`: **0 slew/cap/fanout at nine corners**, worst setup **+20.536856 ns**, hold **+0.109744 ns**, both TNS 0. SAT compares 24 outputs and 199 FF; route/Magic DRC, LVS and antenna 0. [Current G7 tables, constraints and proof](../reports/latest-20261202/g7/README.md). Independent pre-route G6 optimized wrapper has zero electrical violations across three corners, SS setup +19.8000 ns, EQY 24/24 PASS; FF hold remains −0.0207 ns. [G6](../reports/latest-20261202/g6/README.md).
 
 **G8 APB `slew03`: TT 20/20, SS 20/20, FF 11/20**, public seed 1 with timing checks enabled. Eight FF cases are timing-only; P7.1 has 301783 functional errors. Wrapper supplemental GLS passes 26/26 variants per corner with a local 10 ns sampling adjustment; original SPI.03 remains 1/2/1 failed checks. [Stage-specific G8 evidence](../reports/latest-20261202/g8/README.md). KLayout remains disabled; TT physical CI and complete report are pending. Portable CI does not satisfy TT physical sign-off.
