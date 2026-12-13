@@ -127,6 +127,16 @@ The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenan
 
 ## Results and evidence
 
+### PPA · approved G7 `dien03` (2 December)
+
+| Power | Performance | Area |
+|---|---|---|
+| **0.520666 mW** estimated total, nominal RC / TT / 25°C / 1.80 V; activity assumptions unrecorded | **25 MHz** constrained clock; worst setup/hold **+20.536856/+0.109744 ns** across nine corners | **17,954.7 µm² tile**, **15,282.2 µm² standard cells** |
+
+Full `tt_um_hust_apb_uart` wrapper, same V3 RTL, Sky130A HD, LibreLane 3.0.14. These are post-route tool results; Fmax and silicon/workload power are unmeasured. [PPA conditions, components and limitations](docs/ppa.md) · [genuine reports and provenance](reports/ppa/README.md). G8 FF remains 11/20 on the separate APB timing-GLS candidate.
+
+### Historical functional and physical evidence
+
 **Historical baseline, 1 December:** the rows below retain their original mapped netlists and values. They are superseded for current wrapper electrical/timing status by the [approved 2 December G6/G7 evidence](reports/latest-20261202/README.md). All historical rows below refer to the exact ten-file **approved V3** baseline identified by [RTL_SHA256SUMS.txt](RTL_SHA256SUMS.txt), dated **1 December 2026**. Newly generated portable logs are separate from these archived results.
 
 | Evidence | Result | Tool / scope | Read the actual output |

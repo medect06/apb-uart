@@ -7,3 +7,5 @@ Read [independent audit](audit.log), [SAT log](formal/sat.log) and [199-FF map](
 Constraints: [actual exported SDC](37-openroad-resizertimingpostcts/tt_um_hust_apb_uart.sdc), [post-route STA configuration](55-openroad-stapostpnr/config.json), [effective SDC source hashes](effective-sdc.sha256), [PDK/template hashes](pdk-template-sdc.sha256), [final artifact identities](final-artifacts.sha256). **KLayout DRC disabled**; local checks are not complete sign-off or fabricated silicon.
 
 Source: `goi-rtl-v3/kiem-chung-dien-g6-g7/review-g7/dien03`. [Latest stage map](../README.md) · [Design contract](../../../SPEC.md).
+
+[PPA table and conditions](../../../docs/ppa.md) · [current area metrics and nine-corner power estimates](../../ppa/README.md), extracted 13 December from this existing `dien03` run. Nominal-RC TT total is 0.520666 mW; the unqualified final metric matches maximum-RC FF, 0.6124277 mW. Activity assumptions remain unrecorded.
