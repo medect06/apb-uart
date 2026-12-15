@@ -2,7 +2,7 @@
 
 A configurable UART peripheral in Verilog, with an APB4 register interface and a SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
 
-**Current snapshot — 2 December 2026:** approved G6/G7 electrical repair retains the same V3 RTL; G8 APB timing GLS is **TT 20/20, SS 20/20, FF 11/20** and remains open. [Latest stage-specific evidence](reports/latest-20261202/README.md).
+**Latest local reference, 15 December 2026:** APB core opt02, public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each (60/60); lab and hidden tests and full signoff remain pending. [Evidence](reports/g8-opt02-20261215/README.md).
 
 **Start here:** [design contract](SPEC.md) · [run the RTL](#quick-start) · [read the register map](docs/registers.md) · [inspect genuine test logs](reports/simulation/README.md) · [review physical results](docs/physical-design.md) · [G1–G9 checklist](docs/milestones.md).
 
@@ -24,7 +24,7 @@ Follow one path, then use the code map to move between a requirement, its implem
 | Reader | Reading path |
 |---|---|
 | Beginner | [SPEC](SPEC.md) → [architecture](docs/architecture.md) → [registers](docs/registers.md) / [pinout](docs/pinout.md) → code map below → [test scope](docs/verification.md) → [one public case log](reports/simulation/rtl-public/P1.1-seed1/sim.log) → [milestones](docs/milestones.md) |
-| Interviewer / reviewer | [Contract and limits](SPEC.md) → [design decisions](docs/design-decisions.md) → [latest evidence](reports/latest-20261202/README.md) → [G1–G9 criteria](docs/milestones.md); distinguish local evidence from instructor acceptance |
+| Interviewer / reviewer | [Contract and limits](SPEC.md) → [design decisions](docs/design-decisions.md) → [latest APB core evidence](reports/g8-opt02-20261215/README.md) → [G1–G9 criteria](docs/milestones.md); distinguish local evidence from instructor acceptance |
 | RTL engineer | [Interface invariants](SPEC.md#interfaces-and-invariants) → [APB fields/errors](docs/registers.md) → `apb_uart_core` → decode/registers → baud/TX/RX → [SPI protocol](docs/pinout.md) → related TB and logs below |
 | Reproduce results | [Quick start](#quick-start) → [verification commands and scope](docs/verification.md) → [runner](verification/boundary/run.py) → [archived portable results](reports/simulation/portable/README.md); physical/formal logs require external toolchains for a full rerun |
 
@@ -36,10 +36,10 @@ Follow one path, then use the code map to move between a requirement, its implem
 | APB decode, errors, lanes and register priorities | [uart_apb_decode.v](rtl/uart_apb_decode.v), [apb_regs.v](rtl/apb_regs.v) | [core.sv](verification/boundary/core.sv) | [Register contract](docs/registers.md), [coverage](reports/coverage/README.md) |
 | Fractional baud tick | [baud_gen.v](rtl/baud_gen.v) | [core.sv](verification/boundary/core.sv) | [Equation](docs/architecture.md#uart-timing), [BAUD table](docs/milestones.md#g1--design-documentation) |
 | Transmit / receive framing and flow control | [uart_tx.v](rtl/uart_tx.v), [uart_rx.v](rtl/uart_rx.v) | [core.sv](verification/boundary/core.sv) | [Verification matrix](docs/verification.md), [decisions / SI-08](docs/design-decisions.md) |
-| Asynchronous input sampling | [uart_sync_2ff.v](rtl/uart_sync_2ff.v) | [core.sv](verification/boundary/core.sv) | [Clock-domain boundary](docs/architecture.md#clock-domain-boundary), [G8 failures](reports/latest-20261202/g8/README.md) |
+| Asynchronous input sampling | [uart_sync_2ff.v](rtl/uart_sync_2ff.v) | [core.sv](verification/boundary/core.sv) | [Clock-domain boundary](docs/architecture.md#clock-domain-boundary), [current G8 reference](reports/g8-opt02-20261215/README.md), [historical G8 failures](reports/latest-20261202/g8/README.md) |
 | SPI bridge and tile mapping | [spi2apb.v](rtl/spi2apb.v), [tt_um_hust_apb_uart.v](rtl/tt_um_hust_apb_uart.v) | [spi.sv](verification/boundary/spi.sv) | [Protocol/pins](docs/pinout.md), [latest routed wrapper evidence](reports/latest-20261202/g7/README.md) |
 
-The testbenches share included helpers listed in [verification/boundary](verification/boundary/). Public instructor case logs are archived evidence; the corresponding instructor source is excluded.
+The testbenches share included helpers listed in [verification/boundary](verification/boundary/). The [ET4030 instructor suite](public-tests/README.md) has its own [dispatcher](public-tests/tb/tests_pkg.sv), [coverage](public-tests/tb/coverage.sv) and [20 public tests](public-tests/tb/tests/). The accompanying course guide credits Nguyễn Đức Minh – SEEE – HUST & AI Assistant.
 
 ## Architecture
 
@@ -82,7 +82,7 @@ These are project capabilities; individual authorship is not inferred from the a
 
 ## Milestones
 
-The [G1–G9 checklist and instructor criteria](docs/milestones.md) maps each course gate to concrete evidence and unfinished work. **Local G7 layout/timing and G4 public netlist tests have evidence; G3 coverage acceptance needs clarification, G5 DFT is unimplemented, G8 timing GLS and G9 sign-off remain incomplete.** G6 pre-route FF hold is negative while the separate G7 routed result is positive. The checklist also records available A/B/C/D/E grading rules and explicitly marks missing rubric/hidden results unknown; project gates and functional scoring groups are different labels.
+The [G1–G9 checklist and instructor criteria](docs/milestones.md) maps each course gate to concrete evidence and unfinished work. **Local G7 layout/timing and G4 public netlist tests have evidence; G3 coverage acceptance needs clarification, G5 DFT is unimplemented, G8 lab acceptance and G9 sign-off remain open.** G6 pre-route FF hold is negative while the separate G7 routed result is positive. The checklist also records available A/B/C/D/E grading rules and explicitly marks missing rubric/hidden results unknown; project gates and functional scoring groups are different labels.
 
 The checklist below marks only the bounded local criteria named in each line. See the linked detailed checklist for source requirements, thresholds and missing evidence.
 
@@ -93,7 +93,8 @@ The checklist below marks only the bounded local criteria named in each line. Se
 - [ ] **G5 — optional DFT:** not implemented; detailed bonus rubric unavailable.
 - [ ] **G6 — timing and equivalence:** EQY PASS and local routed timing positive; negative pre-route FF hold and official flow acceptance remain qualified; optimized electrical counts are zero.
 - [x] **G7 — local layout/timing:** TT tile 1 × 1 flow complete, post-route setup/hold positive; electrical repair approved 2 December; KLayout/official sign-off remains open.
-- [ ] **G8 — post-route timing GLS:** APB slew03 TT/SS 20/20; FF 11/20; wrapper supplemental 26/26 per corner with local sampling adjustment; original preflight still fails.
+- [x] **G8 — local core GLS:** [opt02](reports/g8-opt02-20261215/README.md) passed 20/20 public tests at each nominal FF, TT and SS corner.
+- [ ] **G8 — lab acceptance:** The separate wrapper passed 26/26 supplemental variants per corner with adjusted sampling. Its original SPI.03 preflight still fails.
 - [ ] **G9 — sign-off/report:** KLayout DRC skipped; TT physical CI and complete section-E report unresolved.
 
 ## Quick start
@@ -133,7 +134,7 @@ The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenan
 |---|---|---|
 | **0.520666 mW** estimated total, nominal RC / TT / 25°C / 1.80 V; activity assumptions unrecorded | **25 MHz** constrained clock; worst setup/hold **+20.536856/+0.109744 ns** across nine corners | **17,954.7 µm² tile**, **15,282.2 µm² standard cells** |
 
-Full `tt_um_hust_apb_uart` wrapper, same V3 RTL, Sky130A HD, LibreLane 3.0.14. These are post-route tool results; Fmax and silicon/workload power are unmeasured. [PPA conditions, components and limitations](docs/ppa.md) · [genuine reports and provenance](reports/ppa/README.md). G8 FF remains 11/20 on the separate APB timing-GLS candidate.
+Full `tt_um_hust_apb_uart` wrapper, same V3 RTL, Sky130A HD, LibreLane 3.0.14. These are post-route tool results; Fmax and silicon/workload power are unmeasured. [PPA conditions, components and limitations](docs/ppa.md) · [genuine reports and provenance](reports/ppa/README.md). The separate APB opt02 local reference passes 60/60; lab acceptance remains pending.
 
 ### Historical functional and physical evidence
 
@@ -158,6 +159,7 @@ Full `tt_um_hust_apb_uart` wrapper, same V3 RTL, Sky130A HD, LibreLane 3.0.14. T
 
 ```text
 rtl/                     Ten unchanged V3 Verilog sources + files.f
+public-tests/            ET4030 instructor harness and 20 public P tests
 verification/boundary/   Internal self-checking tests and portable runner
 scripts/                 Evidence / hash checker
 .github/workflows/       Portable regression CI configuration
@@ -168,23 +170,24 @@ reports/
   coverage/              Genuine Questa text reports
   formal/                Actual EQY proof logs, one directory per top
   timing/                Historical 1 December timing baseline
-  latest-20261202/        Approved G6/G7 repair + current failing G8 GLS logs
+  g8-opt02-20261215/     Current APB GLS and STA summaries
+  latest-20261202/        Approved G6/G7 repair + historical slew03 GLS logs
 RTL_SHA256SUMS.txt        Stable source identity
 provenance.json          Original/published hashes and path-redaction counts
 ```
 
 ## Limitations
 
-- Historical teacher test sources, encrypted tests and teacher-derived helpers are excluded. Their archived result logs are included; the portable internal suite is a separate suite. The optional SI-08 helper diagnostic is excluded and does not contribute to the 1,228 + 6 portable result count.
+- The public P testbench is included. The encrypted H suite remains private. Their archived result logs are included; the portable internal suite is a separate suite. The optional SI-08 helper diagnostic is excluded and does not contribute to the 1,228 + 6 portable result count.
 - The portable suite also retains 32 `UNRESOLVED` observation rows about the exact RX busy-to-idle edge in B2.04; sampled APB polling does not locate that edge exactly. These are disclosed separately from functional PASS/FAIL.
 - The public RTL coverage has `uart_apb_decode` branch coverage **87.50%**. Aggregate coverage refers to six instrumented RTL modules, not all ten sources or all testbench units. Team TX/RX state coverage reaches 100%, while transition coverage is TX 8/16 and RX 8/9.
 - A phase-shifted 4,800-baud 8E2 start case can put ACCESS 9.5 ns early relative to the helper's window; that exploration lies outside the approved helper-sequence acceptance scope.
-- The 1 December baseline had electrical violations; the approved 2 December wrapper G6/G7 repair has zero slew/cap/fanout violations at its measured corners. KLayout DRC was disabled. TT physical CI remains pending; current APB timing GLS fails nine FF cases. See [latest evidence](reports/latest-20261202/README.md).
+- The 1 December baseline had electrical violations; the approved 2 December wrapper G6/G7 repair has zero slew/cap/fanout violations at its measured corners. KLayout DRC was disabled. TT physical CI remains pending; the historical APB slew03 GLS failed nine FF cases; the approved opt02 local reference passes all 60 public tests, with lab acceptance pending. See [opt02 evidence](reports/g8-opt02-20261215/README.md).
 - The local layout is for `tt_um_hust_apb_uart`; the public APB tests instantiate `apb_uart`. Public netlist simulation is a synthesized-netlist result, not post-route SDF simulation.
 - PDKs, cell models, tools, commercial runtimes and their licenses are not bundled. Full formal/physical reruns require the original toolchains and inputs; this repository makes portable RTL simulation reproducible and preserves historical evidence.
 
 ## Credits and rights
 
-This portfolio packages an educational APB–UART project and its approved V3 evidence. The assignment/test infrastructure is credited to its instructors; teacher public/hidden sources and teacher-derived helpers are intentionally omitted. Tool names and copyright notices in logs remain attributed to their respective owners. Sky130, Tiny Tapeout, LibreLane, Yosys, EQY, OpenSTA, OpenROAD, Icarus and Questa retain their respective rights and terms.
+This portfolio packages an educational APB–UART project and its approved V3 evidence. The assignment/test infrastructure is credited to its instructors; see [course attribution and public test sources](public-tests/README.md). Tool names and copyright notices in logs remain attributed to their respective owners. Sky130, Tiny Tapeout, LibreLane, Yosys, EQY, OpenSTA, OpenROAD, Icarus and Questa retain their respective rights and terms.
 
 No blanket license or third-party redistribution grant is asserted here. See [attribution and publication scope](docs/attribution.md), [repository-organization references](docs/references.md), and the exact-source [provenance manifest](provenance.json). Publication remains subject to the project's owner review.

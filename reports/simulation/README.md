@@ -11,4 +11,4 @@ The historical categories below are deliberately separate. Every test links to a
 
 The netlist category contains only the successful `_cell_filtered` directories from G4, not the earlier compile-failed attempt. It does not use a post-route netlist/SDF. The team/public suites are different from the portable boundary suite and must not be added together as one acceptance score.
 
-Instructor public/hidden sources, teacher-derived helpers, cell models, UCDBs and simulator databases are excluded. Only filesystem paths in copied text are sanitized, with exact counts and dual hashes in [provenance](../../provenance.json). Status and result content are retained. Run `make check` from the repository root to repeat the consistency check.
+See the [public instructor sources](../../public-tests/README.md). Encrypted tests, cell models, UCDBs and simulator databases are excluded. Only filesystem paths in copied text are sanitized, with exact counts and dual hashes in [provenance](../../provenance.json). Status and result content are retained. Run `make check` from the repository root to repeat the consistency check.

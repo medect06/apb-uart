@@ -8,7 +8,7 @@
 
 Same ten V3 RTL sources, wrapper `dien03`: **0 slew/cap/fanout at nine corners**, worst setup **+20.536856 ns**, hold **+0.109744 ns**, both TNS 0. SAT compares 24 outputs and 199 FF; route/Magic DRC, LVS and antenna 0. [Current G7 tables, constraints and proof](../reports/latest-20261202/g7/README.md). Independent pre-route G6 optimized wrapper has zero electrical violations across three corners, SS setup +19.8000 ns, EQY 24/24 PASS; FF hold remains −0.0207 ns. [G6](../reports/latest-20261202/g6/README.md).
 
-**G8 APB `slew03`: TT 20/20, SS 20/20, FF 11/20**, public seed 1 with timing checks enabled. Eight FF cases are timing-only; P7.1 has 301783 functional errors. Wrapper supplemental GLS passes 26/26 variants per corner with a local 10 ns sampling adjustment; original SPI.03 remains 1/2/1 failed checks. [Stage-specific G8 evidence](../reports/latest-20261202/g8/README.md). KLayout remains disabled; TT physical CI and complete report are pending. Portable CI does not satisfy TT physical sign-off.
+**Historical G8 APB `slew03`: TT 20/20, SS 20/20, FF 11/20**, public seed 1 with timing checks enabled. Eight FF cases are timing-only; P7.1 has 301783 functional errors. Wrapper supplemental GLS passes 26/26 variants per corner with a local 10 ns sampling adjustment; original SPI.03 remains 1/2/1 failed checks. [Stage-specific G8 evidence](../reports/latest-20261202/g8/README.md). KLayout remains disabled; TT physical CI and complete report are pending. Portable CI does not satisfy TT physical sign-off.
 
 ## Historical baseline · 1 December
 
@@ -52,7 +52,7 @@ The baseline reports route DRC, Magic DRC, LVS and antenna counts of zero. **KLa
 
 Electrical constraints remain violated: max slew reaches 318 violating pins at maximum-RC SS, max capacitance has two violations there, and fanout constraints remain open. The baseline's clock-tree root fanout is 16 against a limit of 10; a signal driver has 11 loads including an antenna diode against a limit of 10. Positive setup/hold slack is compatible with these electrical violations. The approved 2 December repair is indexed above; these baseline values remain historical evidence.
 
-No team hosted physical-flow CI run is demonstrated here. The current failing G8 result is indexed above; archived public netlist simulation uses a synthesized netlist and is not G8. G7 produced GDS, netlists, SDF and SPEF in the source project. This lightweight portfolio includes their image and text evidence, excluding bulky databases, third-party library models, PDKs and runtimes.
+No team hosted physical-flow CI run is demonstrated here. The historical failing G8 result is indexed above; archived public netlist simulation uses a synthesized netlist and is not G8. G7 produced GDS, netlists, SDF and SPEF in the source project. This lightweight portfolio includes their image and text evidence, excluding bulky databases, third-party library models, PDKs and runtimes.
 
 ## Historical source revisions
 
@@ -61,3 +61,5 @@ No team hosted physical-flow CI run is demonstrated here. The current failing G8
 - `tt-support-tools`: `01145c35bd99e27b4b7499883aca2d238b9b8077`.
 
 The [captured versions](../reports/timing/versions.log), [complete successful flow log](../reports/timing/flow-02.log.gz), and [final metrics](../reports/timing/metrics.json) identify this historical run. Full physical reproduction requires the external template/tool/PDK inputs and configuration from that project; this repository does not supply a portable physical-flow target.
+
+Latest APB core opt02 local reference (15 December): public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each. Lab acceptance, hidden tests and full signoff remain pending. [Evidence](../reports/g8-opt02-20261215/README.md).

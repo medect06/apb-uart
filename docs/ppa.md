@@ -38,8 +38,10 @@ Tile area is the allocated rectangle. Core area is the internal floorplan region
 
 A 25 MHz timing constraint with positive slack establishes the reported STA result under these models and constraints. It does **not** demonstrate a tested maximum clock frequency; no frequency sweep or faster-clock GLS is supplied. Slack-to-frequency extrapolation is omitted from the PPA headline.
 
-Current wrapper G7 has zero slew/cap/fanout violations at nine corners and zero route/Magic DRC, LVS and antenna counts. **KLayout DRC is disabled**, hosted Tiny Tapeout physical CI and complete sign-off remain pending. **G8 APB `slew03` is TT 20/20, SS 20/20, FF 11/20**, a separate top/netlist; the PPA table does not close its timing-GLS failures. [Stage-specific limitations](../reports/latest-20261202/g8/README.md) remain in force. The historical 1 December render/timing baseline is separately labeled in [physical design](physical-design.md).
+Current wrapper G7 has zero slew/cap/fanout violations at nine corners and zero route/Magic DRC, LVS and antenna counts. **KLayout DRC is disabled**, hosted Tiny Tapeout physical CI and complete sign-off remain pending. **Historical G8 APB `slew03` is TT 20/20, SS 20/20, FF 11/20**, a separate top/netlist; the PPA table does not close its timing-GLS failures. [Stage-specific limitations](../reports/latest-20261202/g8/README.md) remain in force. The historical 1 December render/timing baseline is separately labeled in [physical design](physical-design.md).
 
 ## Evidence and reproduction scope
 
 [Evidence index](../reports/ppa/README.md) contains nine unchanged power reports, unchanged final metrics and explicit derived log excerpts. [Provenance](../provenance.json) records original and published hashes, with the existing path-redaction policy. The repository preserves report extraction evidence, configuration and source identities, not a self-contained rerun of LibreLane/PDK tools. `make check` verifies the published artifact hashes and existing evidence; it does not regenerate PPA.
+
+Latest APB core opt02 local reference (15 December): public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each. Lab acceptance, hidden tests and full signoff remain pending. [Evidence](../reports/g8-opt02-20261215/README.md).

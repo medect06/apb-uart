@@ -19,7 +19,7 @@ Updated **2 December 2026**. This checklist maps the supplied instructor require
 | G5 · optional DFT | DFT is listed as bonus work | **Not implemented/evidenced.** Reserved pins are tied/unused | Obtain detailed DFT rubric before claiming its criteria or points |
 | G6 · STA and equivalence | 40 ns SDC with IO delays; setup SS ≥ 0; hold ≥ 0 at all corners; EQY equivalence; detailed STA guide uses post-route timing | **Local timing/equivalence evidence available, scope qualified.** EQY both tops PASS; pre-route FF hold −0.0207 ns; G7 all nine post-route corners positive | Approved repair: zero electrical violations at 3 corners, EQY 24/24; keep negative pre-route hold and official acceptance qualified |
 | G7 · layout | Complete LibreLane flow on TT template, tile 1 × 1; post-route setup/hold ≥ 0 | **Local flow/tile/timing criteria met.** [Actual layout, flow and nine-corner STA](physical-design.md) | Approved dien03: zero electrical violations at 9 corners; KLayout and official sign-off remain open |
-| G8 · timing GLS | 20 public tests with post-route SDF at TT, SS and FF | **Open / failing FF.** APB slew03 TT20/20, SS20/20, FF11/20; [60 cases](../reports/latest-20261202/g8/README.md) | Debug 9 FF failures; wrapper supplemental 26/26 per corner has a local 10 ns sampling adjustment needing acceptance |
+| G8 · timing GLS | 20 public tests with post-route SDF at TT, SS and FF | **Local opt02 reference: 60/60.** Historical slew03 TT20/20, SS20/20, FF11/20; [60 cases](../reports/latest-20261202/g8/README.md) | Lab acceptance and hidden tests pending; wrapper supplemental 26/26 per corner has a local 10 ns sampling adjustment needing acceptance |
 | G9 · sign-off and report | Magic DRC = 0; KLayout DRC = 0; matching LVS; antenna = 0; green TT physical CI; report with all 10 section-E items | **Incomplete.** Local Magic/LVS/antenna counts 0; KLayout DRC skipped; physical TT CI not established; full E rubric unavailable | Run required KLayout DRC, provide TT physical CI for exact source, complete E checklist |
 
 ## G1 · design documentation
@@ -65,7 +65,7 @@ Source: specification guide `#tong-quan` / `#kiem-tra`; testplan `#b1`, `#b6`–
 - [x] Genuine `vcover` reports: public six-module aggregate statements 184/187=98.40%, branches 112/115=97.39%; team 187/187 and 115/115.
 - [ ] **Do not call G3 coverage unconditionally complete:** public `uart_apb_decode` branches 14/16=87.50% is below 90%. The available gate wording does not settle per-module versus aggregate acceptance. Team coverage differs from the public-suite coverage and does not silently replace it.
 - [ ] Instructor hidden-suite results on final V3 and official grading seeds are unavailable. The 108 H tests are not the included 1,234 internal boundary variants.
-- [ ] The teacher TB's port-only constraint is stated in the source; its source is intentionally not republished here, so these logs are not a new full audit of that TB restriction.
+- [ ] The teacher TB's port-only constraint is stated in the source; see the [instructor harness](../public-tests/README.md). A full port-access audit remains open.
 
 The included portable core/SPI suite passes 1,228 variants plus 6 diagnostics at each seed 1/7. Its separate 32 unresolved observation rows and acceptance scope are explained in [portable results](../reports/simulation/portable/README.md). These do not become instructor hidden-test scores.
 
@@ -85,7 +85,7 @@ Approved `dien03`, same V3 RTL, TT tile 1×1, 40 ns, LibreLane 3.0.14/Sky130A: *
 
 ## G8 · post-route timing GLS
 
-The source checklist requires 20 public tests with SDF at TT/SS/FF. **Not passed.** APB `slew03`, local Questa 2021.2_1, public suite seed 1, timing checks ON: **TT 20/20, SS 20/20, FF 11/20**, all 60 cases annotate 1089 timing checks each. Eight FF failures have timing errors only; P7.1 also has X on STAT read and 301783 functional errors. [Full cases, summaries, failures and validation](../reports/latest-20261202/g8/README.md). Matched eco01/slew03 comparison remains necessary before assigning cause to ECO. Official lab acceptance pending.
+The source checklist requires 20 public tests with SDF at TT/SS/FF. **Historical 2 December result.** APB `slew03`, local Questa 2021.2_1, public suite seed 1, timing checks ON: **TT 20/20, SS 20/20, FF 11/20**, all 60 cases annotate 1089 timing checks each. Eight FF failures have timing errors only; P7.1 also has X on STAT read and 301783 functional errors. [Full cases, summaries, failures and validation](../reports/latest-20261202/g8/README.md). Matched eco01/slew03 comparison remains necessary before assigning cause to ECO. Official lab acceptance pending.
 
 Wrapper `dien03` is separate: original SPI.03 has 1/2/1 failed checks; supplemental GLS with two sampling points 10 ns later passes 26/26 variants / 361 checks per corner, independently audited. Settling-window acceptance needs instructor confirmation. Static equivalence and G4 synthesized-netlist tests cannot replace these timing GLS results.
 
@@ -140,3 +140,5 @@ The instructor HTML is **not republished**. Requirements above are concise parap
 | `HD-STA.html`, guide's tested tools listed in `#s2` | `#s1`, `#s2`, `#s3`, `#s6`, `#s7` | `5bd0f11b96d9abd409e0df4f721e11d1b37cae3453f5c1835cdec75eb2e05264` |
 
 The older internal progress file `docs/tien-do-G1-G9.md` was consulted as a historical roadmap, not treated as current V3 evidence or an authoritative replacement for the instructor's source. Its earlier blocked G3/G4/G7 states are superseded by the dated logs linked here; unspecified rubric details remain unknown. Original guides credit Nguyễn Đức Minh / SEEE / HUST and an AI assistant; no redistribution license or instructor endorsement is implied.
+
+Latest APB core opt02 local reference (15 December): public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each. Lab acceptance, hidden tests and full signoff remain pending. [Evidence](../reports/g8-opt02-20261215/README.md).

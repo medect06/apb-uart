@@ -1,6 +1,6 @@
-# G8 latest timing GLS · APB slew03
+# Historical G8 timing GLS · APB slew03
 
-**Open, not passed:** local user-run Questa Sim-64 2021.2_1, public suite P, seed 1, top `apb_uart`, V3 RTL, routed `slew03` netlist and nominal RC / typ SDF separately at TT/SS/FF. Timing checks remain enabled. Official lab acceptance is pending. [Input identities](nominal.sha256) · [validation of all 60 cases](validation.log) · [nine failures](failures.csv).
+**Historical 2 December result:** local user-run Questa Sim-64 2021.2_1, public suite P, seed 1, top `apb_uart`, V3 RTL, routed `slew03` netlist and nominal RC / typ SDF separately at TT/SS/FF. Timing checks remain enabled. Official lab acceptance is pending. [Input identities](nominal.sha256) · [validation of all 60 cases](validation.log) · [nine failures](failures.csv).
 
 | Corner | Runner result | Checker total | Summary |
 |---|---|---:|---|
@@ -18,6 +18,6 @@ Historical `apb01` FF 17/20 failed P1.3/P3.4/P6.1; these three now pass on `slew
 
 The initial `dien03` SPI.03 preflight retained 1/2/1 failed checks at TT/SS/FF. Independent **Questa Altera FPGA Edition 2025.2** review subsequently verified a supplemental TB with two sampling points delayed by 10 ns: **26/26 variants, 361 checks per corner**, all three corners. The 10 ns settling window is a local experiment (¼ system-clock period) and requires instructor confirmation; it does not change the original V3 test result or close APB G8.
 
-[Wrapper matrix audit](wrapper/matrix.log), [annotation review](wrapper/annotations.log) and [raw variant CSV](wrapper/results.csv) preserve that scope. Wrapper views have 1791 timing checks and UATC=0; 17 constant-output interconnect warnings were traced to tied-low outputs. Earlier preflight counted 24 warnings under its own logging configuration; counts must not be merged. Original TB/model sources are excluded.
+[Wrapper matrix audit](wrapper/matrix.log), [annotation review](wrapper/annotations.log) and [raw variant CSV](wrapper/results.csv) preserve that scope. Wrapper views have 1791 timing checks and UATC=0; 17 constant-output interconnect warnings were traced to tied-low outputs. Earlier preflight counted 24 warnings under its own logging configuration; counts must not be merged. See the [public APB harness](../../../public-tests/README.md). Cell models remain excluded.
 
 Source APB run: `goi-rtl-v3/kiem-chung-g8/slew03-20261202/questa-full-20261202-165249`; wrapper review: `goi-rtl-v3/kiem-chung-g8/review`. [Latest stage map](../README.md) · [Design contract](../../../SPEC.md).

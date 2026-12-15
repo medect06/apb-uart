@@ -4,7 +4,7 @@ G4: successful rerun 20261201_180745_public. Uses V3 synthesized netlist and fil
 
 Tool: QuestaSim 2021.2_1, seed 1, run date 1 December 2026. **20/20 PASS**, 565,688 checks, zero errors. Each test has its real simulator transcript, testbench status and simulator exit code. [Original summary CSV](summary.csv).
 
-Only filesystem paths are sanitized. Teacher test sources, cell models and tool work databases are excluded. These historical tests are separate from the portable internal suite. [Provenance and sanitization](../../../docs/attribution.md).
+Only filesystem paths are sanitized. See the [public course harness](../../../public-tests/README.md). Cell models and tool databases are excluded. These historical tests are separate from the portable internal suite. [Provenance and sanitization](../../../docs/attribution.md).
 
 | Test | Checks | Result | Actual log | Status | Exit code |
 |---|---:|---|---|---|---|
