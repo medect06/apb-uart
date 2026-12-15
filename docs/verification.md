@@ -43,7 +43,7 @@ These local files may contain local paths and are ignored by Git. Committed [por
 
 ## Historical tool evidence
 
-The [simulation index](../reports/simulation/README.md) contains original result content for 20 public RTL tests, 20 successful synthesized-netlist tests and 27 team tests, all seed 1. Every test has its actual `sim.log`, `sim.status` and `vsim.rc`, checked against the corresponding CSV. Teacher sources and simulator work databases are omitted.
+The [simulation index](../reports/simulation/README.md) contains original result content for 20 public RTL tests, 20 successful synthesized-netlist tests and 27 team tests, all seed 1. Every test has its actual `sim.log`, `sim.status` and `vsim.rc`, checked against the corresponding CSV. The [public sources](../public-tests/README.md) are included. Simulator work databases are omitted.
 
 [Coverage reports](../reports/coverage/README.md) come from genuine Questa `vcover` reports, not Icarus coverage. The reported RTL aggregate sums bins over six instrumented RTL modules; raw files also contain teacher testbench units and their tool-generated statistics. Those statistics do not publish their source code.
 
@@ -51,4 +51,6 @@ The [simulation index](../reports/simulation/README.md) contains original result
 
 ## Latest timing GLS · 2 December
 
-APB `slew03`, user local Questa Sim-64 2021.2_1, original public P suite seed 1 with timing checks enabled: **TT 20/20, SS 20/20, FF 11/20**. All 60 cases annotate 1089 timing checks. Eight FF failures are timing-only at CTS/RX first synchronizer stages; P7.1 adds X propagation and 301783 functional errors. [Actual logs/status/rc, annotation, failure classification](../reports/latest-20261202/g8/README.md). Local runs are reference evidence; official lab acceptance pending. Wrapper supplemental tests have separate limited sampling-window acceptance. Historical G4 public netlist results are not routed/SDF GLS. No RTL/TB/runner behavior was changed by this documentation update.
+Historical 2 December result: APB `slew03`, user local Questa Sim-64 2021.2_1, original public P suite seed 1 with timing checks enabled: **TT 20/20, SS 20/20, FF 11/20**. All 60 cases annotate 1089 timing checks. Eight FF failures are timing-only at CTS/RX first synchronizer stages; P7.1 adds X propagation and 301783 functional errors. [Actual logs/status/rc, annotation, failure classification](../reports/latest-20261202/g8/README.md). Local runs are reference evidence; official lab acceptance pending. Wrapper supplemental tests have separate limited sampling-window acceptance. Historical G4 public netlist results are not routed/SDF GLS. No RTL/TB/runner behavior was changed by this documentation update.
+
+Latest APB core opt02 local reference (15 December): public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each. Lab acceptance, hidden tests and full signoff remain pending. [Evidence](../reports/g8-opt02-20261215/README.md).

@@ -4,3 +4,11 @@ __pycache__/
 *.vvp
 *.vcd
 *.fst
+
+/public-tests/hidden-enc/
+/public-tests/files_hidden.f
+/public-tests/suites/hidden.txt
+/public-tests/suites/all.txt
+/public-tests/run_*/
+/public-tests/sta/out/
+/public-tests/*.ucdb

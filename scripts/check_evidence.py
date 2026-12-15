@@ -102,7 +102,25 @@ def check():
             else:
                 assert timing == 0 and row['errors'] == '0'
                 assert (run / 'sim.status').read_text().strip() == (run / 'vsim.rc').read_text().strip() == '0'
-        print(f'Latest APB G8 {corner}: {passed}/20 PASS, {total} checks; 1089 annotated timing checks per case; failures retained')
+        print(f'Historical APB G8 slew03 {corner}: {passed}/20 PASS, {total} checks; 1089 annotated timing checks per case; failures retained')
+
+
+    current = ROOT / 'reports/g8-opt02-20261215'
+    for corner in ('ff', 'tt', 'ss'):
+        with (current / f'summary_{corner}.csv').open() as stream:
+            rows = list(csv.DictReader(stream))
+        with (ROOT / 'reports/latest-20261202/g8' / corner / 'summary.csv').open() as stream:
+            expected = {r['test'] for r in csv.DictReader(stream)}
+        assert len(rows) == len(expected) == 20 and {r['test'] for r in rows} == expected
+        assert all(r['result'] == 'PASS' and r['errors'] == '0' and r['seed'] == '1' for r in rows)
+        assert sum(int(r['checks']) for r in rows) == 565688
+        print(f'Opt02 local reference {corner}: 20/20 PASS, 565688 checks, seed 1')
+    with (current / 'corners.csv').open() as stream:
+        corners = list(csv.DictReader(stream))
+    assert len(corners) == len({r['corner'] for r in corners}) == 9
+    for row in corners:
+        assert all(float(row[key]) == 0 for key in ('slew','cap','fanout','setup_TNS_ns','hold_TNS_ns'))
+        assert min(float(row['setup_ns']), float(row['hold_ns'])) >= 0
 
 
 if __name__ == '__main__':

@@ -1,0 +1,7 @@
+# G8 APB opt02 · local reference, 15 December 2026
+
+The original public P suite ran on the V3 `apb_uart` core using Questa Sim-64 2021.2_1, seed 1, nominal RC and typ SDF with timing checks enabled. FF, TT and SS each passed 20/20 tests and 565,688 checks: **60/60 tests, 1,697,064 checks, zero errors**. Each run annotated 1,089 timing checks; each test run had 377 warnings (340 vopt, 37 SDF). The netlist and three SDF files matched the expected inputs byte for byte. [FF](summary_ff.csv) · [TT](summary_tt.csv) · [SS](summary_ss.csv)
+
+Independent physical review of opt02 found zero slew, capacitance and fanout violations and zero setup/hold TNS across [nine corners](corners.csv). Worst setup is +13.979581 ns and hold +0.025601 ns; route DRC and antenna counts are zero. SAT compared 37 output bits and 121 flip-flops. The opt02 change adds two clock branches and delays on CTS/RX first-stage inputs; it may delay sampling by a cycle. The project uses opt02 as the current local reference. Asynchronous timing windows still exist at other phases. Physical review did not establish signoff DRC or LVS.
+
+Lab acceptance, the hidden suite and full sign-off remain open. The wrapper `tt_um_hust_apb_uart` has separate G7 and supplemental G8 evidence; this core result does not establish wrapper G8 acceptance. Earlier [slew03 results](../latest-20261202/g8/README.md) remain historical. The physical review predated this local run and did not itself observe the 60 opt02 tests.

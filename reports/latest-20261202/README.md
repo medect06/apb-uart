@@ -1,4 +1,4 @@
-# Latest evidence · 2 December 2026
+# Historical Latest evidence · 2 December 2026
 
 The ten RTL V3 files remain unchanged. The user approved the wrapper G6/G7 electrical-repair diffs and APB `eco01 → slew03` diff on 2 December. These are distinct mapped stages and tops. [Contract](../../SPEC.md) · [Current milestones](../../docs/milestones.md).
 
@@ -10,4 +10,6 @@ The ten RTL V3 files remain unchanged. The user approved the wrapper G6/G7 elect
 
 KLayout DRC is disabled, TT physical CI and complete report remain pending. Portable CI seeds 1/7 passing is a separate flow. Official lab GLS acceptance remains pending. Historical 1 December baseline logs in `reports/timing` remain unchanged; electrical/timing improvements must be read with the 2 December stage labels.
 
-Source paths, SHA-256 before/after path sanitization and replacement counts are in [provenance.json](../../provenance.json). Only local absolute paths are redacted. `.gz` logs preserve all textual results after that same sanitization; decompress with `gzip -dc FILE.gz`. Original `.sha256` files identify original source artifacts and are not checksums of sanitized published copies; use `make check` for publication hashes. Teacher TB/model sources, PDKs and bulky layout databases are excluded.
+Source paths, SHA-256 before/after path sanitization and replacement counts are in [provenance.json](../../provenance.json). Only local absolute paths are redacted. `.gz` logs preserve all textual results after that same sanitization; decompress with `gzip -dc FILE.gz`. Original `.sha256` files identify original source artifacts and are not checksums of sanitized published copies; use `make check` for publication hashes. The [public course harness](../../public-tests/README.md) is available separately. Cell models, PDKs and layout databases are excluded.
+
+For the newer opt02 local reference see [15 December evidence](../g8-opt02-20261215/README.md).

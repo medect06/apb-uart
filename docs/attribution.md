@@ -2,7 +2,7 @@
 
 This repository is a portfolio snapshot of an educational APB–UART project, based on its approved V3 RTL package. It documents the implemented design and verifiable evidence. It does not infer individual authorship or claim that one person authored every component, test, tool flow or review.
 
-The original assignment's public/hidden test sources, encrypted tests, and helpers derived from instructor material are excluded. Historical logs report those tests' observed outcomes; they do not include the test implementation. Internal core/SPI testbench sources are copied from the approved V3 package, unchanged. The Python runner and packaging are adapted to work from this repository's root. The manifest gives source-relative paths and exact hashes.
+The [public testbench](../public-tests/README.md) comes from ET4030 course staff. The testplan guide credits Nguyễn Đức Minh – SEEE – HUST & AI Assistant. The encrypted suite remains private. Historical logs report those tests' observed outcomes; they do not include the test implementation. Internal core/SPI testbench sources are copied from the approved V3 package, unchanged. The Python runner and packaging are adapted to work from this repository's root. The manifest gives source-relative paths and exact hashes.
 
 Questa log banners and copyright notices are preserved as historical simulator output. No Questa executable, license, configuration, runtime, coverage database, PDK, standard-cell model, third-party source library or authentication file is included. Tool names, project names and third-party material retain their respective owners' rights.
 
