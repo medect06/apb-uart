@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 · Team functional coverage
+
+Added checked UART format and baud combinations, RX offsets and IRQ sampling. The 37-test Questa regression hit 367/367 modeled bins. RTL and public tests are unchanged.
+
 ## 17 December 2026
 
 Added the [G7 wrapper layout and timing views](physical-design/README.md) with checksums and KLayout readback instructions. RTL and reported results are unchanged.

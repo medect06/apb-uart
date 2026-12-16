@@ -1,5 +1,7 @@
 # APB UART RTL · V3
 
+**[Questa team regression](verification/questa/README.md)** · 37/37 PASS · [367/367 functional bins](reports/coverage/fc-v3/full-functional.txt) · [187/187 statements and 115/115 branches](reports/coverage/fc-v3/full-code.txt) across six measured RTL modules. [Public-only results and scope](reports/coverage/README.md).
+
 **[Open the G7 layout](physical-design/README.md)** · [GDSII](physical-design/gds/tt_um_hust_apb_uart.gds) · [Routed netlist](physical-design/netlist/tt_um_hust_apb_uart.nl.v) · [DEF](physical-design/def/tt_um_hust_apb_uart.def) · [SDC](physical-design/sdc/tt_um_hust_apb_uart.sdc) · [SPEF](physical-design/spef/) · [SDF](physical-design/sdf/)
 
 A configurable UART peripheral in Verilog, with an APB4 register interface and a SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
