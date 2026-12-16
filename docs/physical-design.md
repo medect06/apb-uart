@@ -1,5 +1,7 @@
 # Physical design: current approved repair and historical baseline
 
+[Download the dien03 wrapper outputs and inspect the layout in KLayout](../physical-design/README.md).
+
 [Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
 
 ## Current approved result · 2 December
@@ -52,7 +54,7 @@ The baseline reports route DRC, Magic DRC, LVS and antenna counts of zero. **KLa
 
 Electrical constraints remain violated: max slew reaches 318 violating pins at maximum-RC SS, max capacitance has two violations there, and fanout constraints remain open. The baseline's clock-tree root fanout is 16 against a limit of 10; a signal driver has 11 loads including an antenna diode against a limit of 10. Positive setup/hold slack is compatible with these electrical violations. The approved 2 December repair is indexed above; these baseline values remain historical evidence.
 
-No team hosted physical-flow CI run is demonstrated here. The historical failing G8 result is indexed above; archived public netlist simulation uses a synthesized netlist and is not G8. G7 produced GDS, netlists, SDF and SPEF in the source project. This lightweight portfolio includes their image and text evidence, excluding bulky databases, third-party library models, PDKs and runtimes.
+No team hosted physical-flow CI run is demonstrated here. The historical failing G8 result is indexed above; archived public netlist simulation uses a synthesized netlist and is not G8. G7 produced GDS, netlists, SDF and SPEF in the source project. The selected wrapper outputs are included alongside the reports. Tool databases, cell libraries, PDKs and runtimes remain external.
 
 ## Historical source revisions
 

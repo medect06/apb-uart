@@ -1,5 +1,9 @@
 # Changelog
 
+## 17 December 2026
+
+Added the [G7 wrapper layout and timing views](physical-design/README.md) with checksums and KLayout readback instructions. RTL and reported results are unchanged.
+
 ## 15 December 2026
 
 Added the opt02 APB core local reference: public P seed 1, 60/60 across FF/TT/SS, plus nine-corner physical summary. Lab acceptance and full signoff remain pending; previous slew03 results are historical.
