@@ -1,0 +1,877 @@
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 06:41:18 on Dec 17,2026
+vcover report -cvg -details ../full.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /coverage_pkg
+=== Design Unit: work.coverage_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      3        na        na   100.00%
+        Coverpoints/Crosses         10        na        na        na
+            Covergroup Bins        367       367         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /coverage_pkg/Coverage/cg_frame                 100.00%        100          -    Covered              
+    covered/total bins:                                   358        358          -                      
+    missing/total bins:                                     0        358          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_db                                  100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       181          1          -    Covered              
+        bin auto[1]                                       186          1          -    Covered              
+        bin auto[2]                                       184          1          -    Covered              
+        bin auto[3]                                       211          1          -    Covered              
+    Coverpoint cp_sb                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       397          1          -    Covered              
+        bin auto[1]                                       365          1          -    Covered              
+    Coverpoint cp_par                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin none                                          270          1          -    Covered              
+        bin odd                                           243          1          -    Covered              
+        bin even                                          249          1          -    Covered              
+    Coverpoint cp_baud                                100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin mand[0]                                        75          1          -    Covered              
+        bin mand[1]                                        75          1          -    Covered              
+        bin mand[2]                                        75          1          -    Covered              
+        bin mand[3]                                        75          1          -    Covered              
+        bin mand[4]                                        75          1          -    Covered              
+        bin mand[5]                                        75          1          -    Covered              
+        bin mand[6]                                        96          1          -    Covered              
+        bin bonus[7]                                       72          1          -    Covered              
+        bin bonus[8]                                       72          1          -    Covered              
+        bin bonus[9]                                       72          1          -    Covered              
+    Coverpoint cp_delta                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin neg2                                          247          1          -    Covered              
+        bin zero                                          268          1          -    Covered              
+        bin pos2                                          247          1          -    Covered              
+        default bin other                                   0                     -    ZERO                 
+    Cross cx_frame                                    100.00%        100          -    Covered              
+        covered/total bins:                                24         24          -                      
+        missing/total bins:                                 0         24          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[2],auto[1],even>                     30          1          -    Covered              
+            bin <auto[0],auto[1],even>                     30          1          -    Covered              
+            bin <auto[0],auto[0],even>                     30          1          -    Covered              
+            bin <auto[3],auto[1],odd>                      30          1          -    Covered              
+            bin <auto[2],auto[1],odd>                      30          1          -    Covered              
+            bin <auto[0],auto[1],odd>                      30          1          -    Covered              
+            bin <auto[3],auto[0],odd>                      30          1          -    Covered              
+            bin <auto[0],auto[0],odd>                      30          1          -    Covered              
+            bin <auto[3],auto[1],none>                     30          1          -    Covered              
+            bin <auto[2],auto[1],none>                     30          1          -    Covered              
+            bin <auto[0],auto[0],none>                     30          1          -    Covered              
+            bin <auto[1],auto[1],even>                     31          1          -    Covered              
+            bin <auto[1],auto[0],even>                     31          1          -    Covered              
+            bin <auto[1],auto[1],odd>                      31          1          -    Covered              
+            bin <auto[1],auto[0],odd>                      31          1          -    Covered              
+            bin <auto[1],auto[1],none>                     31          1          -    Covered              
+            bin <auto[1],auto[0],none>                     31          1          -    Covered              
+            bin <auto[3],auto[1],even>                     31          1          -    Covered              
+            bin <auto[2],auto[0],even>                     31          1          -    Covered              
+            bin <auto[2],auto[0],odd>                      31          1          -    Covered              
+            bin <auto[0],auto[1],none>                     31          1          -    Covered              
+            bin <auto[2],auto[0],none>                     32          1          -    Covered              
+            bin <auto[3],auto[0],even>                     35          1          -    Covered              
+            bin <auto[3],auto[0],none>                     55          1          -    Covered              
+    Cross cx_frame_baud                               100.00%        100          -    Covered              
+        covered/total bins:                               240        240          -                      
+        missing/total bins:                                 0        240          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[3],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[2],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[1],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[0],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[3],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[2],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[1],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[0],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[3],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[2],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[1],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[0],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[3],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[2],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[1],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[0],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[3],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[3],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[3],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[2],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[1],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[0],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[3],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[2],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[1],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[0],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[3],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[3],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[6]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[6]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[6]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[6]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[6]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[6]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[5]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[4]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[3]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[2]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[1]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[0]>              3          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[5]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[4]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[3]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[2]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[1]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[0]>              6          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[6]>              4          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[6]>              4          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[6]>               4          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[6]>               4          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[6]>              4          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[6]>              4          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[6]>              4          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[6]>              4          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[6]>               4          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[6]>              4          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[6]>              5          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[6]>              8          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[6]>             10          1          -    Covered              
+    Cross cx_frame_delta                              100.00%        100          -    Covered              
+        covered/total bins:                                72         72          -                      
+        missing/total bins:                                 0         72          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[3],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[3],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[3],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[2],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[1],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[0],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[3],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[2],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[1],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[0],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[3],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[0],none,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[0],none,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[0],none,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[1],even,zero>                10          1          -    Covered              
+            bin <auto[0],auto[1],even,zero>                10          1          -    Covered              
+            bin <auto[0],auto[0],even,zero>                10          1          -    Covered              
+            bin <auto[3],auto[1],odd,zero>                 10          1          -    Covered              
+            bin <auto[2],auto[1],odd,zero>                 10          1          -    Covered              
+            bin <auto[0],auto[1],odd,zero>                 10          1          -    Covered              
+            bin <auto[3],auto[0],odd,zero>                 10          1          -    Covered              
+            bin <auto[0],auto[0],odd,zero>                 10          1          -    Covered              
+            bin <auto[3],auto[1],none,zero>                10          1          -    Covered              
+            bin <auto[2],auto[1],none,zero>                10          1          -    Covered              
+            bin <auto[0],auto[0],none,zero>                10          1          -    Covered              
+            bin <auto[3],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[3],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[3],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[2],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[1],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[0],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[3],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[2],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[1],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[0],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[3],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[0],none,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[0],none,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[0],none,neg2>                10          1          -    Covered              
+            bin <auto[3],auto[0],none,pos2>                17          1          -    Covered              
+            bin <auto[3],auto[0],none,neg2>                17          1          -    Covered              
+            bin <auto[1],auto[1],even,zero>                11          1          -    Covered              
+            bin <auto[1],auto[0],even,zero>                11          1          -    Covered              
+            bin <auto[1],auto[1],odd,zero>                 11          1          -    Covered              
+            bin <auto[1],auto[0],odd,zero>                 11          1          -    Covered              
+            bin <auto[1],auto[1],none,zero>                11          1          -    Covered              
+            bin <auto[1],auto[0],none,zero>                11          1          -    Covered              
+            bin <auto[3],auto[1],even,zero>                11          1          -    Covered              
+            bin <auto[2],auto[0],even,zero>                11          1          -    Covered              
+            bin <auto[2],auto[0],odd,zero>                 11          1          -    Covered              
+            bin <auto[0],auto[1],none,zero>                11          1          -    Covered              
+            bin <auto[2],auto[0],none,zero>                12          1          -    Covered              
+            bin <auto[3],auto[0],even,zero>                15          1          -    Covered              
+            bin <auto[3],auto[0],none,zero>                21          1          -    Covered              
+ TYPE /coverage_pkg/Coverage/cg_err                   100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin none                                            1          1          -    Covered              
+        bin e[1]                                            6          1          -    Covered              
+        bin e[2]                                            5          1          -    Covered              
+        bin e[3]                                            2          1          -    Covered              
+        bin e[4]                                            2          1          -    Covered              
+        bin e[5]                                            4          1          -    Covered              
+ TYPE /coverage_pkg/Coverage/cg_irq                   100.00%        100          -    Covered              
+    covered/total bins:                                     3          3          -                      
+    missing/total bins:                                     0          3          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_irq                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin tx_done                                         1          1          -    Covered              
+        bin rx_done                                         1          1          -    Covered              
+        bin error                                           1          1          -    Covered              
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /coverage_pkg/Coverage/cg_frame                 100.00%        100          -    Covered              
+    covered/total bins:                                   358        358          -                      
+    missing/total bins:                                     0        358          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_db                                  100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       181          1          -    Covered              
+        bin auto[1]                                       186          1          -    Covered              
+        bin auto[2]                                       184          1          -    Covered              
+        bin auto[3]                                       211          1          -    Covered              
+    Coverpoint cp_sb                                  100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin auto[0]                                       397          1          -    Covered              
+        bin auto[1]                                       365          1          -    Covered              
+    Coverpoint cp_par                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin none                                          270          1          -    Covered              
+        bin odd                                           243          1          -    Covered              
+        bin even                                          249          1          -    Covered              
+    Coverpoint cp_baud                                100.00%        100          -    Covered              
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin mand[0]                                        75          1          -    Covered              
+        bin mand[1]                                        75          1          -    Covered              
+        bin mand[2]                                        75          1          -    Covered              
+        bin mand[3]                                        75          1          -    Covered              
+        bin mand[4]                                        75          1          -    Covered              
+        bin mand[5]                                        75          1          -    Covered              
+        bin mand[6]                                        96          1          -    Covered              
+        bin bonus[7]                                       72          1          -    Covered              
+        bin bonus[8]                                       72          1          -    Covered              
+        bin bonus[9]                                       72          1          -    Covered              
+    Coverpoint cp_delta                               100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin neg2                                          247          1          -    Covered              
+        bin zero                                          268          1          -    Covered              
+        bin pos2                                          247          1          -    Covered              
+        default bin other                                   0                     -    ZERO                 
+    Cross cx_frame                                    100.00%        100          -    Covered              
+        covered/total bins:                                24         24          -                      
+        missing/total bins:                                 0         24          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[2],auto[1],even>                     30          1          -    Covered              
+            bin <auto[0],auto[1],even>                     30          1          -    Covered              
+            bin <auto[0],auto[0],even>                     30          1          -    Covered              
+            bin <auto[3],auto[1],odd>                      30          1          -    Covered              
+            bin <auto[2],auto[1],odd>                      30          1          -    Covered              
+            bin <auto[0],auto[1],odd>                      30          1          -    Covered              
+            bin <auto[3],auto[0],odd>                      30          1          -    Covered              
+            bin <auto[0],auto[0],odd>                      30          1          -    Covered              
+            bin <auto[3],auto[1],none>                     30          1          -    Covered              
+            bin <auto[2],auto[1],none>                     30          1          -    Covered              
+            bin <auto[0],auto[0],none>                     30          1          -    Covered              
+            bin <auto[1],auto[1],even>                     31          1          -    Covered              
+            bin <auto[1],auto[0],even>                     31          1          -    Covered              
+            bin <auto[1],auto[1],odd>                      31          1          -    Covered              
+            bin <auto[1],auto[0],odd>                      31          1          -    Covered              
+            bin <auto[1],auto[1],none>                     31          1          -    Covered              
+            bin <auto[1],auto[0],none>                     31          1          -    Covered              
+            bin <auto[3],auto[1],even>                     31          1          -    Covered              
+            bin <auto[2],auto[0],even>                     31          1          -    Covered              
+            bin <auto[2],auto[0],odd>                      31          1          -    Covered              
+            bin <auto[0],auto[1],none>                     31          1          -    Covered              
+            bin <auto[2],auto[0],none>                     32          1          -    Covered              
+            bin <auto[3],auto[0],even>                     35          1          -    Covered              
+            bin <auto[3],auto[0],none>                     55          1          -    Covered              
+    Cross cx_frame_baud                               100.00%        100          -    Covered              
+        covered/total bins:                               240        240          -                      
+        missing/total bins:                                 0        240          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[3],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[1],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[0],even,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[2],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[1],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[0],auto[1],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[3],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[2],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[1],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[0],auto[0],odd,bonus[9]>              3          1          -    Covered              
+            bin <auto[3],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[1],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[2],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[1],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[0],auto[0],none,bonus[9]>             3          1          -    Covered              
+            bin <auto[3],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[1],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[0],even,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[2],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[1],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[0],auto[1],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[3],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[2],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[1],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[0],auto[0],odd,bonus[8]>              3          1          -    Covered              
+            bin <auto[3],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[1],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[2],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[1],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[0],auto[0],none,bonus[8]>             3          1          -    Covered              
+            bin <auto[3],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[1],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[3],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[0],even,bonus[7]>             3          1          -    Covered              
+            bin <auto[3],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[2],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[1],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[0],auto[1],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[3],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[2],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[1],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[0],auto[0],odd,bonus[7]>              3          1          -    Covered              
+            bin <auto[3],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[1],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[3],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[1],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[0],auto[0],none,bonus[7]>             3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[6]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[6]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[6]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[6]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[6]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[6]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[6]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[5]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[5]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[5]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[5]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[5]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[5]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[5]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[4]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[4]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[4]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[4]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[4]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[4]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[4]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[3]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[3]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[3]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[3]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[3]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[3]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[3]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[2]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[2]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[2]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[2]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[2]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[2]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[2]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[1]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[1]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[1]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[1]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[1]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[1]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[1]>              3          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[1],even,mand[0]>              3          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[0],even,mand[0]>              3          1          -    Covered              
+            bin <auto[3],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[2],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[0],auto[1],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[3],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[0],auto[0],odd,mand[0]>               3          1          -    Covered              
+            bin <auto[3],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[0]>              3          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[0]>              3          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[0]>              3          1          -    Covered              
+            bin <auto[0],auto[0],none,mand[0]>              3          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[5]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[4]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[3]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[2]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[1]>              6          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[0]>              6          1          -    Covered              
+            bin <auto[1],auto[1],even,mand[6]>              4          1          -    Covered              
+            bin <auto[1],auto[0],even,mand[6]>              4          1          -    Covered              
+            bin <auto[1],auto[1],odd,mand[6]>               4          1          -    Covered              
+            bin <auto[1],auto[0],odd,mand[6]>               4          1          -    Covered              
+            bin <auto[1],auto[1],none,mand[6]>              4          1          -    Covered              
+            bin <auto[1],auto[0],none,mand[6]>              4          1          -    Covered              
+            bin <auto[3],auto[1],even,mand[6]>              4          1          -    Covered              
+            bin <auto[2],auto[0],even,mand[6]>              4          1          -    Covered              
+            bin <auto[2],auto[0],odd,mand[6]>               4          1          -    Covered              
+            bin <auto[0],auto[1],none,mand[6]>              4          1          -    Covered              
+            bin <auto[2],auto[0],none,mand[6]>              5          1          -    Covered              
+            bin <auto[3],auto[0],even,mand[6]>              8          1          -    Covered              
+            bin <auto[3],auto[0],none,mand[6]>             10          1          -    Covered              
+    Cross cx_frame_delta                              100.00%        100          -    Covered              
+        covered/total bins:                                72         72          -                      
+        missing/total bins:                                 0         72          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <auto[3],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[1],even,pos2>                10          1          -    Covered              
+            bin <auto[3],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[0],even,pos2>                10          1          -    Covered              
+            bin <auto[3],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[2],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[1],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[0],auto[1],odd,pos2>                 10          1          -    Covered              
+            bin <auto[3],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[2],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[1],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[0],auto[0],odd,pos2>                 10          1          -    Covered              
+            bin <auto[3],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[1],none,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[0],none,pos2>                10          1          -    Covered              
+            bin <auto[1],auto[0],none,pos2>                10          1          -    Covered              
+            bin <auto[0],auto[0],none,pos2>                10          1          -    Covered              
+            bin <auto[2],auto[1],even,zero>                10          1          -    Covered              
+            bin <auto[0],auto[1],even,zero>                10          1          -    Covered              
+            bin <auto[0],auto[0],even,zero>                10          1          -    Covered              
+            bin <auto[3],auto[1],odd,zero>                 10          1          -    Covered              
+            bin <auto[2],auto[1],odd,zero>                 10          1          -    Covered              
+            bin <auto[0],auto[1],odd,zero>                 10          1          -    Covered              
+            bin <auto[3],auto[0],odd,zero>                 10          1          -    Covered              
+            bin <auto[0],auto[0],odd,zero>                 10          1          -    Covered              
+            bin <auto[3],auto[1],none,zero>                10          1          -    Covered              
+            bin <auto[2],auto[1],none,zero>                10          1          -    Covered              
+            bin <auto[0],auto[0],none,zero>                10          1          -    Covered              
+            bin <auto[3],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[1],even,neg2>                10          1          -    Covered              
+            bin <auto[3],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[0],even,neg2>                10          1          -    Covered              
+            bin <auto[3],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[2],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[1],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[0],auto[1],odd,neg2>                 10          1          -    Covered              
+            bin <auto[3],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[2],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[1],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[0],auto[0],odd,neg2>                 10          1          -    Covered              
+            bin <auto[3],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[1],none,neg2>                10          1          -    Covered              
+            bin <auto[2],auto[0],none,neg2>                10          1          -    Covered              
+            bin <auto[1],auto[0],none,neg2>                10          1          -    Covered              
+            bin <auto[0],auto[0],none,neg2>                10          1          -    Covered              
+            bin <auto[3],auto[0],none,pos2>                17          1          -    Covered              
+            bin <auto[3],auto[0],none,neg2>                17          1          -    Covered              
+            bin <auto[1],auto[1],even,zero>                11          1          -    Covered              
+            bin <auto[1],auto[0],even,zero>                11          1          -    Covered              
+            bin <auto[1],auto[1],odd,zero>                 11          1          -    Covered              
+            bin <auto[1],auto[0],odd,zero>                 11          1          -    Covered              
+            bin <auto[1],auto[1],none,zero>                11          1          -    Covered              
+            bin <auto[1],auto[0],none,zero>                11          1          -    Covered              
+            bin <auto[3],auto[1],even,zero>                11          1          -    Covered              
+            bin <auto[2],auto[0],even,zero>                11          1          -    Covered              
+            bin <auto[2],auto[0],odd,zero>                 11          1          -    Covered              
+            bin <auto[0],auto[1],none,zero>                11          1          -    Covered              
+            bin <auto[2],auto[0],none,zero>                12          1          -    Covered              
+            bin <auto[3],auto[0],even,zero>                15          1          -    Covered              
+            bin <auto[3],auto[0],none,zero>                21          1          -    Covered              
+ TYPE /coverage_pkg/Coverage/cg_err                   100.00%        100          -    Covered              
+    covered/total bins:                                     6          6          -                      
+    missing/total bins:                                     0          6          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_err                                 100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin none                                            1          1          -    Covered              
+        bin e[1]                                            6          1          -    Covered              
+        bin e[2]                                            5          1          -    Covered              
+        bin e[3]                                            2          1          -    Covered              
+        bin e[4]                                            2          1          -    Covered              
+        bin e[5]                                            4          1          -    Covered              
+ TYPE /coverage_pkg/Coverage/cg_irq                   100.00%        100          -    Covered              
+    covered/total bins:                                     3          3          -                      
+    missing/total bins:                                     0          3          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_irq                                 100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin tx_done                                         1          1          -    Covered              
+        bin rx_done                                         1          1          -    Covered              
+        bin error                                           1          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 3
+
+Total Coverage By Instance (filtered view): 100.00%
+
+End time: 06:41:18 on Dec 17,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
