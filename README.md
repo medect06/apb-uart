@@ -1,5 +1,7 @@
 # APB UART Controller with SPI Bridge — RTL Design, Verification & Physical Implementation on SKY130
 
+**[Testbench walkthrough · Tiếng Việt](docs/testbench/README.md)** · [90 verification scenarios](docs/testbench/test-plan.md) · [Assertions](docs/testbench/assertions.md) · [Simulation results](docs/testbench/simulation-results.md)
+
 **[Questa team regression](verification/questa/README.md)** · 37/37 PASS · [367/367 functional bins](reports/coverage/fc-v3/full-functional.txt) · [187/187 statements and 115/115 branches](reports/coverage/fc-v3/full-code.txt) across six measured RTL modules. [Public-only results and scope](reports/coverage/README.md).
 
 **[Open the G7 layout](physical-design/README.md)** · [GDSII](physical-design/gds/tt_um_hust_apb_uart.gds) · [Routed netlist](physical-design/netlist/tt_um_hust_apb_uart.nl.v) · [DEF](physical-design/def/tt_um_hust_apb_uart.def) · [SDC](physical-design/sdc/tt_um_hust_apb_uart.sdc) · [SPEF](physical-design/spef/) · [SDF](physical-design/sdf/)

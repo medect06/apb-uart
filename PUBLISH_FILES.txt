@@ -17,6 +17,12 @@ docs/pinout.md
 docs/ppa.md
 docs/references.md
 docs/registers.md
+docs/testbench/README.md
+docs/testbench/assertions.md
+docs/testbench/mutation-testing.md
+docs/testbench/requirements.md
+docs/testbench/simulation-results.md
+docs/testbench/test-plan.md
 docs/verification.md
 physical-design/README.md
 physical-design/SHA256SUMS
@@ -83,10 +89,10 @@ reports/README.md
 reports/coverage/README.md
 reports/coverage/fc-v3/base-code.txt
 reports/coverage/fc-v3/base-functional.txt
-reports/coverage/fc-v3/doi.csv
-reports/coverage/fc-v3/doi_bonus.csv
 reports/coverage/fc-v3/full-code.txt
 reports/coverage/fc-v3/full-functional.txt
+reports/coverage/fc-v3/team-base.csv
+reports/coverage/fc-v3/team-bonus.csv
 reports/coverage/rtl-public/cov.txt
 reports/coverage/rtl-public/cov_summary.txt
 reports/coverage/team/cov.txt
@@ -807,8 +813,8 @@ verification/boundary/spi.sv
 verification/boundary/uart.svh
 verification/boundary/uart_cases.svh
 verification/questa/README.md
-verification/questa/overlay/suites/doi.txt
-verification/questa/overlay/suites/doi_bonus.txt
+verification/questa/overlay/suites/team-base.txt
+verification/questa/overlay/suites/team-bonus.txt
 verification/questa/overlay/tb/tests/t_d_6bit.sv
 verification/questa/overlay/tb/tests/t_d_baud.sv
 verification/questa/overlay/tb/tests/t_d_e2.sv

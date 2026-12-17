@@ -5345,14 +5345,14 @@
     },
     {
       "source": "goi-rtl-v3/fc-team-01/public-tests/suites/doi_bonus.txt",
-      "destination": "verification/questa/overlay/suites/doi_bonus.txt",
+      "destination": "verification/questa/overlay/suites/team-bonus.txt",
       "source_sha256": "e688dcf3daa64f604c648d10c8f72904bf9cddad586e81f1fe056df21e492c28",
       "published_sha256": "e688dcf3daa64f604c648d10c8f72904bf9cddad586e81f1fe056df21e492c28",
       "path_replacements": 0
     },
     {
       "source": "goi-rtl-v3/fc-team-01/public-tests/suites/doi.txt",
-      "destination": "verification/questa/overlay/suites/doi.txt",
+      "destination": "verification/questa/overlay/suites/team-base.txt",
       "source_sha256": "474bd30dc9250443e4cdd808244ce434bb4d379c7b9ffcb4109e7f07ea368168",
       "published_sha256": "474bd30dc9250443e4cdd808244ce434bb4d379c7b9ffcb4109e7f07ea368168",
       "path_replacements": 0
@@ -5450,14 +5450,14 @@
     },
     {
       "source": "goi-rtl-v3/fc-team-01/evidence/dRQgM1wA/public-tests/doi/summary.csv",
-      "destination": "reports/coverage/fc-v3/doi.csv",
+      "destination": "reports/coverage/fc-v3/team-base.csv",
       "source_sha256": "4486fea715d851aaf5c462606e7faef394440b68e2e837844085e53e47a4059b",
       "published_sha256": "4486fea715d851aaf5c462606e7faef394440b68e2e837844085e53e47a4059b",
       "path_replacements": 0
     },
     {
       "source": "goi-rtl-v3/fc-team-01/evidence/dRQgM1wA/public-tests/doi_bonus/summary.csv",
-      "destination": "reports/coverage/fc-v3/doi_bonus.csv",
+      "destination": "reports/coverage/fc-v3/team-bonus.csv",
       "source_sha256": "070fe92be909de3bcc0fb0773b21407eb3325fa38b8aacbda33aa5810fd0d676",
       "published_sha256": "070fe92be909de3bcc0fb0773b21407eb3325fa38b8aacbda33aa5810fd0d676",
       "path_replacements": 0

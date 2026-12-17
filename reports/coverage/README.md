@@ -6,8 +6,8 @@ Questa Sim-64 2021.2_1, V3, seed 1. [Reproduce the run](../../verification/quest
 
 | Suite | PASS | Covergroup score | Bins hit | RTL report |
 |---|---:|---:|---:|---|
-| [Base](fc-v3/doi.csv) | 34/34 | [97.50%](fc-v3/base-functional.txt) | 292/367 | [Base](fc-v3/base-code.txt) |
-| Base plus [bonus](fc-v3/doi_bonus.csv) | 37/37 | [100%](fc-v3/full-functional.txt) | 367/367 | [Full](fc-v3/full-code.txt) |
+| [Base](fc-v3/team-base.csv) | 34/34 | [97.50%](fc-v3/base-functional.txt) | 292/367 | [Base](fc-v3/base-code.txt) |
+| Base plus [bonus](fc-v3/team-bonus.csv) | 37/37 | [100%](fc-v3/full-functional.txt) | 367/367 | [Full](fc-v3/full-code.txt) |
 
 The tool averages coverage metrics, so the score can differ from the fraction of bins hit. The full run covered 187/187 statements, 115/115 branches and 11/11 FSM states in the six RTL modules listed below. The model measures format × baud and format × offset separately. Full coverage of this model leaves unmodeled behavior and FSM transitions outside the claim. Public-only results remain separate.
 

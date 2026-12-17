@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-17 · Verification documentation
+
+Published the Vietnamese testbench walkthrough and a 90-scenario test plan. Renamed the Questa suite lists and summary files to team-base and team-bonus. The test IDs, RTL and coverage model are unchanged.
+
 ## 2026-12-17 · Team functional coverage
 
 Added checked UART format and baud combinations, RX offsets and IRQ sampling. The 37-test Questa regression hit 367/367 modeled bins. RTL and public tests are unchanged.

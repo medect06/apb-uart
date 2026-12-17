@@ -1,5 +1,7 @@
 # Verification guide
 
+[Testbench walkthrough in Vietnamese](testbench/README.md) · [Requirements](testbench/requirements.md) · [Test plan](testbench/test-plan.md) · [Mutation checks](testbench/mutation-testing.md)
+
 [Questa team regression](../verification/questa/README.md) · [37-test functional and code coverage](../reports/coverage/README.md) · [matrix source](../verification/questa/overlay/tb/tests/t_d_matrix.sv)
 
 [Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)

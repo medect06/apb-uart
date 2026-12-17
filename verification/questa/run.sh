@@ -44,9 +44,9 @@ report() {
   echo "$name (${#db[@]} tests)"
   grep -E '^[[:space:]]+Covergroups |Covergroup Bins|^ TYPE .*cg_' "../$name-functional.txt" | head -n 5
 }
-run_suite doi 34
+run_suite team-base 34
 report base
-run_suite doi_bonus 3
+run_suite team-bonus 3
 report full
 echo "Kết quả: $out"
 awk '$1=="Covergroups" && $2==3 && $NF+0>95 {ok=1}
