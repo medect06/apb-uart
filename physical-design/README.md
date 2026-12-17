@@ -1,6 +1,6 @@
 # Post-route layout · APB–UART Tiny Tapeout wrapper
 
-[Download the GDSII layout](https://github.com/medect06/apb-uart/raw/main/physical-design/gds/tt_um_hust_apb_uart.gds) · [Checksums](SHA256SUMS) · [Timing and layout review](../docs/physical-design.md) · [Power, performance and area](../docs/ppa.md)
+[Download the GDSII layout](https://github.com/medect06/apb-uart-asic/raw/main/physical-design/gds/tt_um_hust_apb_uart.gds) · [Checksums](SHA256SUMS) · [Timing and layout review](../docs/physical-design.md) · [Power, performance and area](../docs/ppa.md)
 
 These files come from the G7 `dien03` run on 2 December 2026. The top is [tt_um_hust_apb_uart](../rtl/tt_um_hust_apb_uart.v), including the SPI bridge and APB–UART core. The flow used LibreLane 3.0.14, Sky130A HD, a 1 × 1 tile and a 40 ns clock (25 MHz).
 

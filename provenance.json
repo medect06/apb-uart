@@ -5530,7 +5530,7 @@
   ],
   "external_evidence": [
     {
-      "url": "https://github.com/medect06/apb-uart/actions/runs/46761659390",
+      "url": "https://github.com/medect06/apb-uart-asic/actions/runs/46761659390",
       "observed_date": "2026-12-02",
       "scope": "Portable Icarus CI; both seeds completed1234, PASS1228, DIAGNOSTIC6; uploaded artifacts. Verified by orchestrator; distinct from TT physical-flow CI."
     }

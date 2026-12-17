@@ -1,10 +1,10 @@
-# APB UART RTL · V3
+# APB UART Controller with SPI Bridge — RTL Design, Verification & Physical Implementation on SKY130
 
 **[Questa team regression](verification/questa/README.md)** · 37/37 PASS · [367/367 functional bins](reports/coverage/fc-v3/full-functional.txt) · [187/187 statements and 115/115 branches](reports/coverage/fc-v3/full-code.txt) across six measured RTL modules. [Public-only results and scope](reports/coverage/README.md).
 
 **[Open the G7 layout](physical-design/README.md)** · [GDSII](physical-design/gds/tt_um_hust_apb_uart.gds) · [Routed netlist](physical-design/netlist/tt_um_hust_apb_uart.nl.v) · [DEF](physical-design/def/tt_um_hust_apb_uart.def) · [SDC](physical-design/sdc/tt_um_hust_apb_uart.sdc) · [SPEF](physical-design/spef/) · [SDF](physical-design/sdf/)
 
-A configurable UART peripheral in Verilog, with an APB4 register interface and a SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
+V3 is a configurable UART peripheral in Verilog, with an APB4 register interface and an SPI bridge for a Tiny Tapeout wrapper. This educational digital design project follows the path from register transfers and serial framing to simulation, formal equivalence and a local Sky130 layout.
 
 **Latest local reference, 15 December 2026:** APB core opt02, public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each (60/60); lab and hidden tests and full signoff remain pending. [Evidence](reports/g8-opt02-20261215/README.md).
 
@@ -128,7 +128,7 @@ make regression
 make controls
 ```
 
-The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenance and runs seeds 1/7 with uploaded logs. Hosted [run 46761659390](https://github.com/medect06/apb-uart/actions/runs/46761659390) passed both seeds with uploaded logs on 2 December 2026. Follow the repository’s [Actions runs](https://github.com/medect06/apb-uart/actions) for current status and artifacts. Portable CI is separate from the instructor’s TT physical-flow sign-off requirement. [Verification guide](docs/verification.md) explains coverage and what is excluded.
+The [CI workflow](.github/workflows/verify.yml) installs Icarus, checks provenance and runs seeds 1/7 with uploaded logs. Hosted [run 46761659390](https://github.com/medect06/apb-uart-asic/actions/runs/46761659390) passed both seeds with uploaded logs on 2 December 2026. Follow the repository’s [Actions runs](https://github.com/medect06/apb-uart-asic/actions) for current status and artifacts. Portable CI is separate from the instructor’s TT physical-flow sign-off requirement. [Verification guide](docs/verification.md) explains coverage and what is excluded.
 
 ## Results and evidence
 

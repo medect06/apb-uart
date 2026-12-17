@@ -96,7 +96,7 @@ Source: specification guide `#kiem-tra`.
 - [x] Local G7 reports Magic DRC 0, matching LVS and antenna 0: [metrics and warnings](../reports/timing/README.md).
 - [ ] **KLayout DRC was disabled/skipped**, so required KLayout DRC 0 is not established. XOR was also disabled.
 - [x] Approved wrapper electrical repair meets the measured three-/nine-corner limits; APB slew03 retains one clock-root fanout violation per corner (16 against 10), separate from wrapper closure.
-- [ ] Provide a green **TT physical-flow** GitHub Actions run tied to the final source. The [portable Icarus run 46761659390](https://github.com/medect06/apb-uart/actions/runs/46761659390) passed both seeds, but is a different flow and cannot satisfy this item.
+- [ ] Provide a green **TT physical-flow** GitHub Actions run tied to the final source. The [portable Icarus run 46761659390](https://github.com/medect06/apb-uart-asic/actions/runs/46761659390) passed both seeds, but is a different flow and cannot satisfy this item.
 - [ ] Complete all 10 section-E report items against the original rubric. The supplied guides identify E4 testplan, E5 simulation results and E7 critical-path analysis, but do not supply the complete ten-item list or its weighting.
 
 ## Scoring criteria found in the supplied files
