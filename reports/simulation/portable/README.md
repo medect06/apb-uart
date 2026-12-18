@@ -11,8 +11,8 @@ Each seed completed all **1,234/1,234 selected** variants, with zero missing/dup
 
 | Browse all real output | Observations | Expected plan | SPI subset |
 |---|---|---|---|
-| [Seed 1 logs](seed-1/) | [observations.csv](seed-1/observations.csv) | [expected.csv](seed-1/expected.csv) | [wrapper.csv](seed-1/wrapper.csv) |
-| [Seed 7 logs](seed-7/) | [observations.csv](seed-7/observations.csv) | [expected.csv](seed-7/expected.csv) | [wrapper.csv](seed-7/wrapper.csv) |
+| [Seed 1 logs](seed-1/) | [observations.csv](seed-1/observations.csv) | [expected.csv](shared/expected.csv) | [wrapper.csv](seed-1/wrapper.csv) |
+| [Seed 7 logs](seed-7/) | [observations.csv](seed-7/observations.csv) | [expected.csv](shared/expected.csv) | [wrapper.csv](seed-7/wrapper.csv) |
 
 Reproduce from the repository root:
 
@@ -21,4 +21,4 @@ make test SEED=1
 make test SEED=7
 ```
 
-Each `actual.csv` row has a precise reproduction command and log name. Compilation logs are included alongside the simulator logs. Snapshot paths were sanitized with the same path-only rule as historical evidence; [provenance](../../../provenance.json) preserves original/published hashes and counts. Future local outputs remain in ignored `verification/boundary/results/`.
+Each `actual.csv` row has a precise reproduction command and log name. Both seeds share the same [input plan and compilation logs](shared/). Snapshot paths were sanitized with the same path-only rule as historical evidence; [provenance](../../../provenance.json) preserves original/published hashes and counts. Future local outputs remain in ignored `verification/boundary/results/`.

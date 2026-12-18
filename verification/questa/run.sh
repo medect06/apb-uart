@@ -4,7 +4,7 @@ cd "$(dirname "$0")/../.."
 if [[ -n ${QUESTA_BIN:-} ]]; then export PATH="$QUESTA_BIN:$PATH"; fi
 for tool in vsim vlog vlib vcover make; do command -v "$tool"; done
 out=$(mktemp -d /tmp/apb-fc-v3.XXXXXXXX)
-echo "Kết quả: $out"
+echo "Results directory: $out"
 exec > >(tee "$out/run.log") 2>&1
 vsim -version
 cp -r rtl public-tests RTL_SHA256SUMS.txt "$out/"
@@ -48,7 +48,7 @@ run_suite team-base 34
 report base
 run_suite team-bonus 3
 report full
-echo "Kết quả: $out"
+echo "Results directory: $out"
 awk '$1=="Covergroups" && $2==3 && $NF+0>95 {ok=1}
      $1=="Covergroup" && $2=="Bins" && $3==367 {bins=1}
-     END {if (!(ok && bins)) {print "Cần kiểm tra lại báo cáo functional coverage"; exit 1}}' ../full-functional.txt
+     END {if (!(ok && bins)) {print "Functional coverage check failed. Inspect full-functional.txt."; exit 1}}' ../full-functional.txt

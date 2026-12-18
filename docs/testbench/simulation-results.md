@@ -1,10 +1,8 @@
-# Bước 6 · Kết quả E5
+# RTL simulation results · E5
 
-[Tổng quan](README.md) · [Yêu cầu](requirements.md) · [Testplan E4](test-plan.md) · [Assertion](assertions.md) · [Kết quả E5](simulation-results.md) · [Thử lỗi](mutation-testing.md)
+**37/37 tests passed with 1,447,484 checks.** V3, Questa Sim-64 2021.2_1, seed 1, 17 December 2026. Each row links to test source and the corresponding CSV. A [new run](../../verification/questa/README.md) writes logs under `public-tests/run_<TEST>_<SEED>/sim.log` in its output directory.
 
-**RTL V3 · Questa Sim-64 2021.2_1 · 17/12/2026 · 37/37 PASS · 1.447.484 phép kiểm.** Mã test liên kết tới mã nguồn. Cột cuối dẫn tới bảng kết quả đã đối chiếu với sim.log nội bộ. Khi [chạy lại](../../verification/questa/README.md), mỗi log nằm trong thư mục kết quả tại `public-tests/run_<TEST>_<SEED>/sim.log`.
-
-| Test | Seed | Số phép kiểm | Lỗi | Kết quả | Bảng gốc |
+| Test | Seed | Checks | Errors | Result | Evidence |
 |---|---|---|---|---|---|
 | [P1.1](../../public-tests/tb/tests/t_p1_1.sv) | 1 | 49 | 0 | PASS | [team-base](../../reports/coverage/fc-v3/team-base.csv#L2) |
 | [P1.2](../../public-tests/tb/tests/t_p1_2.sv) | 1 | 28 | 0 | PASS | [team-base](../../reports/coverage/fc-v3/team-base.csv#L3) |
@@ -44,10 +42,10 @@
 | [D-MATRIX-8](../../verification/questa/overlay/tb/tests/t_d_matrix.sv) | 1 | 6097 | 0 | PASS | [team-bonus](../../reports/coverage/fc-v3/team-bonus.csv#L3) |
 | [D-MATRIX-9](../../verification/questa/overlay/tb/tests/t_d_matrix.sv) | 1 | 4999 | 0 | PASS | [team-bonus](../../reports/coverage/fc-v3/team-bonus.csv#L4) |
 
-## Đọc giới hạn của phép đo
+## Measurement limits
 
-- **R65** · B4.06 kiểm cửa sổ của stop cuối ở nhiều pha. Cần xác nhận mốc lấy mẫu chính xác với đặc tả 1.2.
-- **R72** · B5.02 dịch thời điểm đọc RXDATA quanh sự kiện nhận byte mới. Sáu ca là DIAGNOSTIC vì cần xác định thứ tự ưu tiên khi hai sự kiện trùng nhau.
-- **R79** · Có thể xác định cạnh ACCESS của APB. Khi phải thăm dò STAT mới biết cờ nguồn đã đổi, thời điểm đổi thực nằm giữa hai lần quan sát. Cần tính khoảng này khi đánh giá giới hạn hai PCLK của IRQ.
+- **R65** checks the final stop window across several phase offsets. The precise reference instant in specification 1.2 needs confirmation.
+- **R72** shifts RXDATA reads around an incoming byte. Six B5.02 cases record behavior pending a definitive priority rule.
+- **R79** compares IRQ with a source flag observed through STAT. Polling leaves uncertainty about the exact flag transition when checking the two-PCLK bound.
 
-[Icarus seed 1](../../reports/simulation/portable/seed-1/actual.csv) và [seed 7](../../reports/simulation/portable/seed-7/actual.csv) có 1.228 PASS và 6 DIAGNOSTIC mỗi seed. B7.01 chạy 1.000 byte mỗi chiều. P7.1 của Questa chạy 100 byte mỗi chiều. Hai kết quả thuộc hai bộ kiểm thử riêng.
+The Icarus [seed 1](../../reports/simulation/portable/seed-1/actual.csv) and [seed 7](../../reports/simulation/portable/seed-7/actual.csv) runs each produced 1,228 passes and six diagnostics. Icarus B7.01 exchanges 1,000 bytes per direction. Questa P7.1 exchanges 100 per direction.

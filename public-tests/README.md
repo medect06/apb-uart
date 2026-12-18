@@ -13,7 +13,7 @@ make -C public-tests sim TEST=P1.1 SEED=1
 make -C public-tests regress SUITE=public SEEDS=1
 ```
 
-The regression prints the path to its summary CSV. Inspect each simulation log alongside the exit status. These commands exercise RTL. Gate-level runs additionally require a matching netlist and cell models. Post-route timing runs also require the corresponding SDF. See [G8 results](../reports/g8-opt02-20261215/README.md).
+The regression prints the path to its summary CSV. Inspect each simulation log alongside the exit status. These commands exercise RTL. Gate-level runs additionally require a matching netlist and cell models. Post-route timing runs also require the corresponding SDF. See [G8 results](../reports/g8/README.md).
 
 ## Read one test
 

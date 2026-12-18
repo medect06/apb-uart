@@ -1,0 +1,21 @@
+{
+  "base": "lab/gls/spi_place3_11",
+  "results": {
+    "tt_pass": 26,
+    "tt_checks": 361,
+    "ss_pass": 26,
+    "ss_checks": 361,
+    "ff_pass": 26,
+    "ff_checks": 361
+  },
+  "warnings": {
+    "vopt-2892": 3396,
+    "vopt-2685": 348,
+    "vopt-2718": 348,
+    "vsim-SDF-3438": 546
+  },
+  "incomplete": {
+    "(negedge RESET_B => Q) = (0, 0) : (IATE:01)": 14274
+  },
+  "matched": true
+}

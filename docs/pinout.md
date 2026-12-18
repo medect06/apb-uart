@@ -1,6 +1,6 @@
 # Tiny Tapeout pinout and SPI protocol
 
-[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/README.md)
 
 Top: `tt_um_hust_apb_uart`. System clock `clk` is 25 MHz in the archived physical run (40 ns period); `rst_n` is active-low asynchronous reset. `ena` is unused by this wrapper, rather than a clock gate.
 

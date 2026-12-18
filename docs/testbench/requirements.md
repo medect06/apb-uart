@@ -1,144 +1,144 @@
-# Bước 1 · Từ đặc tả đến phép kiểm
+# Verification requirements
 
-[Tổng quan](README.md) · [Yêu cầu](requirements.md) · [Testplan E4](test-plan.md) · [Assertion](assertions.md) · [Kết quả E5](simulation-results.md) · [Thử lỗi](mutation-testing.md)
+These 90 scenarios map the [V3 contract](../../SPEC.md) and course test plan to observable behavior. Group numbers below describe verification functions. The [G1–G9 milestones](../milestones.md) track project stages separately. The complete specification 1.2 was unavailable for clause-by-clause confirmation.
 
-Bảng tách hành vi thành 90 tình huống quan sát qua cổng hoặc thanh ghi. Cột mục tham chiếu hướng dẫn ET4030 và chú thích trong bộ kiểm thử. Chưa có toàn văn đặc tả 1.2 để xác nhận từng điều khoản. Các dòng có căn cứ “Bonus V3” mô tả tốc độ bổ sung. Xem [hợp đồng thiết kế](../../SPEC.md) và [bảng thanh ghi](../registers.md).
+Select a group link for stimulus, tests and observation limits.
 
 ## G1
 
-**Reset và thanh ghi** · 24 tình huống
+[Reset and registers tests](test-plan.md#g1)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R01 | 2 | Reset phần cứng | Giữ presetn thấp 5 PCLK | tx,rts_n,irq | 1,1,0 | Test P của thầy |
-| R02 | 2 | Không báo lỗi trong reset | Giữ presetn thấp | pslverr | 0 | Test P của thầy |
-| R03 | 2 | Không chèn chu kỳ chờ | Reset và truyền APB | pready | Luôn bằng 1 | Assertion khung gốc |
-| R04 | 2 | Nhả reset | Lấy mẫu từ chu kỳ thứ hai | rts_n | 0 khi RX sẵn sàng | Test P của thầy |
-| R05 | 2 | Reset khi TX hoạt động | Kéo reset lúc tx thấp | tx,STAT | Hủy truyền và về rảnh | Test biên V3 |
-| R06 | 2 | Reset khi RX hoạt động | Reset giữa khung | STAT,RXDATA | Không giữ dữ liệu dở dang | Test biên V3 |
-| R07 | 2 | Reset khi ngắt đang bật | Kéo reset lúc irq cao | irq,IER | Cả hai về 0 | Test biên V3 |
-| R08 | 4 | Reset TXDATA | Đọc 0x000 sau reset | PRDATA | 0 | Test P của thầy |
-| R09 | 4 | Reset RXDATA | Đọc 0x004 sau reset | PRDATA | 0 | Test P của thầy |
-| R10 | 4 | Reset CFG | Đọc 0x008 sau reset | PRDATA | 0 tương ứng 5N1 | Test P của thầy |
-| R11 | 4 | Đọc CTRL | Đọc 0x00C sau reset | PRDATA | 0 | Test P của thầy |
-| R12 | 4.5 | Reset STAT | Đọc 0x010 sau reset | PRDATA,PSLVERR | 0x01 và không lỗi | Hướng dẫn testplan 1.2 |
-| R13 | 4.3 | Reset BAUD | Đọc 0x014 sau reset | PRDATA | 0x900D | Test P của thầy |
-| R14 | 4 | Reset IER | Đọc 0x018 sau reset | PRDATA | 0 | Test P của thầy |
-| R15 | 5.1 | Giữ chọn giữa giao dịch | SETUP và ACCESS liên tiếp | PSEL,PENABLE,dữ liệu đọc | Mỗi giao dịch có SETUP riêng và trả đúng dữ liệu | Test biên V3 |
-| R16 | 5.1 | Dữ liệu đọc xác định | ACCESS hợp lệ | PRDATA | Không X hoặc Z | Assertion khung gốc |
-| R17 | 5.1 | Ghi TXDATA theo byte | 16 PSTRB trên 0x000 | Đọc TXDATA | Chỉ byte 0 có hiệu lực | Test D của đội |
-| R18 | 5.1 | Ghi CFG theo byte | 16 PSTRB trên 0x008 | Đọc CFG | Chỉ bit 6:0 khi lane 0 bật | Test D của đội |
-| R19 | 5.1 | Ghi BAUD theo byte | 16 PSTRB với giá trị hợp lệ | Đọc BAUD | Hai byte thấp đổi độc lập, bit cao đọc 0 | Test D của đội |
-| R20 | 5.1 | Ghi IER theo byte | 16 PSTRB trên 0x018 | Đọc IER | Chỉ bit 2:0 khi lane 0 bật | Test D của đội |
-| R21 | 5.1 | Không chọn byte | Ghi thanh ghi RW hợp lệ với PSTRB=0 | PSLVERR,đọc lại | Không lỗi và giữ nguyên | Test P của thầy |
-| R22 | 5.1 | Che bit dự trữ | Ghi mẫu toàn 1 vào các thanh ghi RW | Đọc vùng RFU | Các bit dự trữ đọc 0 | Test P của thầy |
-| R86 | 5.1 | Giữ tín hiệu từ SETUP sang ACCESS | Thực hiện ghi có PSTRB | PSEL,PENABLE,PADDR,PWRITE,PWDATA,PSTRB | Giữ chọn, điều khiển và dữ liệu ổn định | Assertion khung gốc |
-| R87 | 4 | Bit dự trữ CTRL | Ghi 0xFFFFFEFE, quét 16 mask | CTRL,STAT,tx,rts_n,irq | Đọc CTRL=0, không phát hoặc tạo ngắt | Test biên V3 |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R01 | 2 | Hold presetn low for five PCLK cycles → TX and RTS high, IRQ low | Course |
+| R02 | 2 | Check reset response → PSLVERR low | Course |
+| R03 | 2 | Observe reset and APB transfers → PREADY high throughout | Course assertion |
+| R04 | 2 | Sample from cycle two after release → RTS low when ready | Course |
+| R05 | 2 | Reset while TX is low → Abort transmission and return to idle | Boundary |
+| R06 | 2 | Reset during an RX frame → Discard the partial byte | Boundary |
+| R07 | 2 | Reset with IRQ asserted → Clear IRQ and IER | Boundary |
+| R08 | 4 | Read TXDATA after reset at 0x000 → Return zero | Course |
+| R09 | 4 | Read RXDATA after reset at 0x004 → Return zero | Course |
+| R10 | 4 | Read CFG after reset at 0x008 → Return zero (5N1) | Course |
+| R11 | 4 | Read CTRL after reset at 0x00C → Return zero | Course |
+| R12 | 4.5 | Read STAT after reset at 0x010 → Return 0x01 without error | Test plan 1.2 |
+| R13 | 4.3 | Read BAUD after reset at 0x014 → Return 0x900D | Course |
+| R14 | 4 | Read IER after reset at 0x018 → Return zero | Course |
+| R15 | 5.1 | Keep PSEL high between transfers → Separate SETUP for each transfer and correct reads | Boundary |
+| R16 | 5.1 | Perform a valid read ACCESS → PRDATA has no X or Z bits | Course assertion |
+| R17 | 5.1 | Sweep 16 strobes on TXDATA → Only lane 0 writes data | Team |
+| R18 | 5.1 | Sweep 16 strobes on CFG → Only lane 0 changes bits 6:0 | Team |
+| R19 | 5.1 | Sweep 16 strobes on valid BAUD values → Low bytes update independently, upper bits read zero | Team |
+| R20 | 5.1 | Sweep 16 strobes on IER → Only lane 0 changes bits 2:0 | Team |
+| R21 | 5.1 | Write valid RW fields with PSTRB=0 → No error or update | Course |
+| R22 | 5.1 | Write all ones to RW registers → Reserved bits read zero | Course |
+| R86 | 5.1 | Issue a strobed APB write → Hold selection, address, direction, data and strobes through ACCESS | Course assertion |
+| R87 | 4 | Write CTRL=0xFFFFFEFE across 16 masks → CTRL reads zero, no TX or IRQ | Boundary |
 
 ## G2
 
-**Lỗi APB** · 18 tình huống
+[APB errors tests](test-plan.md#g2)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R23 | 5.2 | Lỗi chỉ tại ACCESS | Theo dõi giao dịch có lỗi | PSLVERR,PSEL,PENABLE | PSLVERR cao kéo theo PSEL và PENABLE cao | Assertion khung gốc |
-| R24 | 5.2 E1 | Ngoài vùng | Truy cập 0x01C hoặc 0xFFF | PSLVERR | 1 | Test biên V3 |
-| R25 | 5.2 E1 | Địa chỉ lệch hàng | Truy cập 0x002 hoặc 0x005 | PSLVERR | 1 | Test biên V3 |
-| R26 | 5.2 E2 | RXDATA chỉ đọc | Ghi RXDATA khi giữ byte lỗi, kể cả PSTRB=0 | PSLVERR,STAT,RXDATA | Báo lỗi, giữ byte và cờ | Test D của đội |
-| R27 | 5.2 E2 | STAT chỉ đọc | Ghi STAT với nhiều PSTRB | PSLVERR,STAT | Báo lỗi, giữ trạng thái | Test D của đội |
-| R28 | 5.2 E3 | Không ghi đè khi TX bận | Ghi TXDATA lane 0 lúc tx_done=0 | PSLVERR,TXDATA | 1 và giữ dữ liệu cũ | Hướng dẫn testplan 1.2 |
-| R29 | 5.2 E3 | Không phát chồng | Ghi CTRL.start khi TX đang phát | PSLVERR,tx | 1, chỉ một khung xuất hiện | Test P của thầy |
-| R30 | 5.2 E3 | START bị che | Ghi CTRL=1 khi bận và PSTRB[0]=0 | PSLVERR | 0 | Test P của thầy |
-| R31 | 5.2 E3 | TXDATA bị che | Ghi TXDATA khi bận, không chọn lane 0 | PSLVERR,TXDATA | Không lỗi và không đổi | Test D của đội |
-| R32 | 5.2 E4 | Khóa CFG khi TX bận | Đang phát 9600, ghi CFG lane 0 | PSLVERR,CFG,tx | Lỗi, giữ CFG và khung hiện tại | Test D của đội |
-| R33 | 5.2 E4 | Khóa BAUD khi TX bận | Ghi lane 0 hoặc 1 trong khi phát | PSLVERR,BAUD,tx | Lỗi, giữ BAUD và khung hiện tại | Test D của đội |
-| R34 | 5.2 E4 | Khóa CFG khi RX bận | Đang nhận 0xC3, ghi CFG lane 0 | PSLVERR,CFG,RXDATA | Lỗi, giữ CFG, nhận đúng 0xC3 | Test D của đội |
-| R35 | 5.2 E4 | Khóa BAUD khi RX bận | Ghi BAUD lane hữu hiệu lúc rx_busy=1 | PSLVERR,BAUD | Lỗi, BAUD không đổi | Test D của đội |
-| R36 | 5.2 E4 | Lane ngoài trường | TX bận, ghi CFG mask E hoặc BAUD mask C | PSLVERR,đọc lại | Không lỗi và không đổi | Test D của đội |
-| R37 | 5.2 E3 | TX rảnh trong lúc RX bận | Ghi TXDATA khi chỉ RX bận | PSLVERR | 0 | Test D của đội |
-| R38 | 5.2 E5 | Phần nguyên bằng 0 | Ghi BAUD 0x0000 hoặc 0xF000 | PSLVERR,BAUD | 1, giữ cấu hình cũ | Test P của thầy |
-| R39 | 5.2 E5 | Kiểm sau ghép byte | Từ 0x900D ghi byte thấp bằng 0 | PSLVERR,BAUD | 1, vẫn 0x900D | Test P của thầy |
-| R40 | 5.2 E5 | Không báo lỗi giả | Từ 0x0100 ghi byte thấp bằng 0 | PSLVERR,BAUD | 0, vẫn 0x0100 | Test P của thầy |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R23 | 5.2 | Monitor an error response → PSLVERR requires PSEL and PENABLE | Course assertion |
+| R24 | 5.2 E1 | Access 0x01C or 0xFFF → Reject out-of-range addresses | Boundary |
+| R25 | 5.2 E1 | Access 0x002 or 0x005 → Reject misaligned addresses | Boundary |
+| R26 | 5.2 E2 | Write RXDATA while holding an errored byte, including zero strobes → Reject write and retain byte and flags | Team |
+| R27 | 5.2 E2 | Write STAT with multiple strobes → Reject write and preserve status | Team |
+| R28 | 5.2 E3 | Write TXDATA lane 0 while transmitting → Reject write and preserve data | Test plan 1.2 |
+| R29 | 5.2 E3 | Issue START during TX → Reject command and emit only one frame | Course |
+| R30 | 5.2 E3 | Request START during TX with lane 0 masked → No error | Course |
+| R31 | 5.2 E3 | Write TXDATA during TX with lane 0 masked → No error or update | Team |
+| R32 | 5.2 E4 | Write CFG lane 0 while transmitting at 9600 baud → Reject write and preserve configuration and frame | Team |
+| R33 | 5.2 E4 | Write BAUD lane 0 or 1 during TX → Reject write and preserve divider and frame | Team |
+| R34 | 5.2 E4 | Write CFG lane 0 while receiving 0xC3 → Reject write, preserve CFG and receive 0xC3 | Team |
+| R35 | 5.2 E4 | Write a selected BAUD lane during RX → Reject write and preserve divider | Team |
+| R36 | 5.2 E4 | Write CFG with mask E or BAUD with mask C during TX → No error or update | Team |
+| R37 | 5.2 E3 | Write TXDATA while only RX is busy → Accept write | Team |
+| R38 | 5.2 E5 | Write BAUD=0x0000 or 0xF000 → Reject zero integer divisor and keep old value | Course |
+| R39 | 5.2 E5 | Clear low BAUD byte from 0x900D → Reject merged divisor and keep 0x900D | Course |
+| R40 | 5.2 E5 | Clear low BAUD byte from 0x0100 → Accept and retain 0x0100 | Course |
 
 ## G3
 
-**Phát UART** · 13 tình huống
+[Transmission tests](test-plan.md#g3)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R41 | 6.1 | Ghi chưa phát | Chỉ ghi TXDATA, không START | tx,STAT | Đường phát rảnh | Test biên V3 |
-| R42 | 6.1 | Độ dài dữ liệu | Phát mẫu 0x55 với 5–8 bit | tx giải mã | Đúng số bit, LSB trước | Hướng dẫn testplan 1.2 |
-| R43 | 6.1 | Cắt bit cao khi phát | Phát 0x41 và 0x80 ở 6 bit | tx và parity | Chỉ 6 bit thấp tham gia | Test D của đội |
-| R44 | 6.1 | Parity phát | Quét N/O/E với mẫu 0x00,0xFF,0x96 | tx | Đúng sự hiện diện và giá trị parity | Test biên V3 |
-| R45 | 6.3 | Đủ stop bit | Phát với 1 và 2 stop | tx,STAT.tx_done | Không hoàn thành sớm | Test P của thầy |
-| R46 | 4.3 | Sai số baud TX | 24 dạng × 7 baud bắt buộc | Sườn tx | Sai số ≤1% có tính lượng tử PCLK theo checker | Hướng dẫn testplan 1.2 |
-| R47 | 4.3 | Ba tốc độ cộng điểm | 230400, 460800, 921600 baud | tx | Mỗi baud có 24 khung TX đạt | Bonus V3 |
-| R48 | 4.3 | Biên bộ chia | Thử 0x0001,0xF001,0xB00D,0x0FFF,0xFFFF | Khoảng sườn tx | Khớp 16 × phần nguyên + phần lẻ theo PCLK | Test biên V3 |
-| R49 | 6.3 | Chờ CTS | START khi cts_n=1 | tx,tx_done | Không phát và tx_done=0 | Test P của thầy |
-| R50 | 6.3 | Nhả CTS | Đổi cts_n về 0 khi có lệnh chờ | tx | Phát đúng khung đã yêu cầu | Test P của thầy |
-| R51 | 6.3 | CTS đổi giữa khung | Kéo cts_n lên khi đang truyền | tx | Hoàn tất khung | Test P của thầy |
-| R52 | 6.1 | Vô hiệu TX | CFG=0x23, ghi START | tx,STAT | Không phát, STAT=0x11 | Test biên V3 |
-| R88 | 4.3 | Đổi tốc độ khi rảnh | Ghi BAUD=0x800D giữa hai khung 8N1 | Khoảng cách sườn tx | Từ 217 sang 216 PCLK mỗi bit | Test biên V3 |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R41 | 6.1 | Write TXDATA without START → TX stays idle | Boundary |
+| R42 | 6.1 | Send 0x55 with 5–8 data bits → Correct width, LSB first | Test plan 1.2 |
+| R43 | 6.1 | Send 0x41 and 0x80 in six-bit mode → Data and parity use only low six bits | Team |
+| R44 | 6.1 | Send 0x00, 0xFF and 0x96 with N/O/E → Match parity presence and value | Boundary |
+| R45 | 6.3 | Send with one or two stop bits → No early tx_done | Course |
+| R46 | 4.3 | Sweep 24 formats at seven required rates → TX baud error ≤1% with checker clock quantization | Test plan 1.2 |
+| R47 | 4.3 | Transmit at 230400, 460800 and 921600 baud → 24 valid formats per rate | Extended rate |
+| R48 | 4.3 | Try 0x0001, 0xF001, 0xB00D, 0x0FFF and 0xFFFF → Bit period matches 16 × integer + fraction in PCLK cycles | Boundary |
+| R49 | 6.3 | Start with cts_n high → Wait with TX idle and tx_done low | Course |
+| R50 | 6.3 | Lower cts_n while a start is pending → Send the requested frame | Course |
+| R51 | 6.3 | Raise cts_n mid-frame → Complete the frame | Course |
+| R52 | 6.1 | Set CFG=0x23 and request START → No transmission, STAT=0x11 | Boundary |
+| R88 | 4.3 | Write BAUD=0x800D between two 8N1 frames → Bit period changes from 217 to 216 PCLK cycles | Boundary |
 
 ## G4
 
-**Nhận UART** · 14 tình huống
+[Reception tests](test-plan.md#g4)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R53 | 6.2 | RX danh định | 24 dạng × 7 tốc độ, delta=0 | RXDATA,STAT | Đúng byte đã che bit cao, không lỗi | Hướng dẫn testplan 1.2 |
-| R54 | 6.2 | RX chậm | Cùng ma trận, phía gửi −2% | RXDATA,STAT | Nhận đúng và không báo lỗi | Hướng dẫn testplan 1.2 |
-| R55 | 6.2 | RX nhanh | Cùng ma trận, phía gửi +2% | RXDATA,STAT | Nhận đúng và không báo lỗi | Hướng dẫn testplan 1.2 |
-| R56 | 6.2 | RX cộng điểm | 24 dạng × 3 baud bonus × 3 độ lệch | RXDATA,STAT | 216 tổ hợp RX đạt | Bonus V3 |
-| R57 | 6.2 | Loại xung ngắn | Kéo RX thấp 0,30 bit khi rảnh | STAT | Không rx_done hay rx_busy ở điểm kiểm | Test P của thầy |
-| R58 | 6.2 | Sát ngưỡng nhiễu | Kéo RX thấp 0,39 bit khi rảnh | STAT | Không hình thành khung | Hướng dẫn testplan 1.2 |
-| R59 | 6.2 | Lỗi parity | Đảo parity ở chế độ chẵn và lẻ | RXDATA,STAT | Byte vẫn lưu, parity_err=1 | Test P của thầy |
-| R60 | 6.2 | Lỗi stop đầu | Đưa stop đầu về 0 | STAT.frame_err | 1 | Test P của thầy |
-| R61 | 6.2 | Lỗi stop thứ hai | Khung 8E2 với stop thứ hai thấp | STAT.frame_err | 1 | Test D của đội |
-| R62 | 6.2 | Hai lỗi đồng thời | Sai parity và stop | STAT,RXDATA | Giữ cả hai cờ và byte | Test D của đội |
-| R63 | 6.2 | Vô hiệu RX | CFG=0x43, gửi 0x96 | STAT,rts_n | STAT=0x21, RTS cao | Test biên V3 |
-| R64 | 6.2 | Bật lại RX | CFG=3 sau vô hiệu, gửi 0x69 | RXDATA,rts_n | Sẵn sàng và nhận đúng byte | Test biên V3 |
-| R65 | 6.2 | Thời điểm kết thúc RX | 8N1 và 8N2 ở nhiều pha cạnh | STAT.rx_done | Đối chiếu cửa sổ stop cuối, cần xác nhận mốc chuẩn | Test biên V3 |
-| R89 | 6.2 | Hai khung liền nhau | 8E2, gửi 0x35 rồi byte đảo, đọc kịp byte đầu | RXDATA,STAT | Đủ hai byte đúng thứ tự, không tràn | Test biên V3 |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R53 | 6.2 | Receive 24 formats at seven rates with zero offset → Correct masked byte without errors | Test plan 1.2 |
+| R54 | 6.2 | Repeat with sender 2% slow → Correct byte without errors | Test plan 1.2 |
+| R55 | 6.2 | Repeat with sender 2% fast → Correct byte without errors | Test plan 1.2 |
+| R56 | 6.2 | Receive 24 formats at three extra rates and three offsets → 216 correct combinations | Extended rate |
+| R57 | 6.2 | Pulse RX low for 0.30 bit while idle → Neither rx_done nor rx_busy at the sample | Course |
+| R58 | 6.2 | Pulse RX low for 0.39 bit while idle → No frame | Test plan 1.2 |
+| R59 | 6.2 | Invert odd and even parity → Store byte with parity_err | Course |
+| R60 | 6.2 | Drive first stop bit low → Set frame_err | Course |
+| R61 | 6.2 | Drive second stop bit low in 8E2 → Set frame_err | Team |
+| R62 | 6.2 | Corrupt parity and stop together → Keep both error flags and byte | Team |
+| R63 | 6.2 | Set CFG=0x43 and send 0x96 → STAT=0x21, RTS high | Boundary |
+| R64 | 6.2 | Re-enable RX with CFG=3 and send 0x69 → Ready, byte received correctly | Boundary |
+| R65 | 6.2 | Sweep 8N1 and 8N2 edge phases → Compare rx_done with the final stop window, exact bound open | Boundary |
+| R89 | 6.2 | Send 0x35 then its complement in 8E2, reading the first byte promptly → Both bytes in order without overrun | Boundary |
 
 ## G5
 
-**Overrun và RTS** · 7 tình huống
+[Overrun and RTS tests](test-plan.md#g5)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R66 | 6.2 | Tràn bộ nhận | Hai khung không đọc giữa chừng | STAT,RXDATA | overrun=1, giữ byte đầu | Test P của thầy |
-| R67 | 6.2 | Cờ gắn với byte đầu | A lỗi parity, B lỗi stop khi chưa đọc A | STAT,RXDATA | Giữ lỗi A và overrun, không lấy lỗi B | Test D của đội |
-| R68 | 4.5 | Xóa cờ khi đọc | Đọc RXDATA rồi STAT ngay sau | STAT | rx_done,parity_err,frame_err,overrun về 0 | Test P của thầy |
-| R69 | 6.4 | Sẵn sàng nhận | RX bật và không giữ byte | rts_n | 0 | Hướng dẫn testplan 1.2 |
-| R70 | 6.4 | Báo đầy | Nhận xong, chưa đọc | rts_n | 1 khi có byte chờ | Hướng dẫn testplan 1.2 |
-| R71 | 6.4 | Nhả sau đọc | Đọc RXDATA khi RX bật | rts_n | Trở về 0 | Test P của thầy |
-| R72 | 6.2 | Đọc gần lúc nhận xong | Dịch ACCESS đọc qua 6 độ lệch | STAT,RXDATA | Ghi hành vi, cần quy tắc ưu tiên để chấm | Test biên V3 |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R66 | 6.2 | Receive two frames without a read → Keep first byte and set overrun | Course |
+| R67 | 6.2 | Receive parity error A then stop error B before reading → Keep A flags and overrun, discard B flags | Team |
+| R68 | 4.5 | Read RXDATA then STAT → Clear rx_done and all receive error flags | Course |
+| R69 | 6.4 | Enable RX with no stored byte → RTS low | Test plan 1.2 |
+| R70 | 6.4 | Leave a byte unread → RTS high | Test plan 1.2 |
+| R71 | 6.4 | Read RXDATA with RX enabled → RTS returns low | Course |
+| R72 | 6.2 | Shift RXDATA read ACCESS across six receive offsets → Record priority when read and receive overlap | Boundary |
 
 ## G6
 
-**Ngắt và reset mềm** · 11 tình huống
+[Interrupts and software reset tests](test-plan.md#g6)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R73 | 7 | IRQ TX | Bật IER bit 0 lúc TX xong | irq | Lên theo tx_done | Test P của thầy |
-| R74 | 7 | IRQ RX | Bật IER bit 1 và nhận byte | irq,RXDATA | Ngắt khi đầy, hạ sau đọc | Test D của đội |
-| R75 | 7 | IRQ lỗi parity | Chỉ bật IER_ERR, gây sai parity | irq | Lên rồi hạ sau đọc | Test D của đội |
-| R76 | 7 | IRQ lỗi frame | Chỉ bật IER_ERR, gây sai stop | irq | Lên rồi hạ sau đọc | Test D của đội |
-| R77 | 7 | IRQ lỗi overrun | Chỉ bật IER_ERR, gửi hai byte chưa đọc | irq | Lên rồi hạ sau đọc | Test D của đội |
-| R78 | 7 | Che nguồn ngắt | 5 nguồn × 8 mặt nạ IER | irq | Khớp OR các nguồn được cho phép | Test biên V3 |
-| R79 | 7 | Mốc đáp ứng IRQ | So thời điểm IRQ với cờ nguồn quan sát qua STAT | irq,STAT | Kiểm giới hạn hai PCLK, còn sai số do thăm dò | Test biên V3 |
-| R80 | 6.5 | Khôi phục sau reset mềm | Đổi cấu hình, ghi CTRL bit 8 lane 1 | CFG,BAUD,IER,TXDATA | Giá trị reset, truy cập từ chu kỳ thứ ba | Test P của thầy |
-| R81 | 6.5 | Ưu tiên reset | CTRL=0x101 khi rảnh | tx,STAT | Không phát và STAT=1 | Test D của đội |
-| R82 | 6.5 | Reset giữa TX | CTRL=0x101 khi phát 0x55 | tx,STAT | Hủy khung, về rảnh, phát lại được | Test D của đội |
-| R83 | 6.5 | Reset giữa RX | Reset lúc nhận 0xFF, sau đó gửi 0x5A | STAT,RXDATA | Bỏ khung dở và nhận đúng khung sau | Test D của đội |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R73 | 7 | Enable IER bit 0 when TX completes → IRQ follows tx_done | Course |
+| R74 | 7 | Enable IER bit 1 and receive a byte → Assert IRQ then clear after read | Team |
+| R75 | 7 | Enable only error IRQ and corrupt parity → Assert IRQ then clear after read | Team |
+| R76 | 7 | Enable only error IRQ and corrupt stop → Assert IRQ then clear after read | Team |
+| R77 | 7 | Enable only error IRQ and cause overrun → Assert IRQ then clear after read | Team |
+| R78 | 7 | Sweep five sources and eight IER masks → IRQ equals the OR of enabled events | Boundary |
+| R79 | 7 | Compare IRQ with flags observed in STAT → Evaluate two-cycle limit with polling uncertainty | Boundary |
+| R80 | 6.5 | Change settings then write CTRL bit 8 on lane 1 → Restore defaults and check access from cycle three | Course |
+| R81 | 6.5 | Write CTRL=0x101 while idle → Reset takes priority, no TX, STAT=1 | Team |
+| R82 | 6.5 | Write CTRL=0x101 during TX of 0x55 → Abort, return to idle and permit retransmission | Team |
+| R83 | 6.5 | Reset while receiving 0xFF then send 0x5A → Discard partial frame and receive next byte | Team |
 
 ## G7
 
-**Song công** · 3 tình huống
+[Full duplex tests](test-plan.md#g7)
 
-| ID | Mục | Yêu cầu | Kích thích | Quan sát | Kỳ vọng | Căn cứ |
-|---|---|---|---|---|---|---|
-| R84 | 1,6 | Song công công khai | 100 ký tự mỗi chiều, 8N1 115200 | tx,RXDATA | Hai chuỗi khớp dữ liệu gửi | Test P của thầy |
-| R85 | 1,6 | Song công dài | 1.000 ký tự mỗi chiều, 8N1 115200 | tx,RXDATA | Cả hai chiều đủ và đúng thứ tự | Hướng dẫn testplan 1.2 |
-| R90 | 1,6 | Song công lệch pha | 32 byte mỗi chiều với 3 pha bắt đầu RX | tx,RXDATA | Không mất hay đảo byte | Test biên V3 |
+| ID | Section | Expected behavior | Basis |
+|---|---|---|---|
+| R84 | 1,6 | Exchange 100 bytes each way in 8N1 at 115200 baud → Match both streams | Course |
+| R85 | 1,6 | Exchange 1,000 bytes each way in 8N1 at 115200 baud → Match both streams in order | Test plan 1.2 |
+| R90 | 1,6 | Exchange 32 bytes each way at three RX start phases → No loss or reordering | Boundary |

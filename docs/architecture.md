@@ -1,6 +1,6 @@
 # Architecture
 
-[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/README.md)
 
 The source-of-truth implementation is the ten V3 `.v` files under `rtl/`. There are two integration tops:
 
@@ -32,3 +32,27 @@ IRQ is a registered level OR of enabled TX-done, RX-done and receive-error condi
 ## Clock-domain boundary
 
 External RX/CTS and SPI pins are sampled through two-flop synchronizers. SPI edge detection runs in the system-clock domain. The SPI host must leave sufficient time for sampling and APB completion; the bridge is not an asynchronous high-speed SPI engine. These synchronizers reduce metastability propagation; neither RTL simulation nor digital timing proof measures analog MTBF.
+
+## Signal flow
+
+The APB master is external on the direct top. On the wrapper, the SPI bridge generates the same transactions.
+
+```mermaid
+flowchart LR
+  SPI["CS, SCLK, MOSI"] --> Bridge[spi2apb]
+  Bridge --> MISO
+  Bridge <-->|APB| Regs["apb_regs + uart_apb_decode"]
+  CPU["Direct master"] <-->|APB| Regs
+  Regs -->|div_int, div_frac| Baud[baud_gen]
+  Baud -->|tick| TX[uart_tx]
+  Baud -->|tick| RX[uart_rx]
+  Regs -->|start, tx_data, CFG| TX
+  TX -->|tx_done| Regs
+  Regs -->|CFG, rx_done| RX
+  RX -->|rx_data, rx_valid, flags| Regs
+  CTS["cts_n"] --> Sync1["2 FF"] --> TX
+  In["rx"] --> Sync2["2 FF"] --> RX
+  TX --> Out["tx"]
+  RX --> RTS["rts_n"]
+  Regs --> IRQ["irq"]
+```
