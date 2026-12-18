@@ -1,14 +1,13 @@
-# Evidence index
+# Verification and implementation reports
 
-Each directory holds actual output from a specific verification stage, rather than a replacement narrative.
+| Stage | Results | Scope |
+|---|---|---|
+| G2 | [Lint](lint/README.md) | Both RTL tops |
+| G3 | [Simulation](simulation/README.md) · [Coverage](coverage/README.md) | Public baseline and expanded V3 tests |
+| G4 | [Gate-level tests](simulation/netlist-public/README.md) | Synthesized APB core without post-route SDF |
+| G6 | [Timing](g6/README.md) · [Equivalence](formal/README.md) | Pre-route STA and proof records |
+| G7 | [Timing and power](g7/README.md) · [Physical views](../physical-design/README.md) | Routed Tiny Tapeout wrapper, `place3` |
+| G8 | [Timing simulation](g8/README.md) | APB core `eco3` and wrapper `place3` |
+| G9 | [Physical checks](g9/README.md) | Wrapper DRC, LVS and antenna checks |
 
-| Start here | Contents |
-|---|---|
-| [G8 opt02](g8-opt02-20261215/README.md) | Approved local APB core reference: public P suite 60/60; lab acceptance pending |
-| [Lint](lint/README.md) | Actual V3 Verilator logs for both tops |
-| [Simulation](simulation/README.md) | 67 original Questa per-test log/status/exit-code triplets and CSVs; separate portable snapshots |
-| [Coverage](coverage/README.md) | Genuine Questa code/FSM text reports, plus precise aggregate scope |
-| [Formal](formal/README.md) | Full EQY logs for both V3 top modules |
-| [Timing](timing/README.md) | Nine-corner post-route summaries, metrics, flow log and detailed STA evidence |
-
-Archived commercial-tool results include runs from 1 December 2026; the opt02 local reference is dated 15 December 2026. Newly generated portable Icarus results have their own tool/version/seed records. Source identity is [V3](../RTL_SHA256SUMS.txt). [provenance.json](../provenance.json) identifies every copied artifact with original and published SHA-256 and path-substitution counts. See [sanitization/rights](../docs/attribution.md).
+Run `make check` from the repository root to check the published hashes, test counts and timing data. The [provenance record](../provenance.json) identifies the supplied files and their published copies. Replaying the complete physical flow requires the external toolchain and PDK.

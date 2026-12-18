@@ -1,0 +1,21 @@
+{
+  "base": "lab/gls/eco3_final",
+  "results": {
+    "ff_pass": 20,
+    "ff_checks": 565688,
+    "tt_pass": 20,
+    "tt_checks": 565688,
+    "ss_pass": 20,
+    "ss_checks": 565688
+  },
+  "warnings": {
+    "vopt-2892": 2457,
+    "vopt-2685": 288,
+    "vopt-2718": 288,
+    "vsim-SDF-3438": 1200
+  },
+  "incomplete": {
+    "(negedge RESET_B => Q) = (0, 0) : (IATE:01)": 6360
+  },
+  "matched": true
+}

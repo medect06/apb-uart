@@ -1,10 +1,10 @@
 # Verification guide
 
-[Testbench walkthrough in Vietnamese](testbench/README.md) · [Requirements](testbench/requirements.md) · [Test plan](testbench/test-plan.md) · [Mutation checks](testbench/mutation-testing.md)
+[Testbench walkthrough](testbench/README.md) · [Requirements](testbench/requirements.md) · [Test plan](testbench/test-plan.md) · [Mutation checks](testbench/mutation-testing.md)
 
 [Questa team regression](../verification/questa/README.md) · [37-test functional and code coverage](../reports/coverage/README.md) · [matrix source](../verification/questa/overlay/tb/tests/t_d_matrix.sv)
 
-[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/latest-20261202/README.md)
+[Design contract](../SPEC.md) · [Reading paths and code map](../README.md#how-to-read-this-project) · [Latest evidence](../reports/README.md)
 
 ## Reproducible portable suite
 
@@ -45,16 +45,8 @@ Every run prints its unique folder under `verification/boundary/results/`:
 
 These local files may contain local paths and are ignored by Git. Committed [portable run evidence](../reports/simulation/portable/README.md) is a separately sanitized snapshot with hashes. The CI configuration uploads local output for each seed; this is separate from the archived commercial-tool results below.
 
-## Historical tool evidence
+## Archived verification results
 
-The [simulation index](../reports/simulation/README.md) contains original result content for 20 public RTL tests, 20 successful synthesized-netlist tests and 27 team tests, all seed 1. Every test has its actual `sim.log`, `sim.status` and `vsim.rc`, checked against the corresponding CSV. The [public sources](../public-tests/README.md) are included. Simulator work databases are omitted.
+The [public simulation logs](../reports/simulation/README.md) cover 20 tests on RTL and the same 20 on the synthesized APB core at seed 1. The [team run](testbench/simulation-results.md) adds 17 tests to those 20 public cases. The [coverage report](../reports/coverage/README.md) separates six instrumented RTL modules from the testbench.
 
-[Coverage reports](../reports/coverage/README.md) come from genuine Questa `vcover` reports, not Icarus coverage. The reported RTL aggregate sums bins over six instrumented RTL modules; raw files also contain teacher testbench units and their tool-generated statistics. Those statistics do not publish their source code.
-
-[Formal logs](../reports/formal/README.md) record historical EQY equivalence against synthesized mapped netlists. [Timing reports](../reports/timing/README.md) record a separate local physical run. Portable simulation does not rerun these tool flows or establish physical sign-off.
-
-## Latest timing GLS · 2 December
-
-Historical 2 December result: APB `slew03`, user local Questa Sim-64 2021.2_1, original public P suite seed 1 with timing checks enabled: **TT 20/20, SS 20/20, FF 11/20**. All 60 cases annotate 1089 timing checks. Eight FF failures are timing-only at CTS/RX first synchronizer stages; P7.1 adds X propagation and 301783 functional errors. [Actual logs/status/rc, annotation, failure classification](../reports/latest-20261202/g8/README.md). Local runs are reference evidence; official lab acceptance pending. Wrapper supplemental tests have separate limited sampling-window acceptance. Historical G4 public netlist results are not routed/SDF GLS. No RTL/TB/runner behavior was changed by this documentation update.
-
-Latest APB core opt02 local reference (15 December): public P seed 1, Questa 2021.2_1, FF/TT/SS 20/20 each. Lab acceptance, hidden tests and full signoff remain pending. [Evidence](../reports/g8-opt02-20261215/README.md).
+[EQY](../reports/formal/README.md) checks functional equivalence. The [pre-route timing reference](../reports/g6/README.md) and [routed measurements](physical-design.md) use different netlists. The [post-route simulation results](../reports/g8/README.md) separate the direct APB and SPI wrapper builds.

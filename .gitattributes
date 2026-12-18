@@ -5,3 +5,6 @@ RTL_SHA256SUMS.txt linguist-generated=true
 PUBLISH_FILES.txt linguist-generated=true
 # HDL source lists are not Fortran source code.
 rtl/files.f linguist-detectable=false
+physical-design/** linguist-generated=true -whitespace
+physical-design/README.md linguist-generated=false !whitespace
+reports/g9/*.txt -whitespace

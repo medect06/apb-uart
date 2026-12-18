@@ -995,48 +995,6 @@ module tt_um_hust_apb_uart (clk,
  wire clknet_5_29__leaf_clk;
  wire clknet_5_30__leaf_clk;
  wire clknet_5_31__leaf_clk;
- wire eco_net_clock_west;
- wire eco_net_clock_east;
- wire eco_net_load_1;
- wire eco_net_load_2;
- wire eco_net_load_3;
- wire eco_net_load_4;
- wire eco_net_load_5;
- wire eco_net_load_6;
- wire eco_net_load_7;
- wire eco_net_load_8;
- wire eco_net_load_9;
- wire eco_net_load_10;
- wire eco_net_load_11;
- wire eco_net_load_12;
- wire eco_net_load_13;
- wire eco_net_load_14;
- wire eco_net_load_15;
- wire eco_net_load_16;
- wire eco_net_load_17;
- wire eco_net_load_18;
- wire eco_net_load_19;
- wire eco_net_load_20;
- wire eco_net_load_21;
- wire eco_net_load_22;
- wire eco_net_load_23;
- wire eco_net_load_24;
- wire eco_net_load_25;
- wire eco_net_load_26;
- wire eco_net_load_27;
- wire eco_net_load_28;
- wire eco_net_load_29;
- wire eco_net_load_30;
- wire eco_net_load_31;
- wire eco_net_nor_32;
- wire eco_net_nor_33;
- wire eco_net_nor_34;
- wire eco_net_nor_35;
- wire eco_net_nor_36;
- wire eco_net_nor_37;
- wire eco_net_nor_38;
- wire eco_net_nor_39;
- wire eco_net_nor_40;
  wire net100;
  wire net101;
  wire net102;
@@ -1209,425 +1167,495 @@ module tt_um_hust_apb_uart (clk,
  wire net269;
  wire net270;
  wire net271;
+ wire net272;
+ wire eco_clk0_net;
+ wire eco_clk1_net;
+ wire eco_auxfanout37_net;
+ wire eco_aux_1184__net;
+ wire eco_aux_1097__net;
+ wire eco_async_rx_net;
 
- sky130_fd_sc_hd__diode_2 ANTENNA_1 (.DIODE(_0426_));
- sky130_fd_sc_hd__diode_2 ANTENNA_10 (.DIODE(net38));
- sky130_fd_sc_hd__diode_2 ANTENNA_11 (.DIODE(net68));
- sky130_fd_sc_hd__diode_2 ANTENNA_12 (.DIODE(net68));
- sky130_fd_sc_hd__diode_2 ANTENNA_13 (.DIODE(eco_net_nor_36));
- sky130_fd_sc_hd__diode_2 ANTENNA_14 (.DIODE(_0473_));
- sky130_fd_sc_hd__diode_2 ANTENNA_15 (.DIODE(_0473_));
- sky130_fd_sc_hd__diode_2 ANTENNA_16 (.DIODE(_0163_));
- sky130_fd_sc_hd__diode_2 ANTENNA_17 (.DIODE(_0274_));
- sky130_fd_sc_hd__diode_2 ANTENNA_18 (.DIODE(_0562_));
- sky130_fd_sc_hd__diode_2 ANTENNA_19 (.DIODE(_0610_));
- sky130_fd_sc_hd__diode_2 ANTENNA_2 (.DIODE(_0440_));
- sky130_fd_sc_hd__diode_2 ANTENNA_20 (.DIODE(_0611_));
- sky130_fd_sc_hd__diode_2 ANTENNA_21 (.DIODE(\u_apb_uart_core.u_uart_tx.state[2] ));
- sky130_fd_sc_hd__diode_2 ANTENNA_22 (.DIODE(\u_spi2apb.data_shift[13] ));
- sky130_fd_sc_hd__diode_2 ANTENNA_23 (.DIODE(net32));
- sky130_fd_sc_hd__diode_2 ANTENNA_24 (.DIODE(net73));
- sky130_fd_sc_hd__diode_2 ANTENNA_25 (.DIODE(clknet_5_21__leaf_clk));
- sky130_fd_sc_hd__diode_2 ANTENNA_3 (.DIODE(_0565_));
- sky130_fd_sc_hd__diode_2 ANTENNA_4 (.DIODE(\u_spi2apb.cmd[5] ));
- sky130_fd_sc_hd__diode_2 ANTENNA_5 (.DIODE(\u_spi2apb.cmd[7] ));
- sky130_fd_sc_hd__diode_2 ANTENNA_6 (.DIODE(\u_spi2apb.data_shift[2] ));
- sky130_fd_sc_hd__diode_2 ANTENNA_7 (.DIODE(net3));
- sky130_fd_sc_hd__diode_2 ANTENNA_8 (.DIODE(net17));
- sky130_fd_sc_hd__diode_2 ANTENNA_9 (.DIODE(net27));
+ sky130_fd_sc_hd__diode_2 ANTENNA_1 (.DIODE(ui_in[2]));
+ sky130_fd_sc_hd__diode_2 ANTENNA_2 (.DIODE(\u_spi2apb.u_mosi_sync.sync_ff ));
  sky130_fd_sc_hd__decap_3 FILLER_0_113 ();
- sky130_fd_sc_hd__decap_3 FILLER_0_141 ();
- sky130_fd_sc_hd__fill_2 FILLER_0_213 ();
- sky130_fd_sc_hd__fill_2 FILLER_0_253 ();
- sky130_fd_sc_hd__decap_3 FILLER_0_276 ();
- sky130_fd_sc_hd__fill_1 FILLER_0_279 ();
- sky130_fd_sc_hd__fill_2 FILLER_0_3 ();
- sky130_fd_sc_hd__decap_3 FILLER_0_36 ();
- sky130_fd_sc_hd__fill_2 FILLER_0_54 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_12 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_137 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_15 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_18 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_21 ();
+ sky130_fd_sc_hd__fill_1 FILLER_0_217 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_0_27 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_275 ();
+ sky130_fd_sc_hd__fill_2 FILLER_0_278 ();
+ sky130_fd_sc_hd__fill_2 FILLER_0_281 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_29 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_3 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_32 ();
+ sky130_fd_sc_hd__fill_2 FILLER_0_333 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_35 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_44 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_47 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_50 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_53 ();
  sky130_fd_sc_hd__fill_2 FILLER_0_57 ();
- sky130_fd_sc_hd__fill_1 FILLER_0_83 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_120 ();
- sky130_fd_sc_hd__fill_2 FILLER_10_138 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_6 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_81 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_85 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_9 ();
+ sky130_fd_sc_hd__decap_3 FILLER_0_99 ();
  sky130_fd_sc_hd__decap_3 FILLER_10_141 ();
  sky130_fd_sc_hd__fill_1 FILLER_10_144 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_182 ();
- sky130_fd_sc_hd__fill_1 FILLER_10_185 ();
- sky130_fd_sc_hd__fill_2 FILLER_10_194 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_197 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_237 ();
- sky130_fd_sc_hd__fill_1 FILLER_10_240 ();
- sky130_fd_sc_hd__fill_2 FILLER_10_250 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_29 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_296 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_309 ();
- sky130_fd_sc_hd__fill_1 FILLER_10_312 ();
- sky130_fd_sc_hd__fill_1 FILLER_10_32 ();
- sky130_fd_sc_hd__fill_2 FILLER_10_333 ();
- sky130_fd_sc_hd__decap_3 FILLER_10_91 ();
- sky130_fd_sc_hd__fill_2 FILLER_11_110 ();
- sky130_fd_sc_hd__fill_2 FILLER_11_113 ();
- sky130_fd_sc_hd__fill_1 FILLER_11_128 ();
- sky130_fd_sc_hd__fill_1 FILLER_11_140 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_149 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_177 ();
- sky130_fd_sc_hd__fill_1 FILLER_11_180 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_210 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_255 ();
- sky130_fd_sc_hd__fill_1 FILLER_11_258 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_297 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_3 ();
- sky130_fd_sc_hd__decap_3 FILLER_11_308 ();
- sky130_fd_sc_hd__fill_1 FILLER_11_311 ();
- sky130_fd_sc_hd__fill_2 FILLER_11_333 ();
- sky130_fd_sc_hd__fill_1 FILLER_11_76 ();
- sky130_fd_sc_hd__decap_3 FILLER_12_123 ();
- sky130_fd_sc_hd__fill_1 FILLER_12_126 ();
- sky130_fd_sc_hd__fill_2 FILLER_12_138 ();
- sky130_fd_sc_hd__fill_1 FILLER_12_149 ();
+ sky130_fd_sc_hd__fill_1 FILLER_10_154 ();
+ sky130_fd_sc_hd__decap_3 FILLER_10_163 ();
+ sky130_fd_sc_hd__fill_1 FILLER_10_166 ();
+ sky130_fd_sc_hd__fill_1 FILLER_10_195 ();
+ sky130_fd_sc_hd__fill_1 FILLER_10_210 ();
+ sky130_fd_sc_hd__decap_3 FILLER_10_232 ();
+ sky130_fd_sc_hd__fill_2 FILLER_10_270 ();
+ sky130_fd_sc_hd__fill_1 FILLER_10_3 ();
+ sky130_fd_sc_hd__fill_1 FILLER_10_307 ();
+ sky130_fd_sc_hd__fill_2 FILLER_10_98 ();
+ sky130_fd_sc_hd__decap_3 FILLER_11_134 ();
+ sky130_fd_sc_hd__fill_2 FILLER_11_166 ();
+ sky130_fd_sc_hd__fill_1 FILLER_11_211 ();
+ sky130_fd_sc_hd__decap_3 FILLER_11_220 ();
+ sky130_fd_sc_hd__fill_1 FILLER_11_223 ();
+ sky130_fd_sc_hd__fill_1 FILLER_11_225 ();
+ sky130_fd_sc_hd__decap_3 FILLER_11_234 ();
+ sky130_fd_sc_hd__fill_1 FILLER_11_237 ();
+ sky130_fd_sc_hd__fill_1 FILLER_11_269 ();
+ sky130_fd_sc_hd__fill_1 FILLER_11_281 ();
+ sky130_fd_sc_hd__fill_2 FILLER_11_290 ();
+ sky130_fd_sc_hd__decap_3 FILLER_11_80 ();
+ sky130_fd_sc_hd__fill_1 FILLER_12_11 ();
+ sky130_fd_sc_hd__fill_1 FILLER_12_147 ();
+ sky130_fd_sc_hd__decap_3 FILLER_12_180 ();
+ sky130_fd_sc_hd__fill_1 FILLER_12_183 ();
  sky130_fd_sc_hd__decap_3 FILLER_12_192 ();
  sky130_fd_sc_hd__fill_1 FILLER_12_195 ();
- sky130_fd_sc_hd__fill_2 FILLER_12_197 ();
- sky130_fd_sc_hd__fill_1 FILLER_12_209 ();
- sky130_fd_sc_hd__fill_2 FILLER_12_250 ();
- sky130_fd_sc_hd__fill_2 FILLER_12_317 ();
- sky130_fd_sc_hd__decap_3 FILLER_12_49 ();
- sky130_fd_sc_hd__fill_1 FILLER_12_63 ();
- sky130_fd_sc_hd__decap_3 FILLER_13_190 ();
- sky130_fd_sc_hd__decap_3 FILLER_13_209 ();
- sky130_fd_sc_hd__fill_1 FILLER_13_223 ();
- sky130_fd_sc_hd__fill_1 FILLER_13_228 ();
- sky130_fd_sc_hd__decap_3 FILLER_13_3 ();
- sky130_fd_sc_hd__fill_2 FILLER_13_333 ();
- sky130_fd_sc_hd__fill_1 FILLER_13_35 ();
- sky130_fd_sc_hd__decap_3 FILLER_13_45 ();
- sky130_fd_sc_hd__decap_3 FILLER_13_70 ();
- sky130_fd_sc_hd__fill_2 FILLER_14_103 ();
- sky130_fd_sc_hd__fill_1 FILLER_14_141 ();
- sky130_fd_sc_hd__fill_2 FILLER_14_241 ();
- sky130_fd_sc_hd__fill_1 FILLER_14_251 ();
- sky130_fd_sc_hd__fill_1 FILLER_14_299 ();
- sky130_fd_sc_hd__fill_1 FILLER_14_3 ();
- sky130_fd_sc_hd__decap_3 FILLER_14_330 ();
- sky130_fd_sc_hd__fill_2 FILLER_14_333 ();
- sky130_fd_sc_hd__fill_1 FILLER_14_54 ();
- sky130_fd_sc_hd__fill_2 FILLER_14_85 ();
- sky130_fd_sc_hd__fill_2 FILLER_14_93 ();
- sky130_fd_sc_hd__fill_1 FILLER_15_113 ();
- sky130_fd_sc_hd__fill_2 FILLER_15_156 ();
- sky130_fd_sc_hd__fill_2 FILLER_15_166 ();
- sky130_fd_sc_hd__fill_2 FILLER_15_191 ();
- sky130_fd_sc_hd__fill_2 FILLER_15_233 ();
- sky130_fd_sc_hd__decap_3 FILLER_15_297 ();
- sky130_fd_sc_hd__fill_2 FILLER_15_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_15_308 ();
- sky130_fd_sc_hd__fill_1 FILLER_15_55 ();
- sky130_fd_sc_hd__decap_3 FILLER_15_65 ();
- sky130_fd_sc_hd__fill_2 FILLER_15_89 ();
- sky130_fd_sc_hd__decap_3 FILLER_16_141 ();
- sky130_fd_sc_hd__fill_1 FILLER_16_144 ();
- sky130_fd_sc_hd__fill_1 FILLER_16_180 ();
- sky130_fd_sc_hd__fill_1 FILLER_16_195 ();
+ sky130_fd_sc_hd__fill_1 FILLER_12_205 ();
+ sky130_fd_sc_hd__fill_2 FILLER_12_241 ();
+ sky130_fd_sc_hd__decap_3 FILLER_12_249 ();
+ sky130_fd_sc_hd__fill_1 FILLER_12_38 ();
+ sky130_fd_sc_hd__decap_3 FILLER_12_73 ();
+ sky130_fd_sc_hd__fill_2 FILLER_12_85 ();
+ sky130_fd_sc_hd__fill_2 FILLER_13_177 ();
+ sky130_fd_sc_hd__decap_3 FILLER_13_24 ();
+ sky130_fd_sc_hd__fill_2 FILLER_13_270 ();
+ sky130_fd_sc_hd__fill_2 FILLER_13_297 ();
+ sky130_fd_sc_hd__fill_1 FILLER_13_63 ();
+ sky130_fd_sc_hd__decap_3 FILLER_14_229 ();
+ sky130_fd_sc_hd__fill_1 FILLER_14_232 ();
+ sky130_fd_sc_hd__decap_3 FILLER_14_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_14_248 ();
+ sky130_fd_sc_hd__fill_1 FILLER_14_253 ();
+ sky130_fd_sc_hd__fill_1 FILLER_14_27 ();
+ sky130_fd_sc_hd__fill_1 FILLER_14_29 ();
+ sky130_fd_sc_hd__fill_2 FILLER_14_299 ();
+ sky130_fd_sc_hd__fill_2 FILLER_14_82 ();
+ sky130_fd_sc_hd__fill_1 FILLER_14_93 ();
+ sky130_fd_sc_hd__fill_2 FILLER_15_113 ();
+ sky130_fd_sc_hd__decap_3 FILLER_15_164 ();
+ sky130_fd_sc_hd__fill_1 FILLER_15_167 ();
+ sky130_fd_sc_hd__fill_2 FILLER_15_169 ();
+ sky130_fd_sc_hd__fill_1 FILLER_15_179 ();
+ sky130_fd_sc_hd__fill_1 FILLER_15_189 ();
+ sky130_fd_sc_hd__fill_2 FILLER_15_222 ();
+ sky130_fd_sc_hd__fill_2 FILLER_15_246 ();
+ sky130_fd_sc_hd__fill_2 FILLER_15_269 ();
+ sky130_fd_sc_hd__decap_3 FILLER_15_3 ();
+ sky130_fd_sc_hd__fill_1 FILLER_15_65 ();
+ sky130_fd_sc_hd__decap_3 FILLER_16_129 ();
+ sky130_fd_sc_hd__fill_1 FILLER_16_141 ();
+ sky130_fd_sc_hd__decap_3 FILLER_16_155 ();
+ sky130_fd_sc_hd__fill_1 FILLER_16_186 ();
+ sky130_fd_sc_hd__decap_3 FILLER_16_248 ();
  sky130_fd_sc_hd__fill_1 FILLER_16_251 ();
- sky130_fd_sc_hd__fill_2 FILLER_16_277 ();
- sky130_fd_sc_hd__fill_2 FILLER_16_288 ();
- sky130_fd_sc_hd__fill_1 FILLER_16_29 ();
- sky130_fd_sc_hd__fill_2 FILLER_16_298 ();
- sky130_fd_sc_hd__fill_1 FILLER_17_136 ();
- sky130_fd_sc_hd__fill_2 FILLER_17_166 ();
- sky130_fd_sc_hd__fill_1 FILLER_17_169 ();
- sky130_fd_sc_hd__fill_2 FILLER_17_225 ();
- sky130_fd_sc_hd__fill_1 FILLER_17_290 ();
- sky130_fd_sc_hd__decap_3 FILLER_17_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_17_308 ();
- sky130_fd_sc_hd__decap_3 FILLER_17_53 ();
- sky130_fd_sc_hd__fill_1 FILLER_17_6 ();
- sky130_fd_sc_hd__decap_3 FILLER_17_90 ();
+ sky130_fd_sc_hd__fill_2 FILLER_16_29 ();
+ sky130_fd_sc_hd__fill_2 FILLER_16_299 ();
+ sky130_fd_sc_hd__fill_2 FILLER_16_3 ();
+ sky130_fd_sc_hd__fill_1 FILLER_16_324 ();
+ sky130_fd_sc_hd__fill_2 FILLER_16_333 ();
+ sky130_fd_sc_hd__fill_2 FILLER_16_44 ();
+ sky130_fd_sc_hd__decap_3 FILLER_16_81 ();
+ sky130_fd_sc_hd__fill_1 FILLER_16_99 ();
+ sky130_fd_sc_hd__fill_2 FILLER_17_130 ();
+ sky130_fd_sc_hd__decap_3 FILLER_17_148 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_167 ();
+ sky130_fd_sc_hd__fill_2 FILLER_17_182 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_211 ();
+ sky130_fd_sc_hd__decap_3 FILLER_17_220 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_223 ();
+ sky130_fd_sc_hd__fill_2 FILLER_17_23 ();
+ sky130_fd_sc_hd__decap_3 FILLER_17_233 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_244 ();
+ sky130_fd_sc_hd__decap_3 FILLER_17_256 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_259 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_287 ();
+ sky130_fd_sc_hd__fill_2 FILLER_17_312 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_55 ();
+ sky130_fd_sc_hd__decap_3 FILLER_17_57 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_60 ();
+ sky130_fd_sc_hd__fill_1 FILLER_17_90 ();
  sky130_fd_sc_hd__fill_1 FILLER_18_125 ();
- sky130_fd_sc_hd__fill_2 FILLER_18_141 ();
- sky130_fd_sc_hd__fill_1 FILLER_18_216 ();
- sky130_fd_sc_hd__decap_3 FILLER_18_225 ();
- sky130_fd_sc_hd__fill_1 FILLER_18_228 ();
- sky130_fd_sc_hd__fill_2 FILLER_18_250 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_134 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_141 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_205 ();
+ sky130_fd_sc_hd__decap_3 FILLER_18_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_251 ();
  sky130_fd_sc_hd__decap_3 FILLER_18_253 ();
- sky130_fd_sc_hd__fill_1 FILLER_18_3 ();
- sky130_fd_sc_hd__decap_3 FILLER_18_303 ();
- sky130_fd_sc_hd__fill_2 FILLER_18_306 ();
- sky130_fd_sc_hd__decap_3 FILLER_18_85 ();
- sky130_fd_sc_hd__fill_1 FILLER_19_126 ();
- sky130_fd_sc_hd__fill_1 FILLER_19_135 ();
- sky130_fd_sc_hd__fill_1 FILLER_19_169 ();
- sky130_fd_sc_hd__decap_3 FILLER_19_190 ();
- sky130_fd_sc_hd__fill_2 FILLER_19_193 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_256 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_27 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_307 ();
+ sky130_fd_sc_hd__fill_2 FILLER_18_82 ();
+ sky130_fd_sc_hd__fill_1 FILLER_18_85 ();
+ sky130_fd_sc_hd__fill_1 FILLER_19_159 ();
+ sky130_fd_sc_hd__decap_3 FILLER_19_169 ();
+ sky130_fd_sc_hd__fill_1 FILLER_19_201 ();
+ sky130_fd_sc_hd__fill_1 FILLER_19_223 ();
  sky130_fd_sc_hd__fill_2 FILLER_19_246 ();
+ sky130_fd_sc_hd__fill_2 FILLER_19_254 ();
+ sky130_fd_sc_hd__decap_3 FILLER_19_265 ();
+ sky130_fd_sc_hd__fill_1 FILLER_19_268 ();
+ sky130_fd_sc_hd__fill_2 FILLER_19_278 ();
  sky130_fd_sc_hd__fill_1 FILLER_19_3 ();
- sky130_fd_sc_hd__fill_2 FILLER_19_40 ();
- sky130_fd_sc_hd__decap_3 FILLER_19_86 ();
- sky130_fd_sc_hd__decap_3 FILLER_1_113 ();
- sky130_fd_sc_hd__fill_1 FILLER_1_116 ();
- sky130_fd_sc_hd__decap_3 FILLER_1_281 ();
- sky130_fd_sc_hd__fill_2 FILLER_1_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_1_34 ();
- sky130_fd_sc_hd__decap_3 FILLER_1_65 ();
- sky130_fd_sc_hd__fill_1 FILLER_1_68 ();
- sky130_fd_sc_hd__fill_1 FILLER_20_105 ();
- sky130_fd_sc_hd__decap_3 FILLER_20_141 ();
- sky130_fd_sc_hd__fill_1 FILLER_20_144 ();
- sky130_fd_sc_hd__decap_3 FILLER_20_178 ();
- sky130_fd_sc_hd__fill_1 FILLER_20_181 ();
- sky130_fd_sc_hd__fill_2 FILLER_20_197 ();
- sky130_fd_sc_hd__decap_3 FILLER_20_228 ();
- sky130_fd_sc_hd__decap_3 FILLER_20_253 ();
- sky130_fd_sc_hd__fill_1 FILLER_20_256 ();
- sky130_fd_sc_hd__decap_3 FILLER_20_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_20_6 ();
- sky130_fd_sc_hd__fill_2 FILLER_20_96 ();
+ sky130_fd_sc_hd__fill_1 FILLER_19_308 ();
+ sky130_fd_sc_hd__decap_3 FILLER_19_323 ();
+ sky130_fd_sc_hd__fill_1 FILLER_19_326 ();
+ sky130_fd_sc_hd__fill_2 FILLER_19_78 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_100 ();
+ sky130_fd_sc_hd__fill_1 FILLER_1_103 ();
+ sky130_fd_sc_hd__fill_1 FILLER_1_113 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_12 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_15 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_156 ();
+ sky130_fd_sc_hd__fill_1 FILLER_1_159 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_18 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_21 ();
+ sky130_fd_sc_hd__fill_2 FILLER_1_222 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_1_27 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_3 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_330 ();
+ sky130_fd_sc_hd__fill_2 FILLER_1_333 ();
+ sky130_fd_sc_hd__fill_2 FILLER_1_41 ();
+ sky130_fd_sc_hd__fill_1 FILLER_1_50 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_57 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_6 ();
+ sky130_fd_sc_hd__fill_1 FILLER_1_81 ();
+ sky130_fd_sc_hd__decap_3 FILLER_1_9 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_118 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_158 ();
+ sky130_fd_sc_hd__fill_2 FILLER_20_210 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_233 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_274 ();
+ sky130_fd_sc_hd__decap_3 FILLER_20_304 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_307 ();
+ sky130_fd_sc_hd__decap_3 FILLER_20_309 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_312 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_334 ();
+ sky130_fd_sc_hd__decap_3 FILLER_20_93 ();
+ sky130_fd_sc_hd__fill_1 FILLER_20_96 ();
+ sky130_fd_sc_hd__decap_3 FILLER_21_108 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_111 ();
+ sky130_fd_sc_hd__decap_3 FILLER_21_113 ();
  sky130_fd_sc_hd__fill_2 FILLER_21_166 ();
- sky130_fd_sc_hd__decap_3 FILLER_21_202 ();
- sky130_fd_sc_hd__decap_3 FILLER_21_213 ();
- sky130_fd_sc_hd__fill_1 FILLER_21_216 ();
- sky130_fd_sc_hd__fill_1 FILLER_21_225 ();
- sky130_fd_sc_hd__fill_2 FILLER_21_242 ();
- sky130_fd_sc_hd__decap_3 FILLER_21_276 ();
- sky130_fd_sc_hd__fill_1 FILLER_21_279 ();
- sky130_fd_sc_hd__fill_2 FILLER_21_281 ();
- sky130_fd_sc_hd__fill_2 FILLER_21_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_21_312 ();
- sky130_fd_sc_hd__fill_1 FILLER_21_334 ();
- sky130_fd_sc_hd__fill_1 FILLER_21_96 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_114 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_141 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_166 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_205 ();
- sky130_fd_sc_hd__fill_2 FILLER_22_214 ();
- sky130_fd_sc_hd__decap_3 FILLER_22_231 ();
- sky130_fd_sc_hd__fill_2 FILLER_22_242 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_253 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_262 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_29 ();
- sky130_fd_sc_hd__fill_1 FILLER_22_3 ();
- sky130_fd_sc_hd__decap_3 FILLER_22_309 ();
- sky130_fd_sc_hd__fill_2 FILLER_22_333 ();
- sky130_fd_sc_hd__fill_2 FILLER_22_54 ();
- sky130_fd_sc_hd__fill_2 FILLER_22_85 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_161 ();
+ sky130_fd_sc_hd__decap_3 FILLER_21_178 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_181 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_199 ();
+ sky130_fd_sc_hd__fill_2 FILLER_21_217 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_233 ();
+ sky130_fd_sc_hd__decap_3 FILLER_21_242 ();
+ sky130_fd_sc_hd__decap_3 FILLER_21_261 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_264 ();
+ sky130_fd_sc_hd__decap_3 FILLER_21_324 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_46 ();
+ sky130_fd_sc_hd__fill_1 FILLER_21_55 ();
+ sky130_fd_sc_hd__fill_2 FILLER_21_57 ();
+ sky130_fd_sc_hd__fill_2 FILLER_21_95 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_105 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_131 ();
+ sky130_fd_sc_hd__fill_2 FILLER_22_155 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_178 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_187 ();
+ sky130_fd_sc_hd__decap_3 FILLER_22_24 ();
+ sky130_fd_sc_hd__fill_2 FILLER_22_253 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_27 ();
+ sky130_fd_sc_hd__decap_3 FILLER_22_276 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_66 ();
+ sky130_fd_sc_hd__fill_2 FILLER_22_75 ();
+ sky130_fd_sc_hd__fill_1 FILLER_22_83 ();
+ sky130_fd_sc_hd__fill_2 FILLER_23_121 ();
+ sky130_fd_sc_hd__decap_3 FILLER_23_149 ();
  sky130_fd_sc_hd__decap_3 FILLER_23_169 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_172 ();
- sky130_fd_sc_hd__decap_3 FILLER_23_203 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_206 ();
- sky130_fd_sc_hd__decap_3 FILLER_23_213 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_216 ();
- sky130_fd_sc_hd__decap_3 FILLER_23_225 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_228 ();
- sky130_fd_sc_hd__decap_3 FILLER_23_237 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_55 ();
- sky130_fd_sc_hd__fill_1 FILLER_23_98 ();
- sky130_fd_sc_hd__fill_2 FILLER_24_182 ();
- sky130_fd_sc_hd__fill_1 FILLER_24_197 ();
- sky130_fd_sc_hd__fill_2 FILLER_24_210 ();
- sky130_fd_sc_hd__decap_3 FILLER_24_220 ();
- sky130_fd_sc_hd__fill_2 FILLER_24_26 ();
- sky130_fd_sc_hd__fill_1 FILLER_24_282 ();
- sky130_fd_sc_hd__fill_1 FILLER_24_3 ();
- sky130_fd_sc_hd__fill_2 FILLER_24_85 ();
- sky130_fd_sc_hd__fill_2 FILLER_24_93 ();
- sky130_fd_sc_hd__fill_1 FILLER_25_167 ();
- sky130_fd_sc_hd__fill_2 FILLER_25_169 ();
- sky130_fd_sc_hd__decap_3 FILLER_25_204 ();
- sky130_fd_sc_hd__fill_1 FILLER_25_207 ();
- sky130_fd_sc_hd__fill_1 FILLER_25_216 ();
- sky130_fd_sc_hd__decap_3 FILLER_25_247 ();
- sky130_fd_sc_hd__fill_1 FILLER_25_250 ();
- sky130_fd_sc_hd__fill_1 FILLER_25_279 ();
- sky130_fd_sc_hd__fill_2 FILLER_25_298 ();
- sky130_fd_sc_hd__fill_2 FILLER_25_46 ();
- sky130_fd_sc_hd__fill_1 FILLER_25_57 ();
- sky130_fd_sc_hd__fill_2 FILLER_25_79 ();
- sky130_fd_sc_hd__fill_1 FILLER_26_141 ();
- sky130_fd_sc_hd__fill_2 FILLER_26_169 ();
- sky130_fd_sc_hd__fill_1 FILLER_26_195 ();
- sky130_fd_sc_hd__fill_2 FILLER_26_232 ();
- sky130_fd_sc_hd__fill_2 FILLER_26_29 ();
- sky130_fd_sc_hd__fill_2 FILLER_26_309 ();
- sky130_fd_sc_hd__fill_1 FILLER_26_62 ();
- sky130_fd_sc_hd__fill_2 FILLER_26_97 ();
- sky130_fd_sc_hd__decap_3 FILLER_27_100 ();
- sky130_fd_sc_hd__fill_1 FILLER_27_138 ();
- sky130_fd_sc_hd__decap_3 FILLER_27_175 ();
- sky130_fd_sc_hd__fill_1 FILLER_27_178 ();
- sky130_fd_sc_hd__fill_2 FILLER_27_222 ();
- sky130_fd_sc_hd__fill_2 FILLER_27_307 ();
- sky130_fd_sc_hd__decap_3 FILLER_27_330 ();
- sky130_fd_sc_hd__fill_2 FILLER_28_138 ();
- sky130_fd_sc_hd__fill_1 FILLER_28_162 ();
- sky130_fd_sc_hd__fill_1 FILLER_28_205 ();
- sky130_fd_sc_hd__decap_3 FILLER_28_25 ();
- sky130_fd_sc_hd__decap_3 FILLER_28_261 ();
- sky130_fd_sc_hd__decap_3 FILLER_28_285 ();
- sky130_fd_sc_hd__fill_2 FILLER_28_296 ();
- sky130_fd_sc_hd__fill_1 FILLER_28_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_28_307 ();
- sky130_fd_sc_hd__fill_1 FILLER_29_111 ();
- sky130_fd_sc_hd__decap_3 FILLER_29_121 ();
- sky130_fd_sc_hd__decap_3 FILLER_29_152 ();
- sky130_fd_sc_hd__fill_2 FILLER_29_166 ();
- sky130_fd_sc_hd__fill_1 FILLER_29_169 ();
- sky130_fd_sc_hd__decap_3 FILLER_29_202 ();
- sky130_fd_sc_hd__fill_1 FILLER_29_205 ();
- sky130_fd_sc_hd__fill_1 FILLER_29_223 ();
- sky130_fd_sc_hd__fill_1 FILLER_29_279 ();
- sky130_fd_sc_hd__fill_2 FILLER_29_333 ();
- sky130_fd_sc_hd__fill_2 FILLER_29_57 ();
- sky130_fd_sc_hd__fill_2 FILLER_29_67 ();
- sky130_fd_sc_hd__decap_3 FILLER_2_116 ();
- sky130_fd_sc_hd__decap_3 FILLER_2_164 ();
- sky130_fd_sc_hd__decap_3 FILLER_2_206 ();
- sky130_fd_sc_hd__fill_1 FILLER_2_230 ();
+ sky130_fd_sc_hd__fill_1 FILLER_23_196 ();
+ sky130_fd_sc_hd__decap_3 FILLER_23_221 ();
+ sky130_fd_sc_hd__fill_1 FILLER_23_246 ();
+ sky130_fd_sc_hd__decap_3 FILLER_23_276 ();
+ sky130_fd_sc_hd__fill_1 FILLER_23_279 ();
+ sky130_fd_sc_hd__fill_2 FILLER_23_28 ();
+ sky130_fd_sc_hd__fill_2 FILLER_23_3 ();
+ sky130_fd_sc_hd__fill_1 FILLER_23_334 ();
+ sky130_fd_sc_hd__fill_1 FILLER_23_69 ();
+ sky130_fd_sc_hd__decap_3 FILLER_23_91 ();
+ sky130_fd_sc_hd__fill_1 FILLER_23_94 ();
+ sky130_fd_sc_hd__fill_1 FILLER_24_107 ();
+ sky130_fd_sc_hd__fill_2 FILLER_24_149 ();
+ sky130_fd_sc_hd__fill_2 FILLER_24_205 ();
+ sky130_fd_sc_hd__fill_1 FILLER_24_21 ();
+ sky130_fd_sc_hd__decap_3 FILLER_24_29 ();
+ sky130_fd_sc_hd__fill_2 FILLER_24_295 ();
+ sky130_fd_sc_hd__decap_3 FILLER_24_3 ();
+ sky130_fd_sc_hd__decap_3 FILLER_24_70 ();
+ sky130_fd_sc_hd__fill_1 FILLER_24_73 ();
+ sky130_fd_sc_hd__fill_2 FILLER_24_82 ();
+ sky130_fd_sc_hd__fill_2 FILLER_25_113 ();
+ sky130_fd_sc_hd__fill_1 FILLER_25_169 ();
+ sky130_fd_sc_hd__fill_1 FILLER_25_183 ();
+ sky130_fd_sc_hd__fill_2 FILLER_25_233 ();
+ sky130_fd_sc_hd__decap_3 FILLER_25_255 ();
+ sky130_fd_sc_hd__fill_1 FILLER_25_258 ();
+ sky130_fd_sc_hd__fill_2 FILLER_25_33 ();
+ sky130_fd_sc_hd__decap_3 FILLER_25_331 ();
+ sky130_fd_sc_hd__fill_1 FILLER_25_334 ();
+ sky130_fd_sc_hd__fill_2 FILLER_25_65 ();
+ sky130_fd_sc_hd__decap_3 FILLER_25_88 ();
+ sky130_fd_sc_hd__fill_2 FILLER_26_118 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_128 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_131 ();
+ sky130_fd_sc_hd__fill_2 FILLER_26_141 ();
+ sky130_fd_sc_hd__fill_2 FILLER_26_151 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_159 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_168 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_190 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_214 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_237 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_261 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_27 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_279 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_29 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_3 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_309 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_32 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_331 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_334 ();
+ sky130_fd_sc_hd__fill_2 FILLER_26_42 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_52 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_6 ();
+ sky130_fd_sc_hd__fill_2 FILLER_26_76 ();
+ sky130_fd_sc_hd__decap_3 FILLER_26_85 ();
+ sky130_fd_sc_hd__fill_1 FILLER_26_88 ();
+ sky130_fd_sc_hd__fill_1 FILLER_27_190 ();
+ sky130_fd_sc_hd__fill_2 FILLER_27_243 ();
+ sky130_fd_sc_hd__fill_1 FILLER_27_279 ();
+ sky130_fd_sc_hd__fill_2 FILLER_27_310 ();
+ sky130_fd_sc_hd__fill_2 FILLER_27_333 ();
+ sky130_fd_sc_hd__fill_1 FILLER_27_97 ();
+ sky130_fd_sc_hd__fill_1 FILLER_28_111 ();
+ sky130_fd_sc_hd__fill_2 FILLER_28_157 ();
+ sky130_fd_sc_hd__fill_1 FILLER_28_19 ();
+ sky130_fd_sc_hd__fill_1 FILLER_28_197 ();
+ sky130_fd_sc_hd__fill_1 FILLER_28_203 ();
+ sky130_fd_sc_hd__fill_2 FILLER_28_253 ();
+ sky130_fd_sc_hd__fill_2 FILLER_28_47 ();
+ sky130_fd_sc_hd__fill_2 FILLER_28_70 ();
+ sky130_fd_sc_hd__fill_2 FILLER_29_119 ();
+ sky130_fd_sc_hd__fill_1 FILLER_29_132 ();
+ sky130_fd_sc_hd__fill_1 FILLER_29_167 ();
+ sky130_fd_sc_hd__decap_3 FILLER_29_169 ();
+ sky130_fd_sc_hd__fill_1 FILLER_29_185 ();
+ sky130_fd_sc_hd__fill_1 FILLER_29_225 ();
+ sky130_fd_sc_hd__fill_2 FILLER_29_270 ();
+ sky130_fd_sc_hd__fill_2 FILLER_29_289 ();
+ sky130_fd_sc_hd__decap_3 FILLER_29_331 ();
+ sky130_fd_sc_hd__fill_1 FILLER_29_334 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_12 ();
+ sky130_fd_sc_hd__fill_1 FILLER_2_131 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_15 ();
+ sky130_fd_sc_hd__fill_1 FILLER_2_159 ();
+ sky130_fd_sc_hd__fill_1 FILLER_2_195 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_249 ();
  sky130_fd_sc_hd__decap_3 FILLER_2_253 ();
- sky130_fd_sc_hd__decap_3 FILLER_2_305 ();
- sky130_fd_sc_hd__fill_1 FILLER_2_77 ();
+ sky130_fd_sc_hd__fill_1 FILLER_2_256 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_3 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_56 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_6 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_80 ();
+ sky130_fd_sc_hd__fill_1 FILLER_2_83 ();
  sky130_fd_sc_hd__decap_3 FILLER_2_85 ();
  sky130_fd_sc_hd__fill_1 FILLER_2_88 ();
- sky130_fd_sc_hd__decap_3 FILLER_30_105 ();
- sky130_fd_sc_hd__fill_1 FILLER_30_130 ();
- sky130_fd_sc_hd__fill_1 FILLER_30_149 ();
- sky130_fd_sc_hd__fill_2 FILLER_30_214 ();
- sky130_fd_sc_hd__fill_1 FILLER_30_27 ();
- sky130_fd_sc_hd__decap_3 FILLER_30_284 ();
- sky130_fd_sc_hd__fill_1 FILLER_30_287 ();
- sky130_fd_sc_hd__fill_2 FILLER_30_29 ();
- sky130_fd_sc_hd__decap_3 FILLER_30_297 ();
- sky130_fd_sc_hd__decap_3 FILLER_30_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_30_83 ();
- sky130_fd_sc_hd__decap_3 FILLER_31_109 ();
- sky130_fd_sc_hd__fill_2 FILLER_31_169 ();
- sky130_fd_sc_hd__fill_1 FILLER_31_209 ();
- sky130_fd_sc_hd__fill_1 FILLER_31_254 ();
- sky130_fd_sc_hd__fill_2 FILLER_31_54 ();
- sky130_fd_sc_hd__fill_1 FILLER_31_87 ();
- sky130_fd_sc_hd__fill_1 FILLER_32_13 ();
- sky130_fd_sc_hd__fill_2 FILLER_32_287 ();
- sky130_fd_sc_hd__fill_2 FILLER_32_29 ();
- sky130_fd_sc_hd__fill_2 FILLER_32_297 ();
- sky130_fd_sc_hd__fill_1 FILLER_32_309 ();
- sky130_fd_sc_hd__decap_3 FILLER_32_331 ();
- sky130_fd_sc_hd__fill_1 FILLER_32_334 ();
- sky130_fd_sc_hd__fill_1 FILLER_32_59 ();
- sky130_fd_sc_hd__fill_2 FILLER_33_103 ();
- sky130_fd_sc_hd__fill_2 FILLER_33_110 ();
- sky130_fd_sc_hd__fill_1 FILLER_33_113 ();
- sky130_fd_sc_hd__decap_3 FILLER_33_133 ();
- sky130_fd_sc_hd__fill_2 FILLER_33_136 ();
- sky130_fd_sc_hd__fill_1 FILLER_33_20 ();
- sky130_fd_sc_hd__fill_1 FILLER_33_279 ();
- sky130_fd_sc_hd__decap_3 FILLER_33_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_33_6 ();
- sky130_fd_sc_hd__fill_1 FILLER_33_60 ();
- sky130_fd_sc_hd__fill_1 FILLER_34_103 ();
- sky130_fd_sc_hd__decap_3 FILLER_34_115 ();
- sky130_fd_sc_hd__fill_1 FILLER_34_197 ();
- sky130_fd_sc_hd__fill_1 FILLER_34_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_34_309 ();
- sky130_fd_sc_hd__decap_3 FILLER_34_330 ();
- sky130_fd_sc_hd__fill_2 FILLER_34_333 ();
- sky130_fd_sc_hd__fill_2 FILLER_34_55 ();
- sky130_fd_sc_hd__fill_1 FILLER_34_90 ();
- sky130_fd_sc_hd__fill_1 FILLER_35_111 ();
- sky130_fd_sc_hd__fill_2 FILLER_35_119 ();
- sky130_fd_sc_hd__fill_2 FILLER_35_166 ();
- sky130_fd_sc_hd__fill_2 FILLER_35_182 ();
- sky130_fd_sc_hd__fill_2 FILLER_35_254 ();
- sky130_fd_sc_hd__fill_2 FILLER_35_281 ();
- sky130_fd_sc_hd__fill_1 FILLER_35_291 ();
- sky130_fd_sc_hd__fill_1 FILLER_35_57 ();
- sky130_fd_sc_hd__fill_1 FILLER_35_81 ();
- sky130_fd_sc_hd__fill_1 FILLER_35_9 ();
- sky130_fd_sc_hd__fill_1 FILLER_36_126 ();
- sky130_fd_sc_hd__decap_3 FILLER_36_248 ();
- sky130_fd_sc_hd__fill_1 FILLER_36_251 ();
- sky130_fd_sc_hd__fill_1 FILLER_36_290 ();
+ sky130_fd_sc_hd__decap_3 FILLER_2_9 ();
+ sky130_fd_sc_hd__fill_2 FILLER_30_138 ();
+ sky130_fd_sc_hd__fill_1 FILLER_30_16 ();
+ sky130_fd_sc_hd__fill_2 FILLER_30_170 ();
+ sky130_fd_sc_hd__fill_1 FILLER_30_197 ();
+ sky130_fd_sc_hd__fill_1 FILLER_30_85 ();
+ sky130_fd_sc_hd__fill_2 FILLER_31_113 ();
+ sky130_fd_sc_hd__fill_1 FILLER_31_123 ();
+ sky130_fd_sc_hd__decap_3 FILLER_31_157 ();
+ sky130_fd_sc_hd__fill_1 FILLER_31_182 ();
+ sky130_fd_sc_hd__fill_1 FILLER_31_225 ();
+ sky130_fd_sc_hd__fill_2 FILLER_31_243 ();
+ sky130_fd_sc_hd__fill_2 FILLER_31_3 ();
+ sky130_fd_sc_hd__fill_1 FILLER_31_57 ();
+ sky130_fd_sc_hd__fill_1 FILLER_31_69 ();
+ sky130_fd_sc_hd__fill_1 FILLER_31_76 ();
+ sky130_fd_sc_hd__fill_2 FILLER_31_95 ();
+ sky130_fd_sc_hd__fill_1 FILLER_32_189 ();
+ sky130_fd_sc_hd__fill_1 FILLER_32_197 ();
+ sky130_fd_sc_hd__decap_3 FILLER_32_211 ();
+ sky130_fd_sc_hd__fill_1 FILLER_32_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_32_275 ();
+ sky130_fd_sc_hd__decap_3 FILLER_32_285 ();
+ sky130_fd_sc_hd__fill_1 FILLER_32_288 ();
+ sky130_fd_sc_hd__fill_2 FILLER_32_306 ();
+ sky130_fd_sc_hd__fill_1 FILLER_33_211 ();
+ sky130_fd_sc_hd__fill_1 FILLER_33_237 ();
+ sky130_fd_sc_hd__fill_1 FILLER_33_26 ();
+ sky130_fd_sc_hd__decap_3 FILLER_33_310 ();
+ sky130_fd_sc_hd__fill_1 FILLER_33_313 ();
+ sky130_fd_sc_hd__fill_1 FILLER_33_323 ();
+ sky130_fd_sc_hd__decap_3 FILLER_33_332 ();
+ sky130_fd_sc_hd__fill_1 FILLER_33_77 ();
+ sky130_fd_sc_hd__fill_2 FILLER_33_86 ();
+ sky130_fd_sc_hd__decap_3 FILLER_34_184 ();
+ sky130_fd_sc_hd__fill_1 FILLER_34_187 ();
+ sky130_fd_sc_hd__decap_3 FILLER_34_218 ();
+ sky130_fd_sc_hd__fill_2 FILLER_34_29 ();
+ sky130_fd_sc_hd__decap_3 FILLER_34_3 ();
+ sky130_fd_sc_hd__decap_3 FILLER_34_304 ();
+ sky130_fd_sc_hd__fill_1 FILLER_34_307 ();
+ sky130_fd_sc_hd__fill_1 FILLER_34_6 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_103 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_113 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_169 ();
+ sky130_fd_sc_hd__decap_3 FILLER_35_221 ();
+ sky130_fd_sc_hd__fill_2 FILLER_35_225 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_24 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_258 ();
+ sky130_fd_sc_hd__decap_3 FILLER_35_295 ();
+ sky130_fd_sc_hd__decap_3 FILLER_35_332 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_36 ();
+ sky130_fd_sc_hd__fill_1 FILLER_35_55 ();
+ sky130_fd_sc_hd__fill_2 FILLER_35_91 ();
+ sky130_fd_sc_hd__fill_2 FILLER_36_103 ();
+ sky130_fd_sc_hd__fill_2 FILLER_36_156 ();
+ sky130_fd_sc_hd__fill_1 FILLER_36_190 ();
+ sky130_fd_sc_hd__fill_2 FILLER_36_204 ();
+ sky130_fd_sc_hd__decap_3 FILLER_36_241 ();
+ sky130_fd_sc_hd__fill_1 FILLER_36_29 ();
+ sky130_fd_sc_hd__fill_1 FILLER_36_299 ();
  sky130_fd_sc_hd__fill_1 FILLER_36_3 ();
- sky130_fd_sc_hd__fill_2 FILLER_37_110 ();
+ sky130_fd_sc_hd__fill_1 FILLER_37_101 ();
+ sky130_fd_sc_hd__fill_1 FILLER_37_113 ();
  sky130_fd_sc_hd__fill_2 FILLER_37_169 ();
- sky130_fd_sc_hd__fill_1 FILLER_37_209 ();
- sky130_fd_sc_hd__fill_1 FILLER_37_225 ();
- sky130_fd_sc_hd__fill_2 FILLER_37_243 ();
+ sky130_fd_sc_hd__fill_2 FILLER_37_213 ();
+ sky130_fd_sc_hd__decap_3 FILLER_37_257 ();
+ sky130_fd_sc_hd__decap_3 FILLER_37_281 ();
  sky130_fd_sc_hd__fill_1 FILLER_37_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_37_52 ();
- sky130_fd_sc_hd__fill_2 FILLER_37_93 ();
+ sky130_fd_sc_hd__fill_1 FILLER_37_57 ();
+ sky130_fd_sc_hd__fill_2 FILLER_37_71 ();
+ sky130_fd_sc_hd__fill_1 FILLER_37_81 ();
+ sky130_fd_sc_hd__fill_1 FILLER_38_101 ();
+ sky130_fd_sc_hd__fill_1 FILLER_38_111 ();
  sky130_fd_sc_hd__fill_1 FILLER_38_113 ();
- sky130_fd_sc_hd__decap_3 FILLER_38_141 ();
- sky130_fd_sc_hd__fill_2 FILLER_38_169 ();
- sky130_fd_sc_hd__fill_1 FILLER_38_177 ();
+ sky130_fd_sc_hd__fill_2 FILLER_38_146 ();
+ sky130_fd_sc_hd__fill_1 FILLER_38_175 ();
  sky130_fd_sc_hd__decap_3 FILLER_38_225 ();
- sky130_fd_sc_hd__fill_2 FILLER_38_253 ();
- sky130_fd_sc_hd__fill_1 FILLER_38_279 ();
- sky130_fd_sc_hd__decap_3 FILLER_38_309 ();
+ sky130_fd_sc_hd__fill_1 FILLER_38_273 ();
+ sky130_fd_sc_hd__fill_2 FILLER_38_281 ();
+ sky130_fd_sc_hd__decap_3 FILLER_38_304 ();
+ sky130_fd_sc_hd__fill_1 FILLER_38_307 ();
  sky130_fd_sc_hd__fill_1 FILLER_38_55 ();
+ sky130_fd_sc_hd__decap_3 FILLER_3_11 ();
  sky130_fd_sc_hd__fill_1 FILLER_3_113 ();
- sky130_fd_sc_hd__decap_3 FILLER_3_165 ();
- sky130_fd_sc_hd__fill_2 FILLER_3_169 ();
- sky130_fd_sc_hd__decap_3 FILLER_3_200 ();
- sky130_fd_sc_hd__decap_3 FILLER_3_251 ();
- sky130_fd_sc_hd__fill_2 FILLER_3_297 ();
- sky130_fd_sc_hd__fill_2 FILLER_3_320 ();
- sky130_fd_sc_hd__fill_2 FILLER_3_333 ();
- sky130_fd_sc_hd__decap_3 FILLER_3_37 ();
- sky130_fd_sc_hd__fill_1 FILLER_3_40 ();
- sky130_fd_sc_hd__fill_2 FILLER_3_54 ();
- sky130_fd_sc_hd__fill_1 FILLER_3_81 ();
- sky130_fd_sc_hd__decap_3 FILLER_4_103 ();
- sky130_fd_sc_hd__fill_1 FILLER_4_126 ();
- sky130_fd_sc_hd__fill_1 FILLER_4_141 ();
- sky130_fd_sc_hd__decap_3 FILLER_4_168 ();
- sky130_fd_sc_hd__fill_1 FILLER_4_171 ();
- sky130_fd_sc_hd__decap_3 FILLER_4_193 ();
- sky130_fd_sc_hd__decap_3 FILLER_4_213 ();
+ sky130_fd_sc_hd__decap_3 FILLER_3_14 ();
+ sky130_fd_sc_hd__fill_1 FILLER_3_159 ();
+ sky130_fd_sc_hd__fill_1 FILLER_3_169 ();
+ sky130_fd_sc_hd__fill_2 FILLER_3_17 ();
+ sky130_fd_sc_hd__fill_1 FILLER_3_178 ();
+ sky130_fd_sc_hd__fill_2 FILLER_3_214 ();
+ sky130_fd_sc_hd__decap_3 FILLER_3_225 ();
+ sky130_fd_sc_hd__fill_1 FILLER_3_228 ();
+ sky130_fd_sc_hd__fill_1 FILLER_3_258 ();
+ sky130_fd_sc_hd__decap_3 FILLER_3_332 ();
+ sky130_fd_sc_hd__decap_3 FILLER_3_8 ();
+ sky130_fd_sc_hd__fill_2 FILLER_4_106 ();
+ sky130_fd_sc_hd__fill_2 FILLER_4_129 ();
+ sky130_fd_sc_hd__fill_1 FILLER_4_139 ();
+ sky130_fd_sc_hd__decap_3 FILLER_4_185 ();
+ sky130_fd_sc_hd__fill_2 FILLER_4_205 ();
  sky130_fd_sc_hd__decap_3 FILLER_4_25 ();
- sky130_fd_sc_hd__fill_1 FILLER_4_29 ();
- sky130_fd_sc_hd__fill_2 FILLER_4_324 ();
- sky130_fd_sc_hd__decap_3 FILLER_4_44 ();
- sky130_fd_sc_hd__fill_1 FILLER_4_67 ();
- sky130_fd_sc_hd__decap_3 FILLER_5_113 ();
- sky130_fd_sc_hd__fill_1 FILLER_5_116 ();
- sky130_fd_sc_hd__fill_1 FILLER_5_159 ();
+ sky130_fd_sc_hd__fill_2 FILLER_4_253 ();
+ sky130_fd_sc_hd__decap_3 FILLER_4_3 ();
+ sky130_fd_sc_hd__decap_3 FILLER_4_38 ();
+ sky130_fd_sc_hd__fill_1 FILLER_4_41 ();
+ sky130_fd_sc_hd__decap_3 FILLER_4_50 ();
+ sky130_fd_sc_hd__fill_1 FILLER_4_53 ();
+ sky130_fd_sc_hd__fill_1 FILLER_4_6 ();
+ sky130_fd_sc_hd__fill_2 FILLER_4_82 ();
+ sky130_fd_sc_hd__fill_1 FILLER_5_105 ();
+ sky130_fd_sc_hd__fill_1 FILLER_5_158 ();
+ sky130_fd_sc_hd__decap_3 FILLER_5_165 ();
  sky130_fd_sc_hd__fill_1 FILLER_5_169 ();
- sky130_fd_sc_hd__fill_1 FILLER_5_3 ();
- sky130_fd_sc_hd__decap_3 FILLER_5_32 ();
- sky130_fd_sc_hd__decap_3 FILLER_5_332 ();
- sky130_fd_sc_hd__fill_1 FILLER_5_35 ();
- sky130_fd_sc_hd__decap_3 FILLER_5_57 ();
- sky130_fd_sc_hd__fill_1 FILLER_5_60 ();
- sky130_fd_sc_hd__fill_1 FILLER_5_76 ();
- sky130_fd_sc_hd__fill_2 FILLER_5_97 ();
- sky130_fd_sc_hd__fill_1 FILLER_6_112 ();
- sky130_fd_sc_hd__fill_2 FILLER_6_138 ();
- sky130_fd_sc_hd__fill_1 FILLER_6_141 ();
- sky130_fd_sc_hd__fill_2 FILLER_6_150 ();
- sky130_fd_sc_hd__fill_2 FILLER_6_238 ();
- sky130_fd_sc_hd__decap_3 FILLER_6_249 ();
- sky130_fd_sc_hd__decap_3 FILLER_6_330 ();
- sky130_fd_sc_hd__decap_3 FILLER_7_113 ();
- sky130_fd_sc_hd__fill_1 FILLER_7_116 ();
- sky130_fd_sc_hd__fill_1 FILLER_7_167 ();
+ sky130_fd_sc_hd__fill_1 FILLER_5_215 ();
+ sky130_fd_sc_hd__fill_2 FILLER_5_252 ();
+ sky130_fd_sc_hd__decap_3 FILLER_5_275 ();
+ sky130_fd_sc_hd__fill_2 FILLER_5_278 ();
+ sky130_fd_sc_hd__fill_1 FILLER_5_57 ();
+ sky130_fd_sc_hd__decap_3 FILLER_5_79 ();
+ sky130_fd_sc_hd__decap_3 FILLER_5_89 ();
+ sky130_fd_sc_hd__fill_1 FILLER_5_92 ();
+ sky130_fd_sc_hd__decap_3 FILLER_6_137 ();
+ sky130_fd_sc_hd__decap_3 FILLER_6_141 ();
+ sky130_fd_sc_hd__decap_3 FILLER_6_152 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_176 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_186 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_195 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_223 ();
+ sky130_fd_sc_hd__decap_3 FILLER_6_248 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_251 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_277 ();
+ sky130_fd_sc_hd__decap_3 FILLER_6_309 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_312 ();
+ sky130_fd_sc_hd__fill_1 FILLER_6_334 ();
+ sky130_fd_sc_hd__decap_3 FILLER_6_85 ();
+ sky130_fd_sc_hd__fill_1 FILLER_7_113 ();
+ sky130_fd_sc_hd__decap_3 FILLER_7_136 ();
+ sky130_fd_sc_hd__fill_1 FILLER_7_153 ();
  sky130_fd_sc_hd__decap_3 FILLER_7_169 ();
- sky130_fd_sc_hd__decap_3 FILLER_7_30 ();
- sky130_fd_sc_hd__fill_2 FILLER_7_302 ();
- sky130_fd_sc_hd__fill_1 FILLER_7_33 ();
+ sky130_fd_sc_hd__fill_2 FILLER_7_201 ();
+ sky130_fd_sc_hd__decap_3 FILLER_7_225 ();
+ sky130_fd_sc_hd__fill_1 FILLER_7_228 ();
+ sky130_fd_sc_hd__fill_1 FILLER_7_279 ();
+ sky130_fd_sc_hd__fill_2 FILLER_7_281 ();
+ sky130_fd_sc_hd__fill_2 FILLER_7_292 ();
+ sky130_fd_sc_hd__decap_3 FILLER_7_331 ();
  sky130_fd_sc_hd__fill_1 FILLER_7_334 ();
- sky130_fd_sc_hd__fill_2 FILLER_7_47 ();
- sky130_fd_sc_hd__decap_3 FILLER_7_65 ();
- sky130_fd_sc_hd__fill_2 FILLER_8_233 ();
- sky130_fd_sc_hd__decap_3 FILLER_8_253 ();
- sky130_fd_sc_hd__fill_2 FILLER_8_49 ();
- sky130_fd_sc_hd__fill_1 FILLER_8_83 ();
- sky130_fd_sc_hd__fill_1 FILLER_9_127 ();
- sky130_fd_sc_hd__fill_2 FILLER_9_166 ();
- sky130_fd_sc_hd__fill_1 FILLER_9_241 ();
- sky130_fd_sc_hd__decap_3 FILLER_9_292 ();
- sky130_fd_sc_hd__decap_3 FILLER_9_3 ();
- sky130_fd_sc_hd__fill_1 FILLER_9_334 ();
+ sky130_fd_sc_hd__decap_3 FILLER_7_45 ();
+ sky130_fd_sc_hd__fill_1 FILLER_7_48 ();
+ sky130_fd_sc_hd__decap_3 FILLER_7_57 ();
+ sky130_fd_sc_hd__fill_1 FILLER_7_60 ();
+ sky130_fd_sc_hd__fill_2 FILLER_7_69 ();
+ sky130_fd_sc_hd__fill_2 FILLER_7_88 ();
+ sky130_fd_sc_hd__fill_2 FILLER_8_132 ();
+ sky130_fd_sc_hd__fill_1 FILLER_8_162 ();
+ sky130_fd_sc_hd__fill_2 FILLER_8_186 ();
+ sky130_fd_sc_hd__decap_3 FILLER_8_197 ();
+ sky130_fd_sc_hd__fill_1 FILLER_8_200 ();
+ sky130_fd_sc_hd__decap_3 FILLER_8_24 ();
+ sky130_fd_sc_hd__decap_3 FILLER_8_249 ();
+ sky130_fd_sc_hd__fill_2 FILLER_8_253 ();
+ sky130_fd_sc_hd__fill_1 FILLER_8_27 ();
+ sky130_fd_sc_hd__fill_2 FILLER_9_198 ();
+ sky130_fd_sc_hd__decap_3 FILLER_9_221 ();
+ sky130_fd_sc_hd__fill_1 FILLER_9_281 ();
+ sky130_fd_sc_hd__fill_1 FILLER_9_301 ();
+ sky130_fd_sc_hd__fill_1 FILLER_9_311 ();
+ sky130_fd_sc_hd__fill_2 FILLER_9_46 ();
  sky130_fd_sc_hd__fill_2 FILLER_9_57 ();
- sky130_fd_sc_hd__fill_2 FILLER_9_98 ();
  sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_0_Left_39 ();
  sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_0_Right_0 ();
  sky130_fd_sc_hd__decap_3 PHY_EDGE_ROW_10_Left_49 ();
@@ -1937,7 +1965,7 @@ module tt_um_hust_apb_uart (clk,
     .Y(_0212_));
  sky130_fd_sc_hd__inv_2 _0630_ (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[3] ),
     .Y(_0213_));
- sky130_fd_sc_hd__inv_2 _0631_ (.A(net233),
+ sky130_fd_sc_hd__inv_2 _0631_ (.A(net221),
     .Y(_0214_));
  sky130_fd_sc_hd__inv_2 _0632_ (.A(\u_spi2apb.u_cs_sync.sync_ff ),
     .Y(_0215_));
@@ -2117,7 +2145,7 @@ module tt_um_hust_apb_uart (clk,
     .B(\paddr[5] ),
     .C_N(\paddr[4] ),
     .X(_0260_));
- sky130_fd_sc_hd__nor2_2 _0685_ (.A(\paddr[3] ),
+ sky130_fd_sc_hd__nor2_4 _0685_ (.A(\paddr[3] ),
     .B(_0260_),
     .Y(_0261_));
  sky130_fd_sc_hd__and3_2 _0686_ (.A(\paddr[2] ),
@@ -2129,7 +2157,7 @@ module tt_um_hust_apb_uart (clk,
     .C(_0258_),
     .D(_0259_),
     .X(_0263_));
- sky130_fd_sc_hd__or3b_2 _0688_ (.A(eco_net_nor_32),
+ sky130_fd_sc_hd__or3b_2 _0688_ (.A(_0261_),
     .B(_0262_),
     .C_N(_0263_),
     .X(_0264_));
@@ -2151,14 +2179,14 @@ module tt_um_hust_apb_uart (clk,
     .C(_0265_),
     .D(_0266_),
     .X(_0268_));
- sky130_fd_sc_hd__nor2_4 _0693_ (.A(_0242_),
+ sky130_fd_sc_hd__nor2_2 _0693_ (.A(_0242_),
     .B(_0268_),
     .Y(_0269_));
  sky130_fd_sc_hd__or2_2 _0694_ (.A(_0242_),
     .B(_0268_),
     .X(_0270_));
- sky130_fd_sc_hd__nor2_2 _0695_ (.A(eco_net_load_11),
-    .B(eco_net_load_9),
+ sky130_fd_sc_hd__nor2_4 _0695_ (.A(net17),
+    .B(net15),
     .Y(_0271_));
  sky130_fd_sc_hd__nand2_2 _0696_ (.A(net23),
     .B(_0270_),
@@ -2204,13 +2232,13 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__and2b_2 _0708_ (.A_N(net35),
     .B(_0283_),
     .X(_0284_));
- sky130_fd_sc_hd__a21oi_2 _0709_ (.A1(eco_net_load_17),
+ sky130_fd_sc_hd__a21oi_2 _0709_ (.A1(net30),
     .A2(_0283_),
-    .B1(eco_net_load_20),
+    .B1(net35),
     .Y(_0285_));
- sky130_fd_sc_hd__a21o_2 _0710_ (.A1(eco_net_load_17),
+ sky130_fd_sc_hd__a21o_2 _0710_ (.A1(net30),
     .A2(_0283_),
-    .B1(eco_net_load_20),
+    .B1(net35),
     .X(_0286_));
  sky130_fd_sc_hd__or3_2 _0711_ (.A(\u_apb_uart_core.div_int[0] ),
     .B(\u_apb_uart_core.div_int[1] ),
@@ -2226,10 +2254,10 @@ module tt_um_hust_apb_uart (clk,
     .C(\u_apb_uart_core.div_int[2] ),
     .D(\u_apb_uart_core.div_int[3] ),
     .X(_0289_));
- sky130_fd_sc_hd__a211o_2 _0714_ (.A1(eco_net_load_17),
+ sky130_fd_sc_hd__a211o_2 _0714_ (.A1(net30),
     .A2(_0283_),
     .B1(_0289_),
-    .C1(eco_net_load_20),
+    .C1(net35),
     .X(_0290_));
  sky130_fd_sc_hd__or2_2 _0715_ (.A(\u_apb_uart_core.div_int[4] ),
     .B(_0290_),
@@ -2268,7 +2296,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__a211o_2 _0724_ (.A1(net30),
     .A2(_0284_),
     .B1(_0297_),
-    .C1(eco_net_load_20),
+    .C1(net35),
     .X(_0300_));
  sky130_fd_sc_hd__a2111o_2 _0725_ (.A1(net30),
     .A2(_0284_),
@@ -2300,12 +2328,12 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0306_),
     .B2(\u_apb_uart_core.u_baud_gen.cnt[8] ),
     .Y(_0307_));
- sky130_fd_sc_hd__a211o_2 _0732_ (.A1(eco_net_load_17),
+ sky130_fd_sc_hd__a211o_2 _0732_ (.A1(net30),
     .A2(_0284_),
     .B1(\u_apb_uart_core.div_int[0] ),
-    .C1(eco_net_load_20),
+    .C1(net35),
     .X(_0308_));
- sky130_fd_sc_hd__a2111o_2 _0733_ (.A1(eco_net_load_17),
+ sky130_fd_sc_hd__a2111o_2 _0733_ (.A1(net30),
     .A2(_0284_),
     .B1(\u_apb_uart_core.div_int[0] ),
     .C1(\u_apb_uart_core.div_int[1] ),
@@ -2409,7 +2437,7 @@ module tt_um_hust_apb_uart (clk,
     .B(_0325_),
     .C(_0333_),
     .X(_0334_));
- sky130_fd_sc_hd__nor3_2 _0759_ (.A(_0272_),
+ sky130_fd_sc_hd__nor3_4 _0759_ (.A(_0272_),
     .B(_0314_),
     .C(_0334_),
     .Y(_0335_));
@@ -2456,18 +2484,18 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__or2_2 _0769_ (.A(_0272_),
     .B(_0344_),
     .X(_0345_));
- sky130_fd_sc_hd__nor2_2 _0770_ (.A(_0240_),
+ sky130_fd_sc_hd__nor2_4 _0770_ (.A(_0240_),
     .B(net11),
     .Y(_0346_));
  sky130_fd_sc_hd__or2_2 _0771_ (.A(_0240_),
     .B(net11),
     .X(_0347_));
  sky130_fd_sc_hd__a21oi_2 _0772_ (.A1(_0238_),
-    .A2(eco_net_nor_35),
+    .A2(_0346_),
     .B1(_0229_),
     .Y(_0348_));
- sky130_fd_sc_hd__a21o_2 _0773_ (.A1(net163),
-    .A2(eco_net_nor_35),
+ sky130_fd_sc_hd__a21o_2 _0773_ (.A1(net164),
+    .A2(_0346_),
     .B1(_0348_),
     .X(_0010_));
  sky130_fd_sc_hd__nand2_2 _0774_ (.A(\u_apb_uart_core.u_uart_tx.state[4] ),
@@ -2482,15 +2510,15 @@ module tt_um_hust_apb_uart (clk,
     .X(_0351_));
  sky130_fd_sc_hd__and3b_2 _0777_ (.A_N(_0229_),
     .B(_0238_),
-    .C(eco_net_nor_35),
+    .C(_0346_),
     .X(_0352_));
  sky130_fd_sc_hd__and4b_2 _0778_ (.A_N(_0229_),
     .B(_0238_),
-    .C(eco_net_nor_35),
+    .C(_0346_),
     .D(_0216_),
     .X(_0353_));
- sky130_fd_sc_hd__a211o_2 _0779_ (.A1(net193),
-    .A2(eco_net_nor_35),
+ sky130_fd_sc_hd__a211o_2 _0779_ (.A1(net194),
+    .A2(_0346_),
     .B1(_0351_),
     .C1(_0353_),
     .X(_0009_));
@@ -2517,7 +2545,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__nand2_2 _0786_ (.A(_0357_),
     .B(_0358_),
     .Y(_0008_));
- sky130_fd_sc_hd__or3b_2 _0787_ (.A(eco_net_nor_35),
+ sky130_fd_sc_hd__or3b_2 _0787_ (.A(_0346_),
     .B(net18),
     .C_N(\u_apb_uart_core.u_uart_tx.state[2] ),
     .X(_0360_));
@@ -2526,16 +2554,16 @@ module tt_um_hust_apb_uart (clk,
     .A3(_0355_),
     .B1(_0360_),
     .Y(_0007_));
- sky130_fd_sc_hd__and3_2 _0789_ (.A(net193),
+ sky130_fd_sc_hd__and3_2 _0789_ (.A(\u_apb_uart_core.u_uart_tx.state[1] ),
     .B(net24),
     .C(_0347_),
     .X(_0361_));
- sky130_fd_sc_hd__a21o_2 _0790_ (.A1(net230),
+ sky130_fd_sc_hd__a21o_2 _0790_ (.A1(net245),
     .A2(_0352_),
     .B1(_0361_),
     .X(_0006_));
  sky130_fd_sc_hd__and3b_2 _0791_ (.A_N(_0350_),
-    .B(eco_net_nor_35),
+    .B(_0346_),
     .C(\u_apb_uart_core.u_uart_tx.state[4] ),
     .X(_0362_));
  sky130_fd_sc_hd__a211o_2 _0792_ (.A1(\u_apb_uart_core.tx_done ),
@@ -2603,15 +2631,15 @@ module tt_um_hust_apb_uart (clk,
     .X(_0378_));
  sky130_fd_sc_hd__inv_2 _0809_ (.A(_0378_),
     .Y(_0379_));
- sky130_fd_sc_hd__nor2_2 _0810_ (.A(eco_net_load_7),
+ sky130_fd_sc_hd__nor2_2 _0810_ (.A(net11),
     .B(_0368_),
     .Y(_0380_));
- sky130_fd_sc_hd__a31o_2 _0811_ (.A1(net230),
+ sky130_fd_sc_hd__a31o_2 _0811_ (.A1(net245),
     .A2(_0379_),
     .A3(_0380_),
     .B1(_0372_),
     .X(_0004_));
- sky130_fd_sc_hd__o21a_2 _0812_ (.A1(eco_net_load_7),
+ sky130_fd_sc_hd__o21a_2 _0812_ (.A1(net11),
     .A2(_0370_),
     .B1(_0363_),
     .X(_0381_));
@@ -2620,7 +2648,7 @@ module tt_um_hust_apb_uart (clk,
     .Y(_0382_));
  sky130_fd_sc_hd__a21o_2 _0814_ (.A1(_0368_),
     .A2(_0382_),
-    .B1(eco_net_load_7),
+    .B1(net11),
     .X(_0383_));
  sky130_fd_sc_hd__and3_2 _0815_ (.A(\u_apb_uart_core.u_uart_rx.state[3] ),
     .B(_0381_),
@@ -2629,12 +2657,12 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__nand2b_2 _0816_ (.A_N(\u_apb_uart_core.u_rx_sync.sync_ff ),
     .B(\u_apb_uart_core.u_uart_rx.rx_prev ),
     .Y(_0385_));
- sky130_fd_sc_hd__nor3_2 _0817_ (.A(eco_net_load_27),
-    .B(eco_net_load_11),
+ sky130_fd_sc_hd__nor3_2 _0817_ (.A(net43),
+    .B(net17),
     .C(_0385_),
     .Y(_0386_));
  sky130_fd_sc_hd__a31o_2 _0818_ (.A1(\u_apb_uart_core.u_uart_rx.state[0] ),
-    .A2(eco_net_nor_34),
+    .A2(_0335_),
     .A3(_0386_),
     .B1(_0384_),
     .X(_0003_));
@@ -2657,7 +2685,7 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0381_),
     .B2(\u_apb_uart_core.u_uart_rx.state[1] ),
     .X(_0389_));
- sky130_fd_sc_hd__a31o_2 _0823_ (.A1(net250),
+ sky130_fd_sc_hd__a31o_2 _0823_ (.A1(net252),
     .A2(_0363_),
     .A3(_0380_),
     .B1(_0389_),
@@ -2665,10 +2693,10 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__and2_2 _0824_ (.A(\u_apb_uart_core.u_uart_rx.state[0] ),
     .B(_0385_),
     .X(_0390_));
- sky130_fd_sc_hd__nand2_2 _0825_ (.A(net205),
+ sky130_fd_sc_hd__nand2_2 _0825_ (.A(net209),
     .B(_0364_),
     .Y(_0391_));
- sky130_fd_sc_hd__nor2_2 _0826_ (.A(eco_net_load_27),
+ sky130_fd_sc_hd__nor2_2 _0826_ (.A(net43),
     .B(_0382_),
     .Y(_0392_));
  sky130_fd_sc_hd__a21oi_2 _0827_ (.A1(\u_apb_uart_core.u_uart_rx.state[3] ),
@@ -2696,7 +2724,7 @@ module tt_um_hust_apb_uart (clk,
     .A3(\u_spi2apb.bit_count[4] ),
     .B1(_0394_),
     .X(_0396_));
- sky130_fd_sc_hd__nor2_4 _0833_ (.A(\u_spi2apb.u_cs_sync.sync_ff ),
+ sky130_fd_sc_hd__nor2_2 _0833_ (.A(\u_spi2apb.u_cs_sync.sync_ff ),
     .B(_0396_),
     .Y(_0397_));
  sky130_fd_sc_hd__and2_2 _0834_ (.A(\u_spi2apb.bit_count[1] ),
@@ -2732,25 +2760,25 @@ module tt_um_hust_apb_uart (clk,
     .B(_0394_),
     .C_N(_0405_),
     .X(_0406_));
- sky130_fd_sc_hd__nor2_2 _0843_ (.A(_0400_),
-    .B(eco_net_load_18),
+ sky130_fd_sc_hd__nor2_4 _0843_ (.A(_0400_),
+    .B(net32),
     .Y(_0407_));
- sky130_fd_sc_hd__nand2_2 _0844_ (.A(net37),
-    .B(eco_net_nor_36),
+ sky130_fd_sc_hd__nand2_2 _0844_ (.A(eco_auxfanout37_net),
+    .B(_0407_),
     .Y(_0408_));
  sky130_fd_sc_hd__o31ai_2 _0845_ (.A1(net104),
     .A2(_0404_),
     .A3(_0408_),
     .B1(_0403_),
     .Y(_0033_));
- sky130_fd_sc_hd__nor2_4 _0846_ (.A(\u_apb_uart_core.u_uart_rx.state[0] ),
-    .B(eco_net_load_11),
+ sky130_fd_sc_hd__nor2_2 _0846_ (.A(\u_apb_uart_core.u_uart_rx.state[0] ),
+    .B(net17),
     .Y(_0409_));
  sky130_fd_sc_hd__nand2_2 _0847_ (.A(_0218_),
     .B(net22),
     .Y(_0410_));
- sky130_fd_sc_hd__and4b_2 _0848_ (.A_N(eco_net_load_27),
-    .B(eco_net_nor_34),
+ sky130_fd_sc_hd__and4b_2 _0848_ (.A_N(net43),
+    .B(_0335_),
     .C(_0369_),
     .D(_0409_),
     .X(_0032_));
@@ -2758,11 +2786,11 @@ module tt_um_hust_apb_uart (clk,
     .B(_0344_),
     .X(_0411_));
  sky130_fd_sc_hd__and2b_2 _0850_ (.A_N(\u_apb_uart_core.u_baud_gen.cnt[0] ),
-    .B(eco_net_load_6),
+    .B(net9),
     .X(_0016_));
  sky130_fd_sc_hd__a21boi_2 _0851_ (.A1(\u_apb_uart_core.u_baud_gen.cnt[0] ),
     .A2(\u_apb_uart_core.u_baud_gen.cnt[1] ),
-    .B1_N(eco_net_load_6),
+    .B1_N(net9),
     .Y(_0412_));
  sky130_fd_sc_hd__o21a_2 _0852_ (.A1(\u_apb_uart_core.u_baud_gen.cnt[0] ),
     .A2(\u_apb_uart_core.u_baud_gen.cnt[1] ),
@@ -2788,13 +2816,13 @@ module tt_um_hust_apb_uart (clk,
     .X(_0416_));
  sky130_fd_sc_hd__and3b_2 _0858_ (.A_N(_0415_),
     .B(_0416_),
-    .C(eco_net_load_6),
+    .C(net9),
     .X(_0021_));
  sky130_fd_sc_hd__o21a_2 _0859_ (.A1(\u_apb_uart_core.u_baud_gen.cnt[4] ),
     .A2(_0415_),
-    .B1(eco_net_load_6),
+    .B1(net9),
     .X(_0417_));
- sky130_fd_sc_hd__a21boi_2 _0860_ (.A1(net197),
+ sky130_fd_sc_hd__a21boi_2 _0860_ (.A1(net195),
     .A2(_0415_),
     .B1_N(_0417_),
     .Y(_0022_));
@@ -2809,7 +2837,7 @@ module tt_um_hust_apb_uart (clk,
     .X(_0419_));
  sky130_fd_sc_hd__and3b_2 _0863_ (.A_N(_0418_),
     .B(_0419_),
-    .C(eco_net_load_6),
+    .C(net9),
     .X(_0023_));
  sky130_fd_sc_hd__and2_2 _0864_ (.A(\u_apb_uart_core.u_baud_gen.cnt[6] ),
     .B(_0418_),
@@ -2825,7 +2853,7 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0420_),
     .B1(net9),
     .X(_0422_));
- sky130_fd_sc_hd__a21boi_2 _0868_ (.A1(net200),
+ sky130_fd_sc_hd__a21boi_2 _0868_ (.A1(net201),
     .A2(_0420_),
     .B1_N(_0422_),
     .Y(_0025_));
@@ -2865,7 +2893,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__xnor2_2 _0878_ (.A(\u_apb_uart_core.u_baud_gen.cnt[11] ),
     .B(_0427_),
     .Y(_0429_));
- sky130_fd_sc_hd__and3_2 _0879_ (.A(eco_net_load_8),
+ sky130_fd_sc_hd__and3_2 _0879_ (.A(net14),
     .B(_0344_),
     .C(_0429_),
     .X(_0018_));
@@ -2910,7 +2938,7 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0433_),
     .B1(_0436_),
     .X(_0438_));
- sky130_fd_sc_hd__o211a_2 _0891_ (.A1(net179),
+ sky130_fd_sc_hd__o211a_2 _0891_ (.A1(net180),
     .A2(_0437_),
     .B1(_0438_),
     .C1(net21),
@@ -2919,14 +2947,14 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0433_),
     .B1(_0436_),
     .X(_0439_));
- sky130_fd_sc_hd__o211a_2 _0893_ (.A1(net136),
+ sky130_fd_sc_hd__o211a_2 _0893_ (.A1(net137),
     .A2(_0437_),
     .B1(_0439_),
     .C1(net22),
     .X(_0014_));
  sky130_fd_sc_hd__a21oi_2 _0894_ (.A1(_0214_),
     .A2(_0435_),
-    .B1(eco_net_load_11),
+    .B1(net17),
     .Y(_0015_));
  sky130_fd_sc_hd__o21bai_2 _0895_ (.A1(\u_spi2apb.apb_state[1] ),
     .A2(\u_spi2apb.request ),
@@ -2942,19 +2970,19 @@ module tt_um_hust_apb_uart (clk,
     .X(_0442_));
  sky130_fd_sc_hd__a22o_2 _0898_ (.A1(\u_apb_uart_core.data_bits[0] ),
     .A2(_0250_),
-    .B1(eco_net_load_1),
+    .B1(_0262_),
     .B2(\u_apb_uart_core.u_apb_regs.rxdata[0] ),
     .X(_0443_));
  sky130_fd_sc_hd__a22o_2 _0899_ (.A1(\u_apb_uart_core.tx_data[0] ),
     .A2(_0253_),
-    .B1(eco_net_nor_32),
+    .B1(_0261_),
     .B2(\u_apb_uart_core.tx_done ),
     .X(_0444_));
  sky130_fd_sc_hd__or3_2 _0900_ (.A(_0442_),
     .B(_0443_),
     .C(_0444_),
     .X(_0445_));
- sky130_fd_sc_hd__a22o_2 _0901_ (.A1(net147),
+ sky130_fd_sc_hd__a22o_2 _0901_ (.A1(net145),
     .A2(net33),
     .B1(_0445_),
     .B2(net31),
@@ -2965,8 +2993,8 @@ module tt_um_hust_apb_uart (clk,
     .B2(\u_apb_uart_core.u_apb_regs.ier[1] ),
     .X(_0446_));
  sky130_fd_sc_hd__a22o_2 _0903_ (.A1(\u_apb_uart_core.rx_done ),
-    .A2(eco_net_nor_32),
-    .B1(eco_net_load_1),
+    .A2(_0261_),
+    .B1(_0262_),
     .B2(\u_apb_uart_core.u_apb_regs.rxdata[1] ),
     .X(_0447_));
  sky130_fd_sc_hd__a22o_2 _0904_ (.A1(\u_apb_uart_core.data_bits[1] ),
@@ -2978,18 +3006,18 @@ module tt_um_hust_apb_uart (clk,
     .B(_0447_),
     .C(_0448_),
     .X(_0449_));
- sky130_fd_sc_hd__a22o_2 _0906_ (.A1(net144),
+ sky130_fd_sc_hd__a22o_2 _0906_ (.A1(net142),
     .A2(net33),
     .B1(_0449_),
     .B2(net31),
     .X(_0035_));
  sky130_fd_sc_hd__a22o_2 _0907_ (.A1(\u_apb_uart_core.stop_bits ),
     .A2(_0250_),
-    .B1(eco_net_nor_32),
+    .B1(_0261_),
     .B2(\u_apb_uart_core.parity_err ),
     .X(_0450_));
  sky130_fd_sc_hd__a22o_2 _0908_ (.A1(\u_apb_uart_core.div_int[2] ),
-    .A2(eco_net_load_21),
+    .A2(net36),
     .B1(_0441_),
     .B2(\u_apb_uart_core.u_apb_regs.ier[2] ),
     .X(_0451_));
@@ -3002,7 +3030,7 @@ module tt_um_hust_apb_uart (clk,
     .B(_0451_),
     .C(_0452_),
     .X(_0453_));
- sky130_fd_sc_hd__a22o_2 _0911_ (.A1(net153),
+ sky130_fd_sc_hd__a22o_2 _0911_ (.A1(net151),
     .A2(net34),
     .B1(_0453_),
     .B2(net31),
@@ -3013,7 +3041,7 @@ module tt_um_hust_apb_uart (clk,
     .B2(\u_apb_uart_core.parity_en ),
     .X(_0454_));
  sky130_fd_sc_hd__a22o_2 _0913_ (.A1(_0249_),
-    .A2(eco_net_nor_32),
+    .A2(_0261_),
     .B1(_0262_),
     .B2(\u_apb_uart_core.u_apb_regs.rxdata[3] ),
     .X(_0455_));
@@ -3022,7 +3050,7 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0454_),
     .C1(_0455_),
     .X(_0456_));
- sky130_fd_sc_hd__a22o_2 _0915_ (.A1(net149),
+ sky130_fd_sc_hd__a22o_2 _0915_ (.A1(net147),
     .A2(net34),
     .B1(_0456_),
     .B2(net31),
@@ -3033,16 +3061,16 @@ module tt_um_hust_apb_uart (clk,
     .B2(\u_apb_uart_core.tx_data[4] ),
     .X(_0457_));
  sky130_fd_sc_hd__a22o_2 _0917_ (.A1(\u_apb_uart_core.div_int[4] ),
-    .A2(eco_net_load_21),
-    .B1(eco_net_load_1),
+    .A2(net36),
+    .B1(_0262_),
     .B2(\u_apb_uart_core.u_apb_regs.rxdata[4] ),
     .X(_0458_));
- sky130_fd_sc_hd__a211o_2 _0918_ (.A1(net271),
-    .A2(eco_net_nor_32),
+ sky130_fd_sc_hd__a211o_2 _0918_ (.A1(\u_apb_uart_core.tx_dis ),
+    .A2(_0261_),
     .B1(_0457_),
     .C1(_0458_),
     .X(_0459_));
- sky130_fd_sc_hd__a22o_2 _0919_ (.A1(net164),
+ sky130_fd_sc_hd__a22o_2 _0919_ (.A1(net165),
     .A2(net34),
     .B1(_0459_),
     .B2(net31),
@@ -3053,28 +3081,28 @@ module tt_um_hust_apb_uart (clk,
     .B2(\u_apb_uart_core.tx_data[5] ),
     .X(_0460_));
  sky130_fd_sc_hd__a22o_2 _0921_ (.A1(\u_apb_uart_core.div_int[5] ),
-    .A2(eco_net_load_21),
-    .B1(eco_net_load_1),
+    .A2(net36),
+    .B1(_0262_),
     .B2(\u_apb_uart_core.u_apb_regs.rxdata[5] ),
     .X(_0461_));
  sky130_fd_sc_hd__a211o_2 _0922_ (.A1(\u_apb_uart_core.rx_dis ),
-    .A2(eco_net_nor_32),
+    .A2(_0261_),
     .B1(_0460_),
     .C1(_0461_),
     .X(_0462_));
- sky130_fd_sc_hd__a22o_2 _0923_ (.A1(net145),
+ sky130_fd_sc_hd__a22o_2 _0923_ (.A1(net144),
     .A2(net34),
     .B1(_0462_),
     .B2(net31),
     .X(_0039_));
  sky130_fd_sc_hd__a22o_2 _0924_ (.A1(net43),
     .A2(_0250_),
-    .B1(eco_net_load_1),
+    .B1(_0262_),
     .B2(\u_apb_uart_core.u_apb_regs.rxdata[6] ),
     .X(_0463_));
  sky130_fd_sc_hd__a221o_2 _0925_ (.A1(\u_apb_uart_core.div_int[6] ),
-    .A2(eco_net_load_21),
-    .B1(eco_net_nor_32),
+    .A2(net36),
+    .B1(_0261_),
     .B2(\u_apb_uart_core.u_apb_regs.frame_err ),
     .C1(_0463_),
     .X(_0464_));
@@ -3082,14 +3110,14 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0253_),
     .B1(_0464_),
     .X(_0465_));
- sky130_fd_sc_hd__a22o_2 _0927_ (.A1(net150),
+ sky130_fd_sc_hd__a22o_2 _0927_ (.A1(net148),
     .A2(net34),
     .B1(_0465_),
     .B2(net31),
     .X(_0040_));
  sky130_fd_sc_hd__a22o_2 _0928_ (.A1(\u_apb_uart_core.div_int[7] ),
-    .A2(eco_net_load_21),
-    .B1(eco_net_nor_32),
+    .A2(net36),
+    .B1(_0261_),
     .B2(\u_apb_uart_core.u_apb_regs.overrun ),
     .X(_0466_));
  sky130_fd_sc_hd__a22o_2 _0929_ (.A1(\u_apb_uart_core.tx_data[7] ),
@@ -3108,43 +3136,43 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__and2_2 _0932_ (.A(_0241_),
     .B(_0432_),
     .X(_0469_));
- sky130_fd_sc_hd__a22o_2 _0933_ (.A1(net151),
+ sky130_fd_sc_hd__a22o_2 _0933_ (.A1(net149),
     .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_int[8] ),
     .X(_0042_));
- sky130_fd_sc_hd__a22o_2 _0934_ (.A1(\u_spi2apb.read_data[9] ),
-    .A2(eco_net_load_19),
+ sky130_fd_sc_hd__a22o_2 _0934_ (.A1(net153),
+    .A2(net33),
     .B1(_0469_),
-    .B2(net137),
+    .B2(\u_apb_uart_core.div_int[9] ),
     .X(_0043_));
  sky130_fd_sc_hd__a22o_2 _0935_ (.A1(net156),
-    .A2(eco_net_load_19),
+    .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_int[10] ),
     .X(_0044_));
- sky130_fd_sc_hd__a22o_2 _0936_ (.A1(net167),
-    .A2(eco_net_load_19),
+ sky130_fd_sc_hd__a22o_2 _0936_ (.A1(net168),
+    .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_int[11] ),
     .X(_0045_));
- sky130_fd_sc_hd__a22o_2 _0937_ (.A1(net208),
-    .A2(eco_net_load_19),
+ sky130_fd_sc_hd__a22o_2 _0937_ (.A1(net210),
+    .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_frac[0] ),
     .X(_0046_));
- sky130_fd_sc_hd__a22o_2 _0938_ (.A1(net182),
+ sky130_fd_sc_hd__a22o_2 _0938_ (.A1(net183),
     .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_frac[1] ),
     .X(_0047_));
- sky130_fd_sc_hd__a22o_2 _0939_ (.A1(net165),
+ sky130_fd_sc_hd__a22o_2 _0939_ (.A1(net166),
     .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_frac[2] ),
     .X(_0048_));
  sky130_fd_sc_hd__a22o_2 _0940_ (.A1(net133),
-    .A2(eco_net_load_19),
+    .A2(net33),
     .B1(_0469_),
     .B2(\u_apb_uart_core.div_frac[3] ),
     .X(_0049_));
@@ -3152,7 +3180,7 @@ module tt_um_hust_apb_uart (clk,
     .B(net38),
     .C(\u_spi2apb.u_mosi_sync.sync_ff ),
     .X(_0470_));
- sky130_fd_sc_hd__a22o_2 _0942_ (.A1(net267),
+ sky130_fd_sc_hd__a22o_2 _0942_ (.A1(net269),
     .A2(_0408_),
     .B1(_0470_),
     .B2(_0399_),
@@ -3168,7 +3196,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__and2_2 _0945_ (.A(net37),
     .B(\u_spi2apb.cmd[2] ),
     .X(_0472_));
- sky130_fd_sc_hd__mux2_1 _0946_ (.A0(net114),
+ sky130_fd_sc_hd__mux2_1 _0946_ (.A0(net110),
     .A1(\paddr[4] ),
     .S(_0408_),
     .X(_0052_));
@@ -3179,51 +3207,51 @@ module tt_um_hust_apb_uart (clk,
     .A1(\paddr[5] ),
     .S(_0408_),
     .X(_0053_));
- sky130_fd_sc_hd__nor2_2 _0949_ (.A(_0254_),
+ sky130_fd_sc_hd__nor2_4 _0949_ (.A(_0254_),
     .B(_0268_),
     .Y(_0474_));
- sky130_fd_sc_hd__nor2_4 _0950_ (.A(net18),
-    .B(eco_net_nor_37),
+ sky130_fd_sc_hd__nor2_2 _0950_ (.A(net18),
+    .B(_0474_),
     .Y(_0475_));
  sky130_fd_sc_hd__a22o_2 _0951_ (.A1(\pwdata[0] ),
-    .A2(eco_net_nor_37),
+    .A2(_0474_),
     .B1(_0475_),
-    .B2(net262),
+    .B2(net264),
     .X(_0054_));
- sky130_fd_sc_hd__a22o_2 _0952_ (.A1(net218),
-    .A2(eco_net_nor_37),
+ sky130_fd_sc_hd__a22o_2 _0952_ (.A1(net234),
+    .A2(_0474_),
     .B1(_0475_),
-    .B2(\u_apb_uart_core.tx_data[1] ),
+    .B2(net236),
     .X(_0055_));
- sky130_fd_sc_hd__a22o_2 _0953_ (.A1(net238),
-    .A2(eco_net_nor_37),
+ sky130_fd_sc_hd__a22o_2 _0953_ (.A1(net225),
+    .A2(_0474_),
     .B1(_0475_),
     .B2(\u_apb_uart_core.tx_data[2] ),
     .X(_0056_));
- sky130_fd_sc_hd__a22o_2 _0954_ (.A1(net231),
-    .A2(eco_net_nor_37),
+ sky130_fd_sc_hd__a22o_2 _0954_ (.A1(net229),
+    .A2(_0474_),
     .B1(_0475_),
-    .B2(\u_apb_uart_core.tx_data[3] ),
+    .B2(net246),
     .X(_0057_));
- sky130_fd_sc_hd__a22o_2 _0955_ (.A1(net226),
-    .A2(eco_net_nor_37),
+ sky130_fd_sc_hd__a22o_2 _0955_ (.A1(net243),
+    .A2(_0474_),
     .B1(_0475_),
     .B2(\u_apb_uart_core.tx_data[4] ),
     .X(_0058_));
- sky130_fd_sc_hd__a22o_2 _0956_ (.A1(net214),
-    .A2(eco_net_nor_37),
+ sky130_fd_sc_hd__a22o_2 _0956_ (.A1(net231),
+    .A2(_0474_),
     .B1(_0475_),
     .B2(\u_apb_uart_core.tx_data[5] ),
     .X(_0059_));
  sky130_fd_sc_hd__a22o_2 _0957_ (.A1(\pwdata[6] ),
-    .A2(eco_net_nor_37),
+    .A2(_0474_),
     .B1(_0475_),
-    .B2(net243),
+    .B2(net241),
     .X(_0060_));
  sky130_fd_sc_hd__a22o_2 _0958_ (.A1(\pwdata[7] ),
-    .A2(eco_net_nor_37),
+    .A2(_0474_),
     .B1(_0475_),
-    .B2(net170),
+    .B2(net171),
     .X(_0061_));
  sky130_fd_sc_hd__nor2_2 _0959_ (.A(_0251_),
     .B(_0268_),
@@ -3231,12 +3259,12 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__nor2_2 _0960_ (.A(net17),
     .B(_0476_),
     .Y(_0477_));
- sky130_fd_sc_hd__a22o_2 _0961_ (.A1(net216),
+ sky130_fd_sc_hd__a22o_2 _0961_ (.A1(net266),
     .A2(_0476_),
     .B1(_0477_),
     .B2(\u_apb_uart_core.data_bits[0] ),
     .X(_0062_));
- sky130_fd_sc_hd__a22o_2 _0962_ (.A1(net218),
+ sky130_fd_sc_hd__a22o_2 _0962_ (.A1(net234),
     .A2(_0476_),
     .B1(_0477_),
     .B2(\u_apb_uart_core.data_bits[1] ),
@@ -3244,14 +3272,14 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__a22o_2 _0963_ (.A1(\pwdata[2] ),
     .A2(_0476_),
     .B1(_0477_),
-    .B2(net220),
+    .B2(net215),
     .X(_0064_));
- sky130_fd_sc_hd__a22o_2 _0964_ (.A1(net231),
+ sky130_fd_sc_hd__a22o_2 _0964_ (.A1(net229),
     .A2(_0476_),
     .B1(_0477_),
-    .B2(net230),
+    .B2(\u_apb_uart_core.parity_en ),
     .X(_0065_));
- sky130_fd_sc_hd__a22o_2 _0965_ (.A1(net226),
+ sky130_fd_sc_hd__a22o_2 _0965_ (.A1(net243),
     .A2(_0476_),
     .B1(_0477_),
     .B2(\u_apb_uart_core.parity_type ),
@@ -3259,54 +3287,54 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__a22o_2 _0966_ (.A1(\pwdata[5] ),
     .A2(_0476_),
     .B1(_0477_),
-    .B2(net211),
+    .B2(net212),
     .X(_0067_));
  sky130_fd_sc_hd__a22o_2 _0967_ (.A1(\pwdata[6] ),
     .A2(_0476_),
     .B1(_0477_),
-    .B2(net203),
+    .B2(net204),
     .X(_0068_));
- sky130_fd_sc_hd__o22a_2 _0968_ (.A1(net216),
+ sky130_fd_sc_hd__o22a_2 _0968_ (.A1(net266),
     .A2(_0270_),
     .B1(_0272_),
     .B2(\u_apb_uart_core.div_int[0] ),
     .X(_0069_));
- sky130_fd_sc_hd__a22o_2 _0969_ (.A1(net218),
+ sky130_fd_sc_hd__a22o_2 _0969_ (.A1(net234),
     .A2(net15),
     .B1(net14),
-    .B2(net253),
+    .B2(net255),
     .X(_0070_));
- sky130_fd_sc_hd__o22a_2 _0970_ (.A1(net238),
+ sky130_fd_sc_hd__o22a_2 _0970_ (.A1(net225),
     .A2(_0270_),
     .B1(_0272_),
-    .B2(net248),
+    .B2(net250),
     .X(_0071_));
- sky130_fd_sc_hd__o22a_2 _0971_ (.A1(net231),
+ sky130_fd_sc_hd__o22a_2 _0971_ (.A1(net229),
     .A2(_0270_),
     .B1(_0272_),
-    .B2(net251),
+    .B2(net253),
     .X(_0072_));
- sky130_fd_sc_hd__a22o_2 _0972_ (.A1(net270),
-    .A2(eco_net_load_9),
-    .B1(eco_net_load_8),
+ sky130_fd_sc_hd__a22o_2 _0972_ (.A1(net272),
+    .A2(net15),
+    .B1(net14),
     .B2(\u_apb_uart_core.div_int[4] ),
     .X(_0073_));
- sky130_fd_sc_hd__a22o_2 _0973_ (.A1(net214),
-    .A2(eco_net_load_9),
-    .B1(eco_net_load_8),
-    .B2(net256),
+ sky130_fd_sc_hd__a22o_2 _0973_ (.A1(net231),
+    .A2(net15),
+    .B1(net14),
+    .B2(net257),
     .X(_0074_));
- sky130_fd_sc_hd__a22o_2 _0974_ (.A1(net260),
-    .A2(eco_net_load_9),
-    .B1(eco_net_load_8),
+ sky130_fd_sc_hd__a22o_2 _0974_ (.A1(net262),
+    .A2(net15),
+    .B1(net14),
     .B2(\u_apb_uart_core.div_int[6] ),
     .X(_0075_));
- sky130_fd_sc_hd__a22o_2 _0975_ (.A1(net234),
-    .A2(eco_net_load_9),
-    .B1(eco_net_load_8),
+ sky130_fd_sc_hd__a22o_2 _0975_ (.A1(net222),
+    .A2(net15),
+    .B1(net14),
     .B2(\u_apb_uart_core.div_int[7] ),
     .X(_0076_));
- sky130_fd_sc_hd__a22o_2 _0976_ (.A1(net222),
+ sky130_fd_sc_hd__a22o_2 _0976_ (.A1(net238),
     .A2(net15),
     .B1(net14),
     .B2(\u_apb_uart_core.div_int[8] ),
@@ -3314,16 +3342,16 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__a22o_2 _0977_ (.A1(net159),
     .A2(net15),
     .B1(net14),
-    .B2(net137),
+    .B2(net163),
     .X(_0078_));
- sky130_fd_sc_hd__a22o_2 _0978_ (.A1(net108),
+ sky130_fd_sc_hd__a22o_2 _0978_ (.A1(net112),
     .A2(net15),
     .B1(net14),
     .B2(\u_apb_uart_core.div_int[10] ),
     .X(_0079_));
- sky130_fd_sc_hd__a22o_2 _0979_ (.A1(net110),
+ sky130_fd_sc_hd__a22o_2 _0979_ (.A1(net114),
     .A2(net15),
-    .B1(eco_net_nor_33),
+    .B1(_0271_),
     .B2(\u_apb_uart_core.div_int[11] ),
     .X(_0080_));
  sky130_fd_sc_hd__o22a_2 _0980_ (.A1(net126),
@@ -3331,14 +3359,14 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0272_),
     .B2(\u_apb_uart_core.div_frac[0] ),
     .X(_0081_));
- sky130_fd_sc_hd__a22o_2 _0981_ (.A1(net112),
+ sky130_fd_sc_hd__a22o_2 _0981_ (.A1(net108),
     .A2(_0269_),
-    .B1(eco_net_nor_33),
+    .B1(_0271_),
     .B2(\u_apb_uart_core.div_frac[1] ),
     .X(_0082_));
  sky130_fd_sc_hd__a22o_2 _0982_ (.A1(net123),
     .A2(_0269_),
-    .B1(eco_net_nor_33),
+    .B1(_0271_),
     .B2(\u_apb_uart_core.div_frac[2] ),
     .X(_0083_));
  sky130_fd_sc_hd__o22a_2 _0983_ (.A1(net116),
@@ -3349,52 +3377,52 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__and2b_2 _0984_ (.A_N(_0268_),
     .B(_0441_),
     .X(_0478_));
- sky130_fd_sc_hd__nor2_2 _0985_ (.A(eco_net_load_11),
+ sky130_fd_sc_hd__nor2_2 _0985_ (.A(net17),
     .B(_0478_),
     .Y(_0479_));
  sky130_fd_sc_hd__a22o_2 _0986_ (.A1(\pwdata[0] ),
     .A2(_0478_),
     .B1(_0479_),
-    .B2(net175),
+    .B2(net176),
     .X(_0085_));
  sky130_fd_sc_hd__a22o_2 _0987_ (.A1(\pwdata[1] ),
     .A2(_0478_),
     .B1(_0479_),
-    .B2(net185),
+    .B2(net186),
     .X(_0086_));
  sky130_fd_sc_hd__a22o_2 _0988_ (.A1(\pwdata[2] ),
     .A2(_0478_),
     .B1(_0479_),
-    .B2(net191),
+    .B2(net192),
     .X(_0087_));
  sky130_fd_sc_hd__or2_2 _0989_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[0] ),
-    .B(eco_net_load_2),
+    .B(_0436_),
     .X(_0480_));
- sky130_fd_sc_hd__o211a_2 _0990_ (.A1(net178),
-    .A2(eco_net_load_3),
+ sky130_fd_sc_hd__o211a_2 _0990_ (.A1(net179),
+    .A2(_0437_),
     .B1(_0480_),
-    .C1(eco_net_load_14),
+    .C1(net22),
     .X(_0088_));
  sky130_fd_sc_hd__or2_2 _0991_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[1] ),
-    .B(eco_net_load_2),
+    .B(_0436_),
     .X(_0481_));
- sky130_fd_sc_hd__o211a_2 _0992_ (.A1(net194),
-    .A2(eco_net_load_3),
+ sky130_fd_sc_hd__o211a_2 _0992_ (.A1(net196),
+    .A2(_0437_),
     .B1(_0481_),
-    .C1(eco_net_load_13),
+    .C1(net21),
     .X(_0089_));
  sky130_fd_sc_hd__or2_2 _0993_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[2] ),
-    .B(eco_net_load_2),
+    .B(_0436_),
     .X(_0482_));
- sky130_fd_sc_hd__o211a_2 _0994_ (.A1(net177),
-    .A2(eco_net_load_3),
+ sky130_fd_sc_hd__o211a_2 _0994_ (.A1(net178),
+    .A2(_0437_),
     .B1(_0482_),
-    .C1(eco_net_load_14),
+    .C1(net22),
     .X(_0090_));
  sky130_fd_sc_hd__or2_2 _0995_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[3] ),
     .B(_0436_),
     .X(_0483_));
- sky130_fd_sc_hd__o211a_2 _0996_ (.A1(net174),
+ sky130_fd_sc_hd__o211a_2 _0996_ (.A1(net175),
     .A2(_0437_),
     .B1(_0483_),
     .C1(net25),
@@ -3402,31 +3430,31 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__or2_2 _0997_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[4] ),
     .B(_0436_),
     .X(_0484_));
- sky130_fd_sc_hd__o211a_2 _0998_ (.A1(net190),
-    .A2(eco_net_load_3),
+ sky130_fd_sc_hd__o211a_2 _0998_ (.A1(net191),
+    .A2(_0437_),
     .B1(_0484_),
     .C1(net21),
     .X(_0092_));
  sky130_fd_sc_hd__or2_2 _0999_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[5] ),
     .B(_0436_),
     .X(_0485_));
- sky130_fd_sc_hd__o211a_2 _1000_ (.A1(net189),
+ sky130_fd_sc_hd__o211a_2 _1000_ (.A1(net190),
     .A2(_0437_),
     .B1(_0485_),
     .C1(net21),
     .X(_0093_));
  sky130_fd_sc_hd__or2_2 _1001_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[6] ),
-    .B(eco_net_load_2),
+    .B(_0436_),
     .X(_0486_));
- sky130_fd_sc_hd__o211a_2 _1002_ (.A1(net181),
-    .A2(eco_net_load_3),
+ sky130_fd_sc_hd__o211a_2 _1002_ (.A1(net182),
+    .A2(_0437_),
     .B1(_0486_),
     .C1(net21),
     .X(_0094_));
  sky130_fd_sc_hd__or2_2 _1003_ (.A(\u_apb_uart_core.u_apb_regs.rxdata[7] ),
-    .B(eco_net_load_2),
+    .B(_0436_),
     .X(_0487_));
- sky130_fd_sc_hd__o211a_2 _1004_ (.A1(net184),
+ sky130_fd_sc_hd__o211a_2 _1004_ (.A1(net185),
     .A2(_0437_),
     .B1(_0487_),
     .C1(net21),
@@ -3434,7 +3462,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__xor2_2 _1005_ (.A(\u_apb_uart_core.u_baud_gen.acc[0] ),
     .B(\u_apb_uart_core.div_frac[0] ),
     .X(_0488_));
- sky130_fd_sc_hd__a22o_2 _1006_ (.A1(net266),
+ sky130_fd_sc_hd__a22o_2 _1006_ (.A1(net268),
     .A2(net10),
     .B1(_0488_),
     .B2(net13),
@@ -3447,7 +3475,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__nor2_2 _1008_ (.A(_0280_),
     .B(_0489_),
     .Y(_0490_));
- sky130_fd_sc_hd__a22o_2 _1009_ (.A1(net225),
+ sky130_fd_sc_hd__a22o_2 _1009_ (.A1(net218),
     .A2(net10),
     .B1(_0490_),
     .B2(net13),
@@ -3455,7 +3483,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__xnor2_2 _1010_ (.A(_0276_),
     .B(_0281_),
     .Y(_0491_));
- sky130_fd_sc_hd__a22o_2 _1011_ (.A1(net202),
+ sky130_fd_sc_hd__a22o_2 _1011_ (.A1(net203),
     .A2(net10),
     .B1(_0491_),
     .B2(net13),
@@ -3468,13 +3496,13 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0492_),
     .B2(net13),
     .X(_0099_));
- sky130_fd_sc_hd__o31a_2 _1014_ (.A1(eco_net_load_27),
-    .A2(eco_net_load_7),
+ sky130_fd_sc_hd__o31a_2 _1014_ (.A1(net43),
+    .A2(net11),
     .A3(_0390_),
     .B1(net22),
     .X(_0493_));
- sky130_fd_sc_hd__o31ai_2 _1015_ (.A1(eco_net_load_27),
-    .A2(eco_net_load_7),
+ sky130_fd_sc_hd__o31ai_2 _1015_ (.A1(net43),
+    .A2(net11),
     .A3(_0390_),
     .B1(net22),
     .Y(_0494_));
@@ -3502,7 +3530,7 @@ module tt_um_hust_apb_uart (clk,
     .B(_0499_),
     .C(_0500_),
     .X(_0501_));
- sky130_fd_sc_hd__mux2_1 _1023_ (.A0(net136),
+ sky130_fd_sc_hd__mux2_1 _1023_ (.A0(net137),
     .A1(_0501_),
     .S(_0497_),
     .X(_0100_));
@@ -3518,7 +3546,7 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0493_),
     .C1(\u_apb_uart_core.u_rx_sync.sync_ff ),
     .Y(_0504_));
- sky130_fd_sc_hd__o21a_2 _1027_ (.A1(net179),
+ sky130_fd_sc_hd__o21a_2 _1027_ (.A1(net180),
     .A2(_0504_),
     .B1(_0495_),
     .X(_0101_));
@@ -3526,24 +3554,24 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0218_),
     .B1(_0493_),
     .Y(_0505_));
- sky130_fd_sc_hd__a22o_2 _1029_ (.A1(net254),
+ sky130_fd_sc_hd__a22o_2 _1029_ (.A1(net256),
     .A2(_0493_),
     .B1(_0505_),
-    .B2(eco_net_load_14),
+    .B2(net22),
     .X(_0102_));
  sky130_fd_sc_hd__a31o_2 _1030_ (.A1(_0244_),
     .A2(_0365_),
     .A3(_0409_),
     .B1(_0493_),
     .X(_0506_));
- sky130_fd_sc_hd__o21a_2 _1031_ (.A1(net236),
+ sky130_fd_sc_hd__o21a_2 _1031_ (.A1(net224),
     .A2(net7),
     .B1(_0506_),
     .X(_0103_));
  sky130_fd_sc_hd__a31o_2 _1032_ (.A1(\u_apb_uart_core.u_uart_rx.tick_cnt[0] ),
     .A2(\u_apb_uart_core.u_uart_rx.tick_cnt[1] ),
     .A3(net7),
-    .B1(net268),
+    .B1(net270),
     .X(_0507_));
  sky130_fd_sc_hd__nor2_2 _1033_ (.A(_0367_),
     .B(_0493_),
@@ -3559,7 +3587,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__nand2_2 _1036_ (.A(net7),
     .B(_0509_),
     .Y(_0510_));
- sky130_fd_sc_hd__o21a_2 _1037_ (.A1(net257),
+ sky130_fd_sc_hd__o21a_2 _1037_ (.A1(net259),
     .A2(_0508_),
     .B1(_0510_),
     .X(_0105_));
@@ -3571,21 +3599,21 @@ module tt_um_hust_apb_uart (clk,
     .A1(_0510_),
     .S(net42),
     .X(_0106_));
- sky130_fd_sc_hd__xor2_2 _1040_ (.A(eco_net_load_26),
+ sky130_fd_sc_hd__xor2_2 _1040_ (.A(net42),
     .B(net41),
     .X(_0512_));
- sky130_fd_sc_hd__a22o_2 _1041_ (.A1(eco_net_load_25),
+ sky130_fd_sc_hd__a22o_2 _1041_ (.A1(net41),
     .A2(_0510_),
     .B1(_0511_),
     .B2(_0512_),
     .X(_0107_));
- sky130_fd_sc_hd__nand2_2 _1042_ (.A(eco_net_load_26),
-    .B(eco_net_load_25),
+ sky130_fd_sc_hd__nand2_2 _1042_ (.A(net42),
+    .B(net41),
     .Y(_0513_));
- sky130_fd_sc_hd__xnor2_2 _1043_ (.A(eco_net_load_5),
+ sky130_fd_sc_hd__xnor2_2 _1043_ (.A(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
     .B(_0513_),
     .Y(_0514_));
- sky130_fd_sc_hd__a22o_2 _1044_ (.A1(eco_net_load_5),
+ sky130_fd_sc_hd__a22o_2 _1044_ (.A1(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
     .A2(_0510_),
     .B1(_0511_),
     .B2(_0514_),
@@ -3596,7 +3624,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__xor2_2 _1046_ (.A(\u_apb_uart_core.u_uart_rx.bit_idx[3] ),
     .B(_0515_),
     .X(_0516_));
- sky130_fd_sc_hd__a22o_2 _1047_ (.A1(net247),
+ sky130_fd_sc_hd__a22o_2 _1047_ (.A1(net249),
     .A2(_0510_),
     .B1(_0511_),
     .B2(_0516_),
@@ -3606,19 +3634,19 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0494_),
     .C1(_0496_),
     .X(_0517_));
- sky130_fd_sc_hd__or3b_2 _1049_ (.A(eco_net_load_25),
-    .B(eco_net_load_5),
-    .C_N(eco_net_load_26),
+ sky130_fd_sc_hd__or3b_2 _1049_ (.A(net41),
+    .B(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
+    .C_N(net42),
     .X(_0518_));
- sky130_fd_sc_hd__mux2_1 _1050_ (.A0(eco_net_load_24),
+ sky130_fd_sc_hd__mux2_1 _1050_ (.A0(net40),
     .A1(\u_apb_uart_core.rx_data[0] ),
     .S(_0518_),
     .X(_0519_));
  sky130_fd_sc_hd__and3_2 _1051_ (.A(_0218_),
-    .B(eco_net_load_14),
+    .B(net22),
     .C(_0519_),
     .X(_0520_));
- sky130_fd_sc_hd__mux2_1 _1052_ (.A0(net178),
+ sky130_fd_sc_hd__mux2_1 _1052_ (.A0(net179),
     .A1(_0520_),
     .S(_0517_),
     .X(_0110_));
@@ -3626,15 +3654,15 @@ module tt_um_hust_apb_uart (clk,
     .B(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
     .C_N(net41),
     .X(_0521_));
- sky130_fd_sc_hd__mux2_1 _1054_ (.A0(eco_net_load_24),
+ sky130_fd_sc_hd__mux2_1 _1054_ (.A0(net40),
     .A1(\u_apb_uart_core.rx_data[1] ),
     .S(_0521_),
     .X(_0522_));
  sky130_fd_sc_hd__and3_2 _1055_ (.A(_0218_),
-    .B(eco_net_load_13),
+    .B(net21),
     .C(_0522_),
     .X(_0523_));
- sky130_fd_sc_hd__mux2_1 _1056_ (.A0(net194),
+ sky130_fd_sc_hd__mux2_1 _1056_ (.A0(net196),
     .A1(_0523_),
     .S(_0517_),
     .X(_0111_));
@@ -3649,7 +3677,7 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0524_),
     .C1(_0409_),
     .X(_0525_));
- sky130_fd_sc_hd__mux2_1 _1059_ (.A0(net177),
+ sky130_fd_sc_hd__mux2_1 _1059_ (.A0(net178),
     .A1(_0525_),
     .S(_0517_),
     .X(_0112_));
@@ -3665,51 +3693,51 @@ module tt_um_hust_apb_uart (clk,
     .B(net22),
     .C(_0527_),
     .X(_0528_));
- sky130_fd_sc_hd__mux2_1 _1063_ (.A0(net174),
+ sky130_fd_sc_hd__mux2_1 _1063_ (.A0(net175),
     .A1(_0528_),
     .S(_0517_),
     .X(_0113_));
- sky130_fd_sc_hd__and3b_2 _1064_ (.A_N(eco_net_load_25),
-    .B(eco_net_load_5),
-    .C(eco_net_load_26),
+ sky130_fd_sc_hd__and3b_2 _1064_ (.A_N(net41),
+    .B(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
+    .C(net42),
     .X(_0529_));
  sky130_fd_sc_hd__mux2_1 _1065_ (.A0(\u_apb_uart_core.rx_data[4] ),
-    .A1(eco_net_load_24),
+    .A1(net40),
     .S(_0529_),
     .X(_0530_));
  sky130_fd_sc_hd__and3_2 _1066_ (.A(_0218_),
-    .B(eco_net_load_13),
+    .B(net21),
     .C(_0530_),
     .X(_0531_));
- sky130_fd_sc_hd__mux2_1 _1067_ (.A0(net190),
+ sky130_fd_sc_hd__mux2_1 _1067_ (.A0(net191),
     .A1(_0531_),
     .S(_0517_),
     .X(_0114_));
- sky130_fd_sc_hd__and3b_2 _1068_ (.A_N(eco_net_load_26),
-    .B(eco_net_load_25),
-    .C(eco_net_load_5),
+ sky130_fd_sc_hd__and3b_2 _1068_ (.A_N(net42),
+    .B(net41),
+    .C(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
     .X(_0532_));
  sky130_fd_sc_hd__mux2_1 _1069_ (.A0(\u_apb_uart_core.rx_data[5] ),
-    .A1(eco_net_load_24),
+    .A1(net40),
     .S(_0532_),
     .X(_0533_));
  sky130_fd_sc_hd__and3_2 _1070_ (.A(_0218_),
-    .B(eco_net_load_13),
+    .B(net21),
     .C(_0533_),
     .X(_0534_));
- sky130_fd_sc_hd__mux2_1 _1071_ (.A0(net189),
+ sky130_fd_sc_hd__mux2_1 _1071_ (.A0(net190),
     .A1(_0534_),
     .S(_0517_),
     .X(_0115_));
  sky130_fd_sc_hd__mux2_1 _1072_ (.A0(\u_apb_uart_core.rx_data[6] ),
-    .A1(eco_net_load_24),
+    .A1(net40),
     .S(_0515_),
     .X(_0535_));
  sky130_fd_sc_hd__and3_2 _1073_ (.A(_0218_),
-    .B(eco_net_load_14),
+    .B(net22),
     .C(_0535_),
     .X(_0536_));
- sky130_fd_sc_hd__mux2_1 _1074_ (.A0(net181),
+ sky130_fd_sc_hd__mux2_1 _1074_ (.A0(net182),
     .A1(_0536_),
     .S(_0517_),
     .X(_0116_));
@@ -3722,10 +3750,10 @@ module tt_um_hust_apb_uart (clk,
     .S(_0537_),
     .X(_0538_));
  sky130_fd_sc_hd__and3_2 _1077_ (.A(_0218_),
-    .B(eco_net_load_13),
+    .B(net21),
     .C(_0538_),
     .X(_0539_));
- sky130_fd_sc_hd__mux2_1 _1078_ (.A0(net184),
+ sky130_fd_sc_hd__mux2_1 _1078_ (.A0(net185),
     .A1(_0539_),
     .S(_0517_),
     .X(_0117_));
@@ -3739,14 +3767,14 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__nor2_2 _1081_ (.A(_0410_),
     .B(_0498_),
     .Y(_0541_));
- sky130_fd_sc_hd__mux2_1 _1082_ (.A0(net210),
+ sky130_fd_sc_hd__mux2_1 _1082_ (.A0(net211),
     .A1(_0541_),
     .S(_0517_),
     .X(_0119_));
  sky130_fd_sc_hd__a31o_2 _1083_ (.A1(net8),
     .A2(_0502_),
     .A3(_0509_),
-    .B1(net264),
+    .B1(net265),
     .X(_0542_));
  sky130_fd_sc_hd__and2_2 _1084_ (.A(_0495_),
     .B(_0542_),
@@ -3768,7 +3796,7 @@ module tt_um_hust_apb_uart (clk,
     .X(_0547_));
  sky130_fd_sc_hd__o21ai_2 _1090_ (.A1(_0240_),
     .A2(net12),
-    .B1(eco_net_load_10),
+    .B1(net16),
     .Y(_0548_));
  sky130_fd_sc_hd__o211a_2 _1091_ (.A1(_0349_),
     .A2(_0544_),
@@ -3797,11 +3825,11 @@ module tt_um_hust_apb_uart (clk,
     .A1(_0553_),
     .S(_0549_),
     .X(_0121_));
- sky130_fd_sc_hd__nor2_2 _1097_ (.A(net18),
+ sky130_fd_sc_hd__nor2_4 _1097_ (.A(net18),
     .B(_0545_),
     .Y(_0554_));
  sky130_fd_sc_hd__and2b_2 _1098_ (.A_N(\u_apb_uart_core.u_uart_tx.state[3] ),
-    .B(eco_net_load_4),
+    .B(eco_aux_1097__net),
     .X(_0555_));
  sky130_fd_sc_hd__inv_2 _1099_ (.A(_0555_),
     .Y(_0556_));
@@ -3842,7 +3870,7 @@ module tt_um_hust_apb_uart (clk,
     .X(_0563_));
  sky130_fd_sc_hd__a2bb2o_2 _1109_ (.A1_N(_0559_),
     .A2_N(_0563_),
-    .B1(net245),
+    .B1(net247),
     .B2(_0558_),
     .X(_0124_));
  sky130_fd_sc_hd__or2_2 _1110_ (.A(\u_apb_uart_core.u_uart_tx.tick_cnt[3] ),
@@ -3853,7 +3881,7 @@ module tt_um_hust_apb_uart (clk,
     .Y(_0565_));
  sky130_fd_sc_hd__a2bb2o_2 _1112_ (.A1_N(_0559_),
     .A2_N(_0565_),
-    .B1(net258),
+    .B1(net260),
     .B2(_0558_),
     .X(_0125_));
  sky130_fd_sc_hd__nand3_2 _1113_ (.A(_0357_),
@@ -3865,9 +3893,9 @@ module tt_um_hust_apb_uart (clk,
     .C(_0546_),
     .D(_0555_),
     .X(_0567_));
- sky130_fd_sc_hd__a41o_2 _1115_ (.A1(eco_net_nor_35),
+ sky130_fd_sc_hd__a41o_2 _1115_ (.A1(_0346_),
     .A2(_0357_),
-    .A3(eco_net_load_10),
+    .A3(net16),
     .A4(_0556_),
     .B1(\u_apb_uart_core.u_uart_tx.bit_idx[0] ),
     .X(_0568_));
@@ -3896,7 +3924,7 @@ module tt_um_hust_apb_uart (clk,
     .X(_0572_));
  sky130_fd_sc_hd__a2bb2o_2 _1122_ (.A1_N(_0567_),
     .A2_N(_0572_),
-    .B1(net249),
+    .B1(net251),
     .B2(_0566_),
     .X(_0128_));
  sky130_fd_sc_hd__xnor2_2 _1123_ (.A(\u_apb_uart_core.u_uart_tx.bit_idx[3] ),
@@ -3905,7 +3933,7 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__a2bb2o_2 _1124_ (.A1_N(_0573_),
     .A2_N(_0567_),
     .B1(_0566_),
-    .B2(net255),
+    .B2(net258),
     .X(_0129_));
  sky130_fd_sc_hd__a41oi_2 _1125_ (.A1(\u_apb_uart_core.u_uart_tx.tick_cnt[3] ),
     .A2(_0239_),
@@ -3915,94 +3943,94 @@ module tt_um_hust_apb_uart (clk,
     .Y(_0574_));
  sky130_fd_sc_hd__a221o_2 _1126_ (.A1(net12),
     .A2(net16),
-    .B1(eco_net_nor_38),
+    .B1(_0554_),
     .B2(_0358_),
     .C1(_0574_),
     .X(_0575_));
- sky130_fd_sc_hd__nor2_2 _1127_ (.A(_0354_),
+ sky130_fd_sc_hd__nor2_4 _1127_ (.A(_0354_),
     .B(_0575_),
     .Y(_0576_));
- sky130_fd_sc_hd__a22o_2 _1128_ (.A1(net146),
+ sky130_fd_sc_hd__a22o_2 _1128_ (.A1(net143),
     .A2(net16),
-    .B1(eco_net_load_4),
+    .B1(_0554_),
     .B2(\u_apb_uart_core.tx_data[0] ),
     .X(_0577_));
- sky130_fd_sc_hd__mux2_1 _1129_ (.A0(net169),
+ sky130_fd_sc_hd__mux2_1 _1129_ (.A0(net170),
     .A1(_0577_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0130_));
- sky130_fd_sc_hd__a22o_2 _1130_ (.A1(net141),
+ sky130_fd_sc_hd__a22o_2 _1130_ (.A1(net135),
     .A2(net16),
-    .B1(eco_net_nor_38),
+    .B1(_0554_),
     .B2(\u_apb_uart_core.tx_data[1] ),
     .X(_0578_));
- sky130_fd_sc_hd__mux2_1 _1131_ (.A0(net146),
+ sky130_fd_sc_hd__mux2_1 _1131_ (.A0(net143),
     .A1(_0578_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0131_));
  sky130_fd_sc_hd__a22o_2 _1132_ (.A1(net131),
     .A2(net16),
-    .B1(eco_net_nor_38),
+    .B1(eco_aux_1097__net),
     .B2(\u_apb_uart_core.tx_data[2] ),
     .X(_0579_));
- sky130_fd_sc_hd__mux2_1 _1133_ (.A0(net141),
+ sky130_fd_sc_hd__mux2_1 _1133_ (.A0(net135),
     .A1(_0579_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0132_));
  sky130_fd_sc_hd__a22o_2 _1134_ (.A1(\u_apb_uart_core.u_uart_tx.shift_reg[4] ),
     .A2(_0547_),
-    .B1(eco_net_nor_38),
+    .B1(_0554_),
     .B2(\u_apb_uart_core.tx_data[3] ),
     .X(_0580_));
  sky130_fd_sc_hd__mux2_1 _1135_ (.A0(net131),
     .A1(_0580_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0133_));
  sky130_fd_sc_hd__a22o_2 _1136_ (.A1(net128),
     .A2(_0547_),
-    .B1(eco_net_nor_38),
+    .B1(_0554_),
     .B2(\u_apb_uart_core.tx_data[4] ),
     .X(_0581_));
- sky130_fd_sc_hd__mux2_1 _1137_ (.A0(net135),
+ sky130_fd_sc_hd__mux2_1 _1137_ (.A0(net136),
     .A1(_0581_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0134_));
  sky130_fd_sc_hd__nand2_2 _1138_ (.A(\u_apb_uart_core.tx_data[5] ),
     .B(_0232_),
     .Y(_0582_));
  sky130_fd_sc_hd__a32o_2 _1139_ (.A1(\u_apb_uart_core.tx_data[5] ),
     .A2(_0232_),
-    .A3(eco_net_load_4),
-    .B1(eco_net_load_10),
+    .A3(eco_aux_1097__net),
+    .B1(net16),
     .B2(\u_apb_uart_core.u_uart_tx.shift_reg[6] ),
     .X(_0583_));
  sky130_fd_sc_hd__mux2_1 _1140_ (.A0(net128),
     .A1(_0583_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0135_));
  sky130_fd_sc_hd__nand2_2 _1141_ (.A(\u_apb_uart_core.data_bits[1] ),
     .B(\u_apb_uart_core.tx_data[6] ),
     .Y(_0584_));
  sky130_fd_sc_hd__a32o_2 _1142_ (.A1(\u_apb_uart_core.data_bits[1] ),
     .A2(\u_apb_uart_core.tx_data[6] ),
-    .A3(eco_net_load_4),
-    .B1(eco_net_load_10),
+    .A3(eco_aux_1097__net),
+    .B1(net16),
     .B2(\u_apb_uart_core.u_uart_tx.shift_reg[7] ),
     .X(_0585_));
- sky130_fd_sc_hd__mux2_1 _1143_ (.A0(net148),
+ sky130_fd_sc_hd__mux2_1 _1143_ (.A0(net146),
     .A1(_0585_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0136_));
  sky130_fd_sc_hd__and3_2 _1144_ (.A(\u_apb_uart_core.data_bits[0] ),
     .B(\u_apb_uart_core.data_bits[1] ),
     .C(\u_apb_uart_core.tx_data[7] ),
     .X(_0586_));
- sky130_fd_sc_hd__and2_2 _1145_ (.A(eco_net_load_4),
+ sky130_fd_sc_hd__and2_2 _1145_ (.A(eco_aux_1097__net),
     .B(_0586_),
     .X(_0587_));
  sky130_fd_sc_hd__mux2_1 _1146_ (.A0(net161),
     .A1(_0587_),
-    .S(eco_net_nor_39),
+    .S(_0576_),
     .X(_0137_));
  sky130_fd_sc_hd__a21oi_2 _1147_ (.A1(net25),
     .A2(_0544_),
@@ -4012,16 +4040,16 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0548_),
     .A3(_0556_),
     .A4(_0588_),
-    .B1(net252),
+    .B1(net254),
     .X(_0589_));
- sky130_fd_sc_hd__o21a_2 _1149_ (.A1(eco_net_load_10),
+ sky130_fd_sc_hd__o21a_2 _1149_ (.A1(net16),
     .A2(_0566_),
     .B1(_0589_),
     .X(_0138_));
  sky130_fd_sc_hd__o311a_2 _1150_ (.A1(\u_apb_uart_core.u_uart_tx.state[3] ),
     .A2(_0358_),
     .A3(_0545_),
-    .B1(net259),
+    .B1(net261),
     .C1(net25),
     .X(_0590_));
  sky130_fd_sc_hd__xor2_2 _1151_ (.A(\u_apb_uart_core.tx_data[2] ),
@@ -4059,7 +4087,7 @@ module tt_um_hust_apb_uart (clk,
     .S(_0408_),
     .X(_0140_));
  sky130_fd_sc_hd__mux2_1 _1161_ (.A0(\pwdata[0] ),
-    .A1(net209),
+    .A1(net208),
     .S(net19),
     .X(_0141_));
  sky130_fd_sc_hd__mux2_1 _1162_ (.A0(\pwdata[1] ),
@@ -4067,7 +4095,7 @@ module tt_um_hust_apb_uart (clk,
     .S(net19),
     .X(_0142_));
  sky130_fd_sc_hd__mux2_1 _1163_ (.A0(\pwdata[2] ),
-    .A1(net195),
+    .A1(net197),
     .S(net19),
     .X(_0143_));
  sky130_fd_sc_hd__mux2_1 _1164_ (.A0(\pwdata[3] ),
@@ -4075,47 +4103,47 @@ module tt_um_hust_apb_uart (clk,
     .S(net19),
     .X(_0144_));
  sky130_fd_sc_hd__mux2_1 _1165_ (.A0(\pwdata[4] ),
-    .A1(net139),
-    .S(eco_net_load_12),
+    .A1(net138),
+    .S(net19),
     .X(_0145_));
  sky130_fd_sc_hd__mux2_1 _1166_ (.A0(\pwdata[5] ),
-    .A1(net142),
-    .S(eco_net_load_12),
+    .A1(net140),
+    .S(net19),
     .X(_0146_));
  sky130_fd_sc_hd__mux2_1 _1167_ (.A0(\pwdata[6] ),
-    .A1(net201),
-    .S(eco_net_load_12),
+    .A1(net202),
+    .S(net19),
     .X(_0147_));
  sky130_fd_sc_hd__mux2_1 _1168_ (.A0(\pwdata[7] ),
-    .A1(net187),
-    .S(eco_net_load_12),
+    .A1(net188),
+    .S(net19),
     .X(_0148_));
  sky130_fd_sc_hd__mux2_1 _1169_ (.A0(\pwdata[8] ),
-    .A1(net198),
-    .S(eco_net_load_12),
+    .A1(net199),
+    .S(net19),
     .X(_0149_));
  sky130_fd_sc_hd__mux2_1 _1170_ (.A0(net159),
     .A1(\u_spi2apb.data_shift[8] ),
     .S(net20),
     .X(_0150_));
- sky130_fd_sc_hd__mux2_1 _1171_ (.A0(net108),
+ sky130_fd_sc_hd__mux2_1 _1171_ (.A0(net112),
     .A1(net158),
     .S(net20),
     .X(_0151_));
- sky130_fd_sc_hd__mux2_1 _1172_ (.A0(net110),
-    .A1(net173),
+ sky130_fd_sc_hd__mux2_1 _1172_ (.A0(net114),
+    .A1(net174),
     .S(net20),
     .X(_0152_));
  sky130_fd_sc_hd__mux2_1 _1173_ (.A0(net126),
     .A1(net130),
     .S(net20),
     .X(_0153_));
- sky130_fd_sc_hd__mux2_1 _1174_ (.A0(net112),
+ sky130_fd_sc_hd__mux2_1 _1174_ (.A0(net108),
     .A1(net122),
     .S(net20),
     .X(_0154_));
  sky130_fd_sc_hd__mux2_1 _1175_ (.A0(net123),
-    .A1(net154),
+    .A1(net152),
     .S(net20),
     .X(_0155_));
  sky130_fd_sc_hd__mux2_1 _1176_ (.A0(net116),
@@ -4145,7 +4173,7 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0400_),
     .A3(_0601_),
     .B1(_0599_),
-    .B2(net265),
+    .B2(net267),
     .X(_0159_));
  sky130_fd_sc_hd__o21a_2 _1183_ (.A1(_0394_),
     .A2(_0400_),
@@ -4155,31 +4183,31 @@ module tt_um_hust_apb_uart (clk,
     .B(_0395_),
     .C(_0400_),
     .Y(_0603_));
- sky130_fd_sc_hd__nor3_2 _1185_ (.A(net240),
+ sky130_fd_sc_hd__nor3_2 _1185_ (.A(net219),
     .B(_0602_),
-    .C(eco_net_nor_40),
+    .C(_0603_),
     .Y(_0160_));
  sky130_fd_sc_hd__a21oi_2 _1186_ (.A1(\u_spi2apb.bit_count[4] ),
-    .A2(eco_net_nor_40),
+    .A2(_0603_),
     .B1(\u_spi2apb.u_cs_sync.sync_ff ),
     .Y(_0604_));
  sky130_fd_sc_hd__o21a_2 _1187_ (.A1(\u_spi2apb.bit_count[4] ),
-    .A2(eco_net_nor_40),
+    .A2(eco_aux_1184__net),
     .B1(_0604_),
     .X(_0161_));
  sky130_fd_sc_hd__a21oi_2 _1188_ (.A1(\u_spi2apb.bit_count[4] ),
-    .A2(eco_net_nor_40),
+    .A2(eco_aux_1184__net),
     .B1(\u_spi2apb.bit_count[5] ),
     .Y(_0605_));
- sky130_fd_sc_hd__nor2_2 _1189_ (.A(net228),
+ sky130_fd_sc_hd__nor2_2 _1189_ (.A(net219),
     .B(_0605_),
     .Y(_0162_));
- sky130_fd_sc_hd__a31o_2 _1190_ (.A1(net37),
+ sky130_fd_sc_hd__a31o_2 _1190_ (.A1(eco_auxfanout37_net),
     .A2(net125),
     .A3(_0406_),
     .B1(_0470_),
     .X(_0163_));
- sky130_fd_sc_hd__a21bo_2 _1191_ (.A1(eco_net_load_18),
+ sky130_fd_sc_hd__a21bo_2 _1191_ (.A1(net32),
     .A2(_0472_),
     .B1_N(_0471_),
     .X(_0164_));
@@ -4187,21 +4215,21 @@ module tt_um_hust_apb_uart (clk,
     .A1(_0473_),
     .S(net32),
     .X(_0165_));
- sky130_fd_sc_hd__and2_2 _1193_ (.A(eco_net_load_22),
+ sky130_fd_sc_hd__and2_2 _1193_ (.A(eco_auxfanout37_net),
     .B(\u_spi2apb.cmd[4] ),
     .X(_0606_));
  sky130_fd_sc_hd__mux2_1 _1194_ (.A0(_0473_),
     .A1(_0606_),
     .S(net32),
     .X(_0166_));
- sky130_fd_sc_hd__and2_2 _1195_ (.A(eco_net_load_22),
+ sky130_fd_sc_hd__and2_2 _1195_ (.A(net37),
     .B(\u_spi2apb.cmd[5] ),
     .X(_0607_));
  sky130_fd_sc_hd__mux2_1 _1196_ (.A0(_0606_),
     .A1(_0607_),
     .S(net32),
     .X(_0167_));
- sky130_fd_sc_hd__and2_2 _1197_ (.A(eco_net_load_22),
+ sky130_fd_sc_hd__and2_2 _1197_ (.A(net37),
     .B(\u_spi2apb.cmd[6] ),
     .X(_0608_));
  sky130_fd_sc_hd__mux2_1 _1198_ (.A0(_0607_),
@@ -4209,14 +4237,14 @@ module tt_um_hust_apb_uart (clk,
     .S(net32),
     .X(_0168_));
  sky130_fd_sc_hd__nand2b_2 _1199_ (.A_N(\u_spi2apb.cmd[7] ),
-    .B(eco_net_load_18),
+    .B(net32),
     .Y(_0609_));
- sky130_fd_sc_hd__o211a_2 _1200_ (.A1(net246),
-    .A2(eco_net_load_18),
+ sky130_fd_sc_hd__o211a_2 _1200_ (.A1(net248),
+    .A2(net32),
     .B1(_0609_),
     .C1(net38),
     .X(_0169_));
- sky130_fd_sc_hd__nor2_4 _1201_ (.A(_0395_),
+ sky130_fd_sc_hd__nor2_2 _1201_ (.A(_0395_),
     .B(_0405_),
     .Y(_0610_));
  sky130_fd_sc_hd__or2_2 _1202_ (.A(_0395_),
@@ -4230,10 +4258,10 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0612_),
     .C1(net39),
     .X(_0170_));
- sky130_fd_sc_hd__or2_2 _1205_ (.A(net241),
+ sky130_fd_sc_hd__or2_2 _1205_ (.A(net237),
     .B(net26),
     .X(_0613_));
- sky130_fd_sc_hd__o211a_2 _1206_ (.A1(net195),
+ sky130_fd_sc_hd__o211a_2 _1206_ (.A1(net197),
     .A2(net28),
     .B1(_0613_),
     .C1(net39),
@@ -4246,53 +4274,53 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0614_),
     .C1(net39),
     .X(_0172_));
- sky130_fd_sc_hd__or2_2 _1209_ (.A(\u_spi2apb.data_shift[2] ),
-    .B(eco_net_load_15),
+ sky130_fd_sc_hd__or2_2 _1209_ (.A(net228),
+    .B(net26),
     .X(_0615_));
- sky130_fd_sc_hd__o211a_2 _1210_ (.A1(net139),
+ sky130_fd_sc_hd__o211a_2 _1210_ (.A1(net138),
     .A2(net28),
     .B1(_0615_),
     .C1(net39),
     .X(_0173_));
  sky130_fd_sc_hd__or2_2 _1211_ (.A(\u_spi2apb.data_shift[3] ),
-    .B(eco_net_load_15),
+    .B(net26),
     .X(_0616_));
- sky130_fd_sc_hd__o211a_2 _1212_ (.A1(net142),
-    .A2(eco_net_load_16),
+ sky130_fd_sc_hd__o211a_2 _1212_ (.A1(net140),
+    .A2(net28),
     .B1(_0616_),
-    .C1(eco_net_load_23),
+    .C1(net39),
     .X(_0174_));
  sky130_fd_sc_hd__or2_2 _1213_ (.A(\u_spi2apb.data_shift[4] ),
-    .B(eco_net_load_15),
+    .B(net26),
     .X(_0617_));
- sky130_fd_sc_hd__o211a_2 _1214_ (.A1(net201),
-    .A2(eco_net_load_16),
+ sky130_fd_sc_hd__o211a_2 _1214_ (.A1(net202),
+    .A2(net28),
     .B1(_0617_),
-    .C1(eco_net_load_23),
+    .C1(net39),
     .X(_0175_));
  sky130_fd_sc_hd__or2_2 _1215_ (.A(\u_spi2apb.data_shift[5] ),
-    .B(eco_net_load_15),
+    .B(net26),
     .X(_0618_));
- sky130_fd_sc_hd__o211a_2 _1216_ (.A1(net187),
-    .A2(eco_net_load_16),
+ sky130_fd_sc_hd__o211a_2 _1216_ (.A1(net188),
+    .A2(net28),
     .B1(_0618_),
-    .C1(eco_net_load_23),
+    .C1(net39),
     .X(_0176_));
- sky130_fd_sc_hd__or2_2 _1217_ (.A(net187),
-    .B(eco_net_load_15),
+ sky130_fd_sc_hd__or2_2 _1217_ (.A(net235),
+    .B(net26),
     .X(_0619_));
- sky130_fd_sc_hd__o211a_2 _1218_ (.A1(net198),
-    .A2(eco_net_load_16),
+ sky130_fd_sc_hd__o211a_2 _1218_ (.A1(net199),
+    .A2(net28),
     .B1(_0619_),
-    .C1(eco_net_load_23),
+    .C1(net39),
     .X(_0177_));
  sky130_fd_sc_hd__or2_2 _1219_ (.A(\u_spi2apb.data_shift[7] ),
     .B(net26),
     .X(_0620_));
- sky130_fd_sc_hd__o211a_2 _1220_ (.A1(net237),
-    .A2(eco_net_load_16),
+ sky130_fd_sc_hd__o211a_2 _1220_ (.A1(net227),
+    .A2(net28),
     .B1(_0620_),
-    .C1(eco_net_load_23),
+    .C1(net39),
     .X(_0178_));
  sky130_fd_sc_hd__or2_2 _1221_ (.A(\u_spi2apb.data_shift[8] ),
     .B(net26),
@@ -4302,15 +4330,15 @@ module tt_um_hust_apb_uart (clk,
     .B1(_0621_),
     .C1(net39),
     .X(_0179_));
- sky130_fd_sc_hd__or2_2 _1223_ (.A(net242),
+ sky130_fd_sc_hd__or2_2 _1223_ (.A(net240),
     .B(net27),
     .X(_0622_));
- sky130_fd_sc_hd__o211a_2 _1224_ (.A1(net173),
+ sky130_fd_sc_hd__o211a_2 _1224_ (.A1(net174),
     .A2(net29),
     .B1(_0622_),
     .C1(_0215_),
     .X(_0180_));
- sky130_fd_sc_hd__or2_2 _1225_ (.A(net173),
+ sky130_fd_sc_hd__or2_2 _1225_ (.A(net233),
     .B(net27),
     .X(_0623_));
  sky130_fd_sc_hd__o211a_2 _1226_ (.A1(net130),
@@ -4329,15 +4357,15 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__and2_2 _1229_ (.A(\u_spi2apb.data_shift[12] ),
     .B(net29),
     .X(_0625_));
- sky130_fd_sc_hd__and2_2 _1230_ (.A(eco_net_load_22),
+ sky130_fd_sc_hd__and2_2 _1230_ (.A(net37),
     .B(\u_spi2apb.data_shift[13] ),
     .X(_0626_));
- sky130_fd_sc_hd__a22o_2 _1231_ (.A1(net37),
+ sky130_fd_sc_hd__a22o_2 _1231_ (.A1(eco_auxfanout37_net),
     .A2(_0625_),
     .B1(_0626_),
     .B2(net27),
     .X(_0183_));
- sky130_fd_sc_hd__a21o_2 _1232_ (.A1(eco_net_load_22),
+ sky130_fd_sc_hd__a21o_2 _1232_ (.A1(eco_auxfanout37_net),
     .A2(net155),
     .B1(net29),
     .X(_0627_));
@@ -4347,10 +4375,10 @@ module tt_um_hust_apb_uart (clk,
     .X(_0184_));
  sky130_fd_sc_hd__or3_2 _1234_ (.A(_0400_),
     .B(_0404_),
-    .C(eco_net_load_18),
+    .C(net32),
     .X(_0190_));
- sky130_fd_sc_hd__o211a_2 _1235_ (.A1(net269),
-    .A2(eco_net_nor_36),
+ sky130_fd_sc_hd__o211a_2 _1235_ (.A1(net271),
+    .A2(_0407_),
     .B1(_0190_),
     .C1(net38),
     .X(_0185_));
@@ -4444,7 +4472,7 @@ module tt_um_hust_apb_uart (clk,
     .A2(_0209_),
     .B1(_0206_),
     .Y(_0210_));
- sky130_fd_sc_hd__o221a_2 _1256_ (.A1(net213),
+ sky130_fd_sc_hd__o221a_2 _1256_ (.A1(net214),
     .A2(_0206_),
     .B1(_0210_),
     .B2(_0205_),
@@ -4453,14 +4481,14 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__a2bb2o_2 _1257_ (.A1_N(_0243_),
     .A2_N(_0267_),
     .B1(net34),
-    .B2(net224),
+    .B2(net217),
     .X(_0187_));
  sky130_fd_sc_hd__nor3b_2 _1258_ (.A(net106),
     .B(\u_spi2apb.apb_state[0] ),
     .C_N(\u_spi2apb.request ),
     .Y(_0188_));
  sky130_fd_sc_hd__and2b_2 _1259_ (.A_N(\u_spi2apb.apb_state[1] ),
-    .B(net172),
+    .B(net173),
     .X(_0189_));
  sky130_fd_sc_hd__dfrtp_2 _1260_ (.CLK(clknet_5_19__leaf_clk),
     .D(_0034_),
@@ -4495,19 +4523,19 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net79),
     .Q(\u_spi2apb.read_data[7] ));
  sky130_fd_sc_hd__dfrtp_2 _1268_ (.CLK(clknet_5_18__leaf_clk),
-    .D(net152),
+    .D(net150),
     .RESET_B(net67),
     .Q(\u_spi2apb.read_data[8] ));
  sky130_fd_sc_hd__dfrtp_2 _1269_ (.CLK(clknet_5_18__leaf_clk),
-    .D(net138),
-    .RESET_B(eco_net_load_29),
+    .D(net154),
+    .RESET_B(net65),
     .Q(\u_spi2apb.read_data[9] ));
  sky130_fd_sc_hd__dfrtp_2 _1270_ (.CLK(clknet_5_18__leaf_clk),
     .D(net157),
-    .RESET_B(eco_net_load_29),
+    .RESET_B(net65),
     .Q(\u_spi2apb.read_data[10] ));
  sky130_fd_sc_hd__dfrtp_2 _1271_ (.CLK(clknet_5_18__leaf_clk),
-    .D(net168),
+    .D(net169),
     .RESET_B(net66),
     .Q(\u_spi2apb.read_data[11] ));
  sky130_fd_sc_hd__dfrtp_2 _1272_ (.CLK(clknet_5_17__leaf_clk),
@@ -4515,11 +4543,11 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net65),
     .Q(\u_spi2apb.read_data[12] ));
  sky130_fd_sc_hd__dfrtp_2 _1273_ (.CLK(clknet_5_17__leaf_clk),
-    .D(net183),
+    .D(net184),
     .RESET_B(net65),
     .Q(\u_spi2apb.read_data[13] ));
  sky130_fd_sc_hd__dfrtp_2 _1274_ (.CLK(clknet_5_17__leaf_clk),
-    .D(net166),
+    .D(net167),
     .RESET_B(net65),
     .Q(\u_spi2apb.read_data[14] ));
  sky130_fd_sc_hd__dfrtp_2 _1275_ (.CLK(clknet_5_18__leaf_clk),
@@ -4535,7 +4563,7 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net68),
     .Q(\paddr[3] ));
  sky130_fd_sc_hd__dfrtp_2 _1278_ (.CLK(clknet_5_23__leaf_clk),
-    .D(net115),
+    .D(net111),
     .RESET_B(net69),
     .Q(\paddr[4] ));
  sky130_fd_sc_hd__dfrtp_2 _1279_ (.CLK(clknet_5_21__leaf_clk),
@@ -4543,35 +4571,35 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net69),
     .Q(\paddr[5] ));
  sky130_fd_sc_hd__dfrtp_2 _1280_ (.CLK(clknet_5_28__leaf_clk),
-    .D(net263),
-    .RESET_B(eco_net_load_31),
+    .D(_0054_),
+    .RESET_B(net78),
     .Q(\u_apb_uart_core.tx_data[0] ));
  sky130_fd_sc_hd__dfrtp_2 _1281_ (.CLK(clknet_5_24__leaf_clk),
-    .D(net219),
+    .D(_0055_),
     .RESET_B(net77),
     .Q(\u_apb_uart_core.tx_data[1] ));
  sky130_fd_sc_hd__dfrtp_2 _1282_ (.CLK(clknet_5_13__leaf_clk),
-    .D(net239),
+    .D(net226),
     .RESET_B(net77),
     .Q(\u_apb_uart_core.tx_data[2] ));
  sky130_fd_sc_hd__dfrtp_2 _1283_ (.CLK(clknet_5_29__leaf_clk),
-    .D(net232),
-    .RESET_B(eco_net_load_31),
+    .D(_0057_),
+    .RESET_B(net78),
     .Q(\u_apb_uart_core.tx_data[3] ));
  sky130_fd_sc_hd__dfrtp_2 _1284_ (.CLK(clknet_5_25__leaf_clk),
-    .D(net227),
+    .D(net244),
     .RESET_B(net79),
     .Q(\u_apb_uart_core.tx_data[4] ));
  sky130_fd_sc_hd__dfrtp_2 _1285_ (.CLK(clknet_5_24__leaf_clk),
-    .D(net215),
+    .D(net232),
     .RESET_B(net77),
     .Q(\u_apb_uart_core.tx_data[5] ));
  sky130_fd_sc_hd__dfrtp_2 _1286_ (.CLK(clknet_5_25__leaf_clk),
-    .D(net244),
+    .D(net242),
     .RESET_B(net77),
     .Q(\u_apb_uart_core.tx_data[6] ));
  sky130_fd_sc_hd__dfrtp_2 _1287_ (.CLK(clknet_5_13__leaf_clk),
-    .D(net171),
+    .D(net172),
     .RESET_B(net77),
     .Q(\u_apb_uart_core.tx_data[7] ));
  sky130_fd_sc_hd__dfrtp_2 _1288_ (.CLK(clknet_5_13__leaf_clk),
@@ -4583,11 +4611,11 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net57),
     .Q(\u_apb_uart_core.data_bits[1] ));
  sky130_fd_sc_hd__dfrtp_2 _1290_ (.CLK(clknet_5_15__leaf_clk),
-    .D(net221),
+    .D(net216),
     .RESET_B(net58),
     .Q(\u_apb_uart_core.stop_bits ));
  sky130_fd_sc_hd__dfrtp_2 _1291_ (.CLK(clknet_5_12__leaf_clk),
-    .D(_0065_),
+    .D(net230),
     .RESET_B(net58),
     .Q(\u_apb_uart_core.parity_en ));
  sky130_fd_sc_hd__dfrtp_2 _1292_ (.CLK(clknet_5_13__leaf_clk),
@@ -4595,11 +4623,11 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net58),
     .Q(\u_apb_uart_core.parity_type ));
  sky130_fd_sc_hd__dfrtp_2 _1293_ (.CLK(clknet_5_12__leaf_clk),
-    .D(net212),
+    .D(net213),
     .RESET_B(net60),
     .Q(\u_apb_uart_core.tx_dis ));
  sky130_fd_sc_hd__dfrtp_2 _1294_ (.CLK(clknet_5_13__leaf_clk),
-    .D(net204),
+    .D(net205),
     .RESET_B(net60),
     .Q(\u_apb_uart_core.rx_dis ));
  sky130_fd_sc_hd__dfstp_2 _1295_ (.CLK(clknet_5_7__leaf_clk),
@@ -4627,15 +4655,15 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net47),
     .Q(\u_apb_uart_core.div_int[5] ));
  sky130_fd_sc_hd__dfrtp_2 _1301_ (.CLK(clknet_5_6__leaf_clk),
-    .D(net261),
+    .D(net263),
     .RESET_B(net47),
     .Q(\u_apb_uart_core.div_int[6] ));
  sky130_fd_sc_hd__dfrtp_2 _1302_ (.CLK(clknet_5_3__leaf_clk),
-    .D(net235),
+    .D(net223),
     .RESET_B(net47),
     .Q(\u_apb_uart_core.div_int[7] ));
  sky130_fd_sc_hd__dfrtp_2 _1303_ (.CLK(clknet_5_18__leaf_clk),
-    .D(net223),
+    .D(net239),
     .RESET_B(net63),
     .Q(\u_apb_uart_core.div_int[8] ));
  sky130_fd_sc_hd__dfrtp_2 _1304_ (.CLK(clknet_5_5__leaf_clk),
@@ -4643,11 +4671,11 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net64),
     .Q(\u_apb_uart_core.div_int[9] ));
  sky130_fd_sc_hd__dfrtp_2 _1305_ (.CLK(clknet_5_16__leaf_clk),
-    .D(net109),
+    .D(net113),
     .RESET_B(net64),
     .Q(\u_apb_uart_core.div_int[10] ));
  sky130_fd_sc_hd__dfrtp_2 _1306_ (.CLK(clknet_5_16__leaf_clk),
-    .D(net111),
+    .D(net115),
     .RESET_B(net64),
     .Q(\u_apb_uart_core.div_int[11] ));
  sky130_fd_sc_hd__dfstp_2 _1307_ (.CLK(clknet_5_16__leaf_clk),
@@ -4655,27 +4683,27 @@ module tt_um_hust_apb_uart (clk,
     .SET_B(net64),
     .Q(\u_apb_uart_core.div_frac[0] ));
  sky130_fd_sc_hd__dfrtp_2 _1308_ (.CLK(clknet_5_17__leaf_clk),
-    .D(net113),
-    .RESET_B(eco_net_load_29),
+    .D(net109),
+    .RESET_B(net65),
     .Q(\u_apb_uart_core.div_frac[1] ));
  sky130_fd_sc_hd__dfrtp_2 _1309_ (.CLK(clknet_5_16__leaf_clk),
     .D(net124),
-    .RESET_B(eco_net_load_29),
+    .RESET_B(net65),
     .Q(\u_apb_uart_core.div_frac[2] ));
  sky130_fd_sc_hd__dfstp_2 _1310_ (.CLK(clknet_5_16__leaf_clk),
     .D(net117),
     .SET_B(net64),
     .Q(\u_apb_uart_core.div_frac[3] ));
  sky130_fd_sc_hd__dfrtp_2 _1311_ (.CLK(clknet_5_7__leaf_clk),
-    .D(net176),
+    .D(net177),
     .RESET_B(net48),
     .Q(\u_apb_uart_core.u_apb_regs.ier[0] ));
  sky130_fd_sc_hd__dfrtp_2 _1312_ (.CLK(clknet_5_7__leaf_clk),
-    .D(net186),
+    .D(net187),
     .RESET_B(net49),
     .Q(\u_apb_uart_core.u_apb_regs.ier[1] ));
  sky130_fd_sc_hd__dfrtp_2 _1313_ (.CLK(clknet_5_12__leaf_clk),
-    .D(net192),
+    .D(net193),
     .RESET_B(net49),
     .Q(\u_apb_uart_core.u_apb_regs.ier[2] ));
  sky130_fd_sc_hd__dfrtp_2 _1314_ (.CLK(clknet_5_8__leaf_clk),
@@ -4731,7 +4759,7 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net59),
     .Q(\u_apb_uart_core.rx_parity_err ));
  sky130_fd_sc_hd__dfrtp_2 _1327_ (.CLK(clknet_5_11__leaf_clk),
-    .D(net180),
+    .D(net181),
     .RESET_B(net55),
     .Q(\u_apb_uart_core.rx_frame_err ));
  sky130_fd_sc_hd__dfrtp_2 _1328_ (.CLK(clknet_5_10__leaf_clk),
@@ -4856,7 +4884,7 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_apb_uart_core.u_uart_tx.shift_reg[1] ));
  sky130_fd_sc_hd__dfrtp_2 _1358_ (.CLK(clknet_5_30__leaf_clk),
     .D(_0132_),
-    .RESET_B(eco_net_load_31),
+    .RESET_B(net78),
     .Q(\u_apb_uart_core.u_uart_tx.shift_reg[2] ));
  sky130_fd_sc_hd__dfrtp_2 _1359_ (.CLK(clknet_5_30__leaf_clk),
     .D(_0133_),
@@ -4864,7 +4892,7 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_apb_uart_core.u_uart_tx.shift_reg[3] ));
  sky130_fd_sc_hd__dfrtp_2 _1360_ (.CLK(clknet_5_30__leaf_clk),
     .D(_0134_),
-    .RESET_B(eco_net_load_31),
+    .RESET_B(net78),
     .Q(\u_apb_uart_core.u_uart_tx.shift_reg[4] ));
  sky130_fd_sc_hd__dfrtp_2 _1361_ (.CLK(clknet_5_25__leaf_clk),
     .D(net129),
@@ -4891,7 +4919,7 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net69),
     .Q(pwrite));
  sky130_fd_sc_hd__dfrtp_2 _1367_ (.CLK(clknet_5_28__leaf_clk),
-    .D(net217),
+    .D(_0141_),
     .RESET_B(net72),
     .Q(\pwdata[0] ));
  sky130_fd_sc_hd__dfrtp_2 _1368_ (.CLK(clknet_5_6__leaf_clk),
@@ -4899,7 +4927,7 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net62),
     .Q(\pwdata[1] ));
  sky130_fd_sc_hd__dfrtp_2 _1369_ (.CLK(clknet_5_6__leaf_clk),
-    .D(net196),
+    .D(net198),
     .RESET_B(net49),
     .Q(\pwdata[2] ));
  sky130_fd_sc_hd__dfrtp_2 _1370_ (.CLK(clknet_5_6__leaf_clk),
@@ -4907,11 +4935,11 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net49),
     .Q(\pwdata[3] ));
  sky130_fd_sc_hd__dfrtp_2 _1371_ (.CLK(clknet_5_3__leaf_clk),
-    .D(net140),
+    .D(net139),
     .RESET_B(net44),
     .Q(\pwdata[4] ));
  sky130_fd_sc_hd__dfrtp_2 _1372_ (.CLK(clknet_5_3__leaf_clk),
-    .D(net143),
+    .D(net141),
     .RESET_B(net44),
     .Q(\pwdata[5] ));
  sky130_fd_sc_hd__dfrtp_2 _1373_ (.CLK(clknet_5_2__leaf_clk),
@@ -4919,12 +4947,12 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net44),
     .Q(\pwdata[6] ));
  sky130_fd_sc_hd__dfrtp_2 _1374_ (.CLK(clknet_5_2__leaf_clk),
-    .D(net188),
+    .D(net189),
     .RESET_B(net44),
     .Q(\pwdata[7] ));
  sky130_fd_sc_hd__dfrtp_2 _1375_ (.CLK(clknet_5_0__leaf_clk),
-    .D(net199),
-    .RESET_B(eco_net_load_28),
+    .D(net200),
+    .RESET_B(net44),
     .Q(\pwdata[8] ));
  sky130_fd_sc_hd__dfrtp_2 _1376_ (.CLK(clknet_5_5__leaf_clk),
     .D(net160),
@@ -4948,7 +4976,7 @@ module tt_um_hust_apb_uart (clk,
     .Q(\pwdata[13] ));
  sky130_fd_sc_hd__dfrtp_2 _1381_ (.CLK(clknet_5_20__leaf_clk),
     .D(_0155_),
-    .RESET_B(eco_net_load_30),
+    .RESET_B(net71),
     .Q(\pwdata[14] ));
  sky130_fd_sc_hd__dfrtp_2 _1382_ (.CLK(clknet_5_20__leaf_clk),
     .D(_0156_),
@@ -4975,7 +5003,7 @@ module tt_um_hust_apb_uart (clk,
     .RESET_B(net73),
     .Q(\u_spi2apb.bit_count[4] ));
  sky130_fd_sc_hd__dfrtp_2 _1388_ (.CLK(clknet_5_28__leaf_clk),
-    .D(net229),
+    .D(net220),
     .RESET_B(net73),
     .Q(\u_spi2apb.bit_count[5] ));
  sky130_fd_sc_hd__dfrtp_2 _1389_ (.CLK(clknet_5_23__leaf_clk),
@@ -5020,11 +5048,11 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_spi2apb.data_shift[2] ));
  sky130_fd_sc_hd__dfrtp_2 _1399_ (.CLK(clknet_5_2__leaf_clk),
     .D(_0173_),
-    .RESET_B(eco_net_load_28),
+    .RESET_B(net44),
     .Q(\u_spi2apb.data_shift[3] ));
  sky130_fd_sc_hd__dfrtp_2 _1400_ (.CLK(clknet_5_2__leaf_clk),
     .D(_0174_),
-    .RESET_B(eco_net_load_28),
+    .RESET_B(net44),
     .Q(\u_spi2apb.data_shift[4] ));
  sky130_fd_sc_hd__dfrtp_2 _1401_ (.CLK(clknet_5_2__leaf_clk),
     .D(_0175_),
@@ -5032,11 +5060,11 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_spi2apb.data_shift[5] ));
  sky130_fd_sc_hd__dfrtp_2 _1402_ (.CLK(clknet_5_2__leaf_clk),
     .D(_0176_),
-    .RESET_B(eco_net_load_28),
+    .RESET_B(net44),
     .Q(\u_spi2apb.data_shift[6] ));
  sky130_fd_sc_hd__dfrtp_2 _1403_ (.CLK(clknet_5_0__leaf_clk),
     .D(_0177_),
-    .RESET_B(eco_net_load_28),
+    .RESET_B(net44),
     .Q(\u_spi2apb.data_shift[7] ));
  sky130_fd_sc_hd__dfrtp_2 _1404_ (.CLK(clknet_5_0__leaf_clk),
     .D(_0178_),
@@ -5056,15 +5084,15 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_spi2apb.data_shift[11] ));
  sky130_fd_sc_hd__dfrtp_2 _1408_ (.CLK(clknet_5_17__leaf_clk),
     .D(_0182_),
-    .RESET_B(eco_net_load_29),
+    .RESET_B(net65),
     .Q(\u_spi2apb.data_shift[12] ));
  sky130_fd_sc_hd__dfrtp_2 _1409_ (.CLK(clknet_5_20__leaf_clk),
     .D(_0183_),
-    .RESET_B(eco_net_load_30),
+    .RESET_B(net71),
     .Q(\u_spi2apb.data_shift[13] ));
  sky130_fd_sc_hd__dfrtp_2 _1410_ (.CLK(clknet_5_20__leaf_clk),
     .D(_0184_),
-    .RESET_B(eco_net_load_30),
+    .RESET_B(net71),
     .Q(\u_spi2apb.data_shift[14] ));
  sky130_fd_sc_hd__dfrtp_2 _1411_ (.CLK(clknet_5_23__leaf_clk),
     .D(_0185_),
@@ -5080,11 +5108,11 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_spi2apb.apb_error ));
  sky130_fd_sc_hd__dfrtp_2 _1414_ (.CLK(clknet_5_22__leaf_clk),
     .D(net107),
-    .RESET_B(eco_net_load_30),
+    .RESET_B(net71),
     .Q(\u_spi2apb.apb_state[0] ));
  sky130_fd_sc_hd__dfrtp_2 _1415_ (.CLK(clknet_5_17__leaf_clk),
     .D(_0189_),
-    .RESET_B(eco_net_load_30),
+    .RESET_B(net71),
     .Q(\u_spi2apb.apb_state[1] ));
  sky130_fd_sc_hd__dfstp_2 _1416_ (.CLK(clknet_5_26__leaf_clk),
     .D(_0005_),
@@ -5152,7 +5180,7 @@ module tt_um_hust_apb_uart (clk,
     .Q(\u_spi2apb.u_cs_sync.sync_ff ));
  sky130_fd_sc_hd__dfstp_2 _1432_ (.CLK(clknet_5_29__leaf_clk),
     .D(net4),
-    .SET_B(eco_net_load_31),
+    .SET_B(net78),
     .Q(\u_spi2apb.u_cs_sync.meta ));
  sky130_fd_sc_hd__dfrtp_2 _1433_ (.CLK(clknet_5_28__leaf_clk),
     .D(net103),
@@ -5255,7 +5283,7 @@ module tt_um_hust_apb_uart (clk,
     .SET_B(net75),
     .Q(\u_apb_uart_core.u_rx_sync.sync_ff ));
  sky130_fd_sc_hd__dfstp_2 _1458_ (.CLK(clknet_5_26__leaf_clk),
-    .D(_0030_),
+    .D(eco_async_rx_net),
     .SET_B(net75),
     .Q(\u_apb_uart_core.u_rx_sync.meta ));
  sky130_fd_sc_hd__buf_2 _1476_ (.A(\u_apb_uart_core.tx ),
@@ -5274,37 +5302,37 @@ module tt_um_hust_apb_uart (clk,
     .X(uo_out[6]));
  sky130_fd_sc_hd__clkbuf_16 clkbuf_0_clk (.A(clk),
     .X(clknet_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_0_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_0_0_clk (.A(eco_clk0_net),
     .X(clknet_4_0_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_10_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_10_0_clk (.A(eco_clk1_net),
     .X(clknet_4_10_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_11_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_11_0_clk (.A(eco_clk1_net),
     .X(clknet_4_11_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_12_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_12_0_clk (.A(eco_clk1_net),
     .X(clknet_4_12_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_13_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_13_0_clk (.A(eco_clk1_net),
     .X(clknet_4_13_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_14_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_14_0_clk (.A(eco_clk1_net),
     .X(clknet_4_14_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_15_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_15_0_clk (.A(eco_clk1_net),
     .X(clknet_4_15_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_1_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_1_0_clk (.A(eco_clk0_net),
     .X(clknet_4_1_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_2_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_2_0_clk (.A(eco_clk0_net),
     .X(clknet_4_2_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_3_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_3_0_clk (.A(eco_clk0_net),
     .X(clknet_4_3_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_4_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_4_0_clk (.A(eco_clk0_net),
     .X(clknet_4_4_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_5_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_5_0_clk (.A(eco_clk0_net),
     .X(clknet_4_5_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_6_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_6_0_clk (.A(eco_clk0_net),
     .X(clknet_4_6_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_7_0_clk (.A(eco_net_clock_west),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_7_0_clk (.A(eco_clk0_net),
     .X(clknet_4_7_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_8_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_8_0_clk (.A(eco_clk1_net),
     .X(clknet_4_8_0_clk));
- sky130_fd_sc_hd__clkbuf_8 clkbuf_4_9_0_clk (.A(eco_net_clock_east),
+ sky130_fd_sc_hd__clkbuf_8 clkbuf_4_9_0_clk (.A(eco_clk1_net),
     .X(clknet_4_9_0_clk));
  sky130_fd_sc_hd__clkbuf_16 clkbuf_5_0__f_clk (.A(clknet_4_0_0_clk),
     .X(clknet_5_0__leaf_clk));
@@ -5382,97 +5410,25 @@ module tt_um_hust_apb_uart (clk,
  sky130_fd_sc_hd__clkbuf_4 clkload7 (.A(clknet_5_21__leaf_clk));
  sky130_fd_sc_hd__clkbuf_4 clkload8 (.A(clknet_5_25__leaf_clk));
  sky130_fd_sc_hd__clkbuf_4 clkload9 (.A(clknet_5_27__leaf_clk));
- sky130_fd_sc_hd__clkbuf_8 eco_clock_east (.A(clknet_0_clk),
-    .X(eco_net_clock_east));
- sky130_fd_sc_hd__clkbuf_8 eco_clock_west (.A(clknet_0_clk),
-    .X(eco_net_clock_west));
- sky130_fd_sc_hd__buf_2 eco_load_1 (.A(_0262_),
-    .X(eco_net_load_1));
- sky130_fd_sc_hd__buf_2 eco_load_10 (.A(net16),
-    .X(eco_net_load_10));
- sky130_fd_sc_hd__buf_2 eco_load_11 (.A(net17),
-    .X(eco_net_load_11));
- sky130_fd_sc_hd__buf_2 eco_load_12 (.A(net19),
-    .X(eco_net_load_12));
- sky130_fd_sc_hd__buf_2 eco_load_13 (.A(net21),
-    .X(eco_net_load_13));
- sky130_fd_sc_hd__buf_2 eco_load_14 (.A(net22),
-    .X(eco_net_load_14));
- sky130_fd_sc_hd__buf_2 eco_load_15 (.A(net26),
-    .X(eco_net_load_15));
- sky130_fd_sc_hd__buf_2 eco_load_16 (.A(net28),
-    .X(eco_net_load_16));
- sky130_fd_sc_hd__buf_2 eco_load_17 (.A(net30),
-    .X(eco_net_load_17));
- sky130_fd_sc_hd__buf_2 eco_load_18 (.A(net32),
-    .X(eco_net_load_18));
- sky130_fd_sc_hd__buf_2 eco_load_19 (.A(net33),
-    .X(eco_net_load_19));
- sky130_fd_sc_hd__buf_2 eco_load_2 (.A(_0436_),
-    .X(eco_net_load_2));
- sky130_fd_sc_hd__buf_2 eco_load_20 (.A(net35),
-    .X(eco_net_load_20));
- sky130_fd_sc_hd__buf_2 eco_load_21 (.A(net36),
-    .X(eco_net_load_21));
- sky130_fd_sc_hd__buf_2 eco_load_22 (.A(net37),
-    .X(eco_net_load_22));
- sky130_fd_sc_hd__buf_2 eco_load_23 (.A(net39),
-    .X(eco_net_load_23));
- sky130_fd_sc_hd__buf_2 eco_load_24 (.A(net40),
-    .X(eco_net_load_24));
- sky130_fd_sc_hd__buf_2 eco_load_25 (.A(net41),
-    .X(eco_net_load_25));
- sky130_fd_sc_hd__buf_2 eco_load_26 (.A(net42),
-    .X(eco_net_load_26));
- sky130_fd_sc_hd__buf_2 eco_load_27 (.A(net43),
-    .X(eco_net_load_27));
- sky130_fd_sc_hd__buf_2 eco_load_28 (.A(net44),
-    .X(eco_net_load_28));
- sky130_fd_sc_hd__buf_2 eco_load_29 (.A(net65),
-    .X(eco_net_load_29));
- sky130_fd_sc_hd__buf_2 eco_load_3 (.A(_0437_),
-    .X(eco_net_load_3));
- sky130_fd_sc_hd__buf_2 eco_load_30 (.A(net71),
-    .X(eco_net_load_30));
- sky130_fd_sc_hd__buf_2 eco_load_31 (.A(net78),
-    .X(eco_net_load_31));
- sky130_fd_sc_hd__buf_2 eco_load_4 (.A(eco_net_nor_38),
-    .X(eco_net_load_4));
- sky130_fd_sc_hd__buf_2 eco_load_5 (.A(\u_apb_uart_core.u_uart_rx.bit_idx[2] ),
-    .X(eco_net_load_5));
- sky130_fd_sc_hd__buf_2 eco_load_6 (.A(net9),
-    .X(eco_net_load_6));
- sky130_fd_sc_hd__buf_2 eco_load_7 (.A(net11),
-    .X(eco_net_load_7));
- sky130_fd_sc_hd__buf_2 eco_load_8 (.A(net14),
-    .X(eco_net_load_8));
- sky130_fd_sc_hd__buf_2 eco_load_9 (.A(net15),
-    .X(eco_net_load_9));
- sky130_fd_sc_hd__buf_4 eco_nor_32 (.A(_0261_),
-    .X(eco_net_nor_32));
- sky130_fd_sc_hd__buf_4 eco_nor_33 (.A(_0271_),
-    .X(eco_net_nor_33));
- sky130_fd_sc_hd__buf_4 eco_nor_34 (.A(_0335_),
-    .X(eco_net_nor_34));
- sky130_fd_sc_hd__buf_4 eco_nor_35 (.A(_0346_),
-    .X(eco_net_nor_35));
- sky130_fd_sc_hd__buf_4 eco_nor_36 (.A(_0407_),
-    .X(eco_net_nor_36));
- sky130_fd_sc_hd__buf_4 eco_nor_37 (.A(_0474_),
-    .X(eco_net_nor_37));
- sky130_fd_sc_hd__buf_4 eco_nor_38 (.A(_0554_),
-    .X(eco_net_nor_38));
- sky130_fd_sc_hd__buf_4 eco_nor_39 (.A(_0576_),
-    .X(eco_net_nor_39));
- sky130_fd_sc_hd__buf_4 eco_nor_40 (.A(_0603_),
-    .X(eco_net_nor_40));
+ sky130_fd_sc_hd__dlygate4sd3_1 eco_async_rx (.A(_0030_),
+    .X(eco_async_rx_net));
+ sky130_fd_sc_hd__buf_4 eco_aux_1097_ (.A(_0554_),
+    .X(eco_aux_1097__net));
+ sky130_fd_sc_hd__buf_4 eco_aux_1184_ (.A(_0603_),
+    .X(eco_aux_1184__net));
+ sky130_fd_sc_hd__buf_4 eco_auxfanout37 (.A(net37),
+    .X(eco_auxfanout37_net));
+ sky130_fd_sc_hd__clkbuf_16 eco_clk0 (.A(clknet_0_clk),
+    .X(eco_clk0_net));
+ sky130_fd_sc_hd__clkbuf_16 eco_clk1 (.A(clknet_0_clk),
+    .X(eco_clk1_net));
  sky130_fd_sc_hd__buf_4 fanout10 (.A(_0411_),
     .X(net10));
  sky130_fd_sc_hd__buf_4 fanout11 (.A(_0345_),
     .X(net11));
  sky130_fd_sc_hd__buf_4 fanout12 (.A(_0345_),
     .X(net12));
- sky130_fd_sc_hd__buf_4 fanout14 (.A(eco_net_nor_33),
+ sky130_fd_sc_hd__buf_4 fanout14 (.A(_0271_),
     .X(net14));
  sky130_fd_sc_hd__buf_4 fanout15 (.A(_0269_),
     .X(net15));
@@ -5600,21 +5556,21 @@ module tt_um_hust_apb_uart (clk,
     .X(net106));
  sky130_fd_sc_hd__dlygate4sd3_1 hold107 (.A(_0188_),
     .X(net107));
- sky130_fd_sc_hd__dlygate4sd3_1 hold108 (.A(\pwdata[10] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold108 (.A(\pwdata[13] ),
     .X(net108));
- sky130_fd_sc_hd__dlygate4sd3_1 hold109 (.A(_0079_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold109 (.A(_0082_),
     .X(net109));
- sky130_fd_sc_hd__dlygate4sd3_1 hold110 (.A(\pwdata[11] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold110 (.A(\u_spi2apb.cmd[2] ),
     .X(net110));
- sky130_fd_sc_hd__dlygate4sd3_1 hold111 (.A(_0080_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold111 (.A(_0052_),
     .X(net111));
- sky130_fd_sc_hd__dlygate4sd3_1 hold112 (.A(\pwdata[13] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold112 (.A(\pwdata[10] ),
     .X(net112));
- sky130_fd_sc_hd__dlygate4sd3_1 hold113 (.A(_0082_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold113 (.A(_0079_),
     .X(net113));
- sky130_fd_sc_hd__dlygate4sd3_1 hold114 (.A(\u_spi2apb.cmd[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold114 (.A(\pwdata[11] ),
     .X(net114));
- sky130_fd_sc_hd__dlygate4sd3_1 hold115 (.A(_0052_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold115 (.A(_0080_),
     .X(net115));
  sky130_fd_sc_hd__dlygate4sd3_1 hold116 (.A(\pwdata[15] ),
     .X(net116));
@@ -5654,45 +5610,45 @@ module tt_um_hust_apb_uart (clk,
     .X(net133));
  sky130_fd_sc_hd__dlygate4sd3_1 hold134 (.A(_0049_),
     .X(net134));
- sky130_fd_sc_hd__dlygate4sd3_1 hold135 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold135 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[2] ),
     .X(net135));
- sky130_fd_sc_hd__dlygate4sd3_1 hold136 (.A(\u_apb_uart_core.rx_parity_err ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold136 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[4] ),
     .X(net136));
- sky130_fd_sc_hd__dlygate4sd3_1 hold137 (.A(\u_apb_uart_core.div_int[9] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold137 (.A(\u_apb_uart_core.rx_parity_err ),
     .X(net137));
- sky130_fd_sc_hd__dlygate4sd3_1 hold138 (.A(_0043_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold138 (.A(\u_spi2apb.data_shift[3] ),
     .X(net138));
- sky130_fd_sc_hd__dlygate4sd3_1 hold139 (.A(\u_spi2apb.data_shift[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold139 (.A(_0145_),
     .X(net139));
- sky130_fd_sc_hd__dlygate4sd3_1 hold140 (.A(_0145_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold140 (.A(\u_spi2apb.data_shift[4] ),
     .X(net140));
- sky130_fd_sc_hd__dlygate4sd3_1 hold141 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold141 (.A(_0146_),
     .X(net141));
- sky130_fd_sc_hd__dlygate4sd3_1 hold142 (.A(\u_spi2apb.data_shift[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold142 (.A(\u_spi2apb.read_data[1] ),
     .X(net142));
- sky130_fd_sc_hd__dlygate4sd3_1 hold143 (.A(_0146_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold143 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[1] ),
     .X(net143));
- sky130_fd_sc_hd__dlygate4sd3_1 hold144 (.A(\u_spi2apb.read_data[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold144 (.A(\u_spi2apb.read_data[5] ),
     .X(net144));
- sky130_fd_sc_hd__dlygate4sd3_1 hold145 (.A(\u_spi2apb.read_data[5] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold145 (.A(\u_spi2apb.read_data[0] ),
     .X(net145));
- sky130_fd_sc_hd__dlygate4sd3_1 hold146 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold146 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[6] ),
     .X(net146));
- sky130_fd_sc_hd__dlygate4sd3_1 hold147 (.A(\u_spi2apb.read_data[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold147 (.A(\u_spi2apb.read_data[3] ),
     .X(net147));
- sky130_fd_sc_hd__dlygate4sd3_1 hold148 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold148 (.A(\u_spi2apb.read_data[6] ),
     .X(net148));
- sky130_fd_sc_hd__dlygate4sd3_1 hold149 (.A(\u_spi2apb.read_data[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold149 (.A(\u_spi2apb.read_data[8] ),
     .X(net149));
- sky130_fd_sc_hd__dlygate4sd3_1 hold150 (.A(\u_spi2apb.read_data[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold150 (.A(_0042_),
     .X(net150));
- sky130_fd_sc_hd__dlygate4sd3_1 hold151 (.A(\u_spi2apb.read_data[8] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold151 (.A(\u_spi2apb.read_data[2] ),
     .X(net151));
- sky130_fd_sc_hd__dlygate4sd3_1 hold152 (.A(_0042_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold152 (.A(\u_spi2apb.data_shift[13] ),
     .X(net152));
- sky130_fd_sc_hd__dlygate4sd3_1 hold153 (.A(\u_spi2apb.read_data[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold153 (.A(\u_spi2apb.read_data[9] ),
     .X(net153));
- sky130_fd_sc_hd__dlygate4sd3_1 hold154 (.A(\u_spi2apb.data_shift[13] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold154 (.A(_0043_),
     .X(net154));
  sky130_fd_sc_hd__dlygate4sd3_1 hold155 (.A(\u_spi2apb.data_shift[14] ),
     .X(net155));
@@ -5710,224 +5666,226 @@ module tt_um_hust_apb_uart (clk,
     .X(net161));
  sky130_fd_sc_hd__dlygate4sd3_1 hold162 (.A(\u_apb_uart_core.u_baud_gen.acc[3] ),
     .X(net162));
- sky130_fd_sc_hd__dlygate4sd3_1 hold163 (.A(\u_apb_uart_core.u_uart_tx.state[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold163 (.A(\u_apb_uart_core.div_int[9] ),
     .X(net163));
- sky130_fd_sc_hd__dlygate4sd3_1 hold164 (.A(\u_spi2apb.read_data[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold164 (.A(\u_apb_uart_core.u_uart_tx.state[2] ),
     .X(net164));
- sky130_fd_sc_hd__dlygate4sd3_1 hold165 (.A(\u_spi2apb.read_data[14] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold165 (.A(\u_spi2apb.read_data[4] ),
     .X(net165));
- sky130_fd_sc_hd__dlygate4sd3_1 hold166 (.A(_0048_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold166 (.A(\u_spi2apb.read_data[14] ),
     .X(net166));
- sky130_fd_sc_hd__dlygate4sd3_1 hold167 (.A(\u_spi2apb.read_data[11] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold167 (.A(_0048_),
     .X(net167));
- sky130_fd_sc_hd__dlygate4sd3_1 hold168 (.A(_0045_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold168 (.A(\u_spi2apb.read_data[11] ),
     .X(net168));
- sky130_fd_sc_hd__dlygate4sd3_1 hold169 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold169 (.A(_0045_),
     .X(net169));
- sky130_fd_sc_hd__dlygate4sd3_1 hold170 (.A(\u_apb_uart_core.tx_data[7] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold170 (.A(\u_apb_uart_core.u_uart_tx.shift_reg[0] ),
     .X(net170));
- sky130_fd_sc_hd__dlygate4sd3_1 hold171 (.A(_0061_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold171 (.A(\u_apb_uart_core.tx_data[7] ),
     .X(net171));
- sky130_fd_sc_hd__dlygate4sd3_1 hold172 (.A(\u_spi2apb.apb_state[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold172 (.A(_0061_),
     .X(net172));
- sky130_fd_sc_hd__dlygate4sd3_1 hold173 (.A(\u_spi2apb.data_shift[10] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold173 (.A(\u_spi2apb.apb_state[0] ),
     .X(net173));
- sky130_fd_sc_hd__dlygate4sd3_1 hold174 (.A(\u_apb_uart_core.rx_data[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold174 (.A(\u_spi2apb.data_shift[10] ),
     .X(net174));
- sky130_fd_sc_hd__dlygate4sd3_1 hold175 (.A(\u_apb_uart_core.u_apb_regs.ier[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold175 (.A(\u_apb_uart_core.rx_data[3] ),
     .X(net175));
- sky130_fd_sc_hd__dlygate4sd3_1 hold176 (.A(_0085_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold176 (.A(\u_apb_uart_core.u_apb_regs.ier[0] ),
     .X(net176));
- sky130_fd_sc_hd__dlygate4sd3_1 hold177 (.A(\u_apb_uart_core.rx_data[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold177 (.A(_0085_),
     .X(net177));
- sky130_fd_sc_hd__dlygate4sd3_1 hold178 (.A(\u_apb_uart_core.rx_data[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold178 (.A(\u_apb_uart_core.rx_data[2] ),
     .X(net178));
- sky130_fd_sc_hd__dlygate4sd3_1 hold179 (.A(\u_apb_uart_core.rx_frame_err ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold179 (.A(\u_apb_uart_core.rx_data[0] ),
     .X(net179));
- sky130_fd_sc_hd__dlygate4sd3_1 hold180 (.A(_0101_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold180 (.A(\u_apb_uart_core.rx_frame_err ),
     .X(net180));
- sky130_fd_sc_hd__dlygate4sd3_1 hold181 (.A(\u_apb_uart_core.rx_data[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold181 (.A(_0101_),
     .X(net181));
- sky130_fd_sc_hd__dlygate4sd3_1 hold182 (.A(\u_spi2apb.read_data[13] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold182 (.A(\u_apb_uart_core.rx_data[6] ),
     .X(net182));
- sky130_fd_sc_hd__dlygate4sd3_1 hold183 (.A(_0047_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold183 (.A(\u_spi2apb.read_data[13] ),
     .X(net183));
- sky130_fd_sc_hd__dlygate4sd3_1 hold184 (.A(\u_apb_uart_core.rx_data[7] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold184 (.A(_0047_),
     .X(net184));
- sky130_fd_sc_hd__dlygate4sd3_1 hold185 (.A(\u_apb_uart_core.u_apb_regs.ier[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold185 (.A(\u_apb_uart_core.rx_data[7] ),
     .X(net185));
- sky130_fd_sc_hd__dlygate4sd3_1 hold186 (.A(_0086_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold186 (.A(\u_apb_uart_core.u_apb_regs.ier[1] ),
     .X(net186));
- sky130_fd_sc_hd__dlygate4sd3_1 hold187 (.A(\u_spi2apb.data_shift[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold187 (.A(_0086_),
     .X(net187));
- sky130_fd_sc_hd__dlygate4sd3_1 hold188 (.A(_0148_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold188 (.A(\u_spi2apb.data_shift[6] ),
     .X(net188));
- sky130_fd_sc_hd__dlygate4sd3_1 hold189 (.A(\u_apb_uart_core.rx_data[5] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold189 (.A(_0148_),
     .X(net189));
- sky130_fd_sc_hd__dlygate4sd3_1 hold190 (.A(\u_apb_uart_core.rx_data[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold190 (.A(\u_apb_uart_core.rx_data[5] ),
     .X(net190));
- sky130_fd_sc_hd__dlygate4sd3_1 hold191 (.A(\u_apb_uart_core.u_apb_regs.ier[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold191 (.A(\u_apb_uart_core.rx_data[4] ),
     .X(net191));
- sky130_fd_sc_hd__dlygate4sd3_1 hold192 (.A(_0087_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold192 (.A(\u_apb_uart_core.u_apb_regs.ier[2] ),
     .X(net192));
- sky130_fd_sc_hd__dlygate4sd3_1 hold193 (.A(\u_apb_uart_core.u_uart_tx.state[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold193 (.A(_0087_),
     .X(net193));
- sky130_fd_sc_hd__dlygate4sd3_1 hold194 (.A(\u_apb_uart_core.rx_data[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold194 (.A(\u_apb_uart_core.u_uart_tx.state[1] ),
     .X(net194));
- sky130_fd_sc_hd__dlygate4sd3_1 hold195 (.A(\u_spi2apb.data_shift[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold195 (.A(\u_apb_uart_core.u_baud_gen.cnt[4] ),
     .X(net195));
- sky130_fd_sc_hd__dlygate4sd3_1 hold196 (.A(_0143_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold196 (.A(\u_apb_uart_core.rx_data[1] ),
     .X(net196));
- sky130_fd_sc_hd__dlygate4sd3_1 hold197 (.A(\u_apb_uart_core.u_baud_gen.cnt[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold197 (.A(\u_spi2apb.data_shift[1] ),
     .X(net197));
- sky130_fd_sc_hd__dlygate4sd3_1 hold198 (.A(\u_spi2apb.data_shift[7] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold198 (.A(_0143_),
     .X(net198));
- sky130_fd_sc_hd__dlygate4sd3_1 hold199 (.A(_0149_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold199 (.A(\u_spi2apb.data_shift[7] ),
     .X(net199));
- sky130_fd_sc_hd__dlygate4sd3_1 hold200 (.A(\u_apb_uart_core.u_baud_gen.cnt[7] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold200 (.A(_0149_),
     .X(net200));
- sky130_fd_sc_hd__dlygate4sd3_1 hold201 (.A(\u_spi2apb.data_shift[5] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold201 (.A(\u_apb_uart_core.u_baud_gen.cnt[7] ),
     .X(net201));
- sky130_fd_sc_hd__dlygate4sd3_1 hold202 (.A(\u_apb_uart_core.u_baud_gen.acc[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold202 (.A(\u_spi2apb.data_shift[5] ),
     .X(net202));
- sky130_fd_sc_hd__dlygate4sd3_1 hold203 (.A(\u_apb_uart_core.rx_dis ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold203 (.A(\u_apb_uart_core.u_baud_gen.acc[2] ),
     .X(net203));
- sky130_fd_sc_hd__dlygate4sd3_1 hold204 (.A(_0068_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold204 (.A(\u_apb_uart_core.rx_dis ),
     .X(net204));
- sky130_fd_sc_hd__dlygate4sd3_1 hold205 (.A(\u_apb_uart_core.u_uart_rx.state[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold205 (.A(_0068_),
     .X(net205));
  sky130_fd_sc_hd__dlygate4sd3_1 hold206 (.A(\u_spi2apb.data_shift[2] ),
     .X(net206));
  sky130_fd_sc_hd__dlygate4sd3_1 hold207 (.A(_0144_),
     .X(net207));
- sky130_fd_sc_hd__dlygate4sd3_1 hold208 (.A(\u_spi2apb.read_data[12] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold208 (.A(\u_spi2apb.u_mosi_sync.sync_ff ),
     .X(net208));
- sky130_fd_sc_hd__dlygate4sd3_1 hold209 (.A(\u_spi2apb.u_mosi_sync.sync_ff ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold209 (.A(\u_apb_uart_core.u_uart_rx.state[0] ),
     .X(net209));
- sky130_fd_sc_hd__dlygate4sd3_1 hold210 (.A(\u_apb_uart_core.u_uart_rx.parity_acc ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold210 (.A(\u_spi2apb.read_data[12] ),
     .X(net210));
- sky130_fd_sc_hd__dlygate4sd3_1 hold211 (.A(\u_apb_uart_core.tx_dis ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold211 (.A(\u_apb_uart_core.u_uart_rx.parity_acc ),
     .X(net211));
- sky130_fd_sc_hd__dlygate4sd3_1 hold212 (.A(_0067_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold212 (.A(\u_apb_uart_core.tx_dis ),
     .X(net212));
- sky130_fd_sc_hd__dlygate4sd3_1 hold213 (.A(\u_spi2apb.miso_ff ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold213 (.A(_0067_),
     .X(net213));
- sky130_fd_sc_hd__dlygate4sd3_1 hold214 (.A(\pwdata[5] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold214 (.A(\u_spi2apb.miso_ff ),
     .X(net214));
- sky130_fd_sc_hd__dlygate4sd3_1 hold215 (.A(_0059_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold215 (.A(\u_apb_uart_core.stop_bits ),
     .X(net215));
- sky130_fd_sc_hd__dlygate4sd3_1 hold216 (.A(\pwdata[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold216 (.A(_0064_),
     .X(net216));
- sky130_fd_sc_hd__dlygate4sd3_1 hold217 (.A(_0141_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold217 (.A(\u_spi2apb.apb_error ),
     .X(net217));
- sky130_fd_sc_hd__dlygate4sd3_1 hold218 (.A(\pwdata[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold218 (.A(\u_apb_uart_core.u_baud_gen.acc[1] ),
     .X(net218));
- sky130_fd_sc_hd__dlygate4sd3_1 hold219 (.A(_0055_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold219 (.A(\u_spi2apb.u_cs_sync.sync_ff ),
     .X(net219));
- sky130_fd_sc_hd__dlygate4sd3_1 hold220 (.A(\u_apb_uart_core.stop_bits ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold220 (.A(_0162_),
     .X(net220));
- sky130_fd_sc_hd__dlygate4sd3_1 hold221 (.A(_0064_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold221 (.A(\u_apb_uart_core.rx_valid ),
     .X(net221));
- sky130_fd_sc_hd__dlygate4sd3_1 hold222 (.A(\pwdata[8] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold222 (.A(\pwdata[7] ),
     .X(net222));
- sky130_fd_sc_hd__dlygate4sd3_1 hold223 (.A(_0077_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold223 (.A(_0076_),
     .X(net223));
- sky130_fd_sc_hd__dlygate4sd3_1 hold224 (.A(\u_spi2apb.apb_error ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold224 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[1] ),
     .X(net224));
- sky130_fd_sc_hd__dlygate4sd3_1 hold225 (.A(\u_apb_uart_core.u_baud_gen.acc[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold225 (.A(\pwdata[2] ),
     .X(net225));
- sky130_fd_sc_hd__dlygate4sd3_1 hold226 (.A(\pwdata[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold226 (.A(_0056_),
     .X(net226));
- sky130_fd_sc_hd__dlygate4sd3_1 hold227 (.A(_0058_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold227 (.A(\u_spi2apb.data_shift[8] ),
     .X(net227));
- sky130_fd_sc_hd__dlygate4sd3_1 hold228 (.A(\u_spi2apb.u_cs_sync.sync_ff ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold228 (.A(\u_spi2apb.data_shift[2] ),
     .X(net228));
- sky130_fd_sc_hd__dlygate4sd3_1 hold229 (.A(_0162_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold229 (.A(\pwdata[3] ),
     .X(net229));
- sky130_fd_sc_hd__dlygate4sd3_1 hold230 (.A(\u_apb_uart_core.parity_en ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold230 (.A(_0065_),
     .X(net230));
- sky130_fd_sc_hd__dlygate4sd3_1 hold231 (.A(\pwdata[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold231 (.A(\pwdata[5] ),
     .X(net231));
- sky130_fd_sc_hd__dlygate4sd3_1 hold232 (.A(_0057_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold232 (.A(_0059_),
     .X(net232));
- sky130_fd_sc_hd__dlygate4sd3_1 hold233 (.A(\u_apb_uart_core.rx_valid ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold233 (.A(\u_spi2apb.data_shift[10] ),
     .X(net233));
- sky130_fd_sc_hd__dlygate4sd3_1 hold234 (.A(\pwdata[7] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold234 (.A(\pwdata[1] ),
     .X(net234));
- sky130_fd_sc_hd__dlygate4sd3_1 hold235 (.A(_0076_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold235 (.A(\u_spi2apb.data_shift[6] ),
     .X(net235));
- sky130_fd_sc_hd__dlygate4sd3_1 hold236 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold236 (.A(\u_apb_uart_core.tx_data[1] ),
     .X(net236));
- sky130_fd_sc_hd__dlygate4sd3_1 hold237 (.A(\u_spi2apb.data_shift[8] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold237 (.A(\u_spi2apb.data_shift[0] ),
     .X(net237));
- sky130_fd_sc_hd__dlygate4sd3_1 hold238 (.A(\pwdata[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold238 (.A(\pwdata[8] ),
     .X(net238));
- sky130_fd_sc_hd__dlygate4sd3_1 hold239 (.A(_0056_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold239 (.A(_0077_),
     .X(net239));
- sky130_fd_sc_hd__dlygate4sd3_1 hold240 (.A(\u_spi2apb.u_cs_sync.sync_ff ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold240 (.A(\u_spi2apb.data_shift[9] ),
     .X(net240));
- sky130_fd_sc_hd__dlygate4sd3_1 hold241 (.A(\u_spi2apb.data_shift[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold241 (.A(\u_apb_uart_core.tx_data[6] ),
     .X(net241));
- sky130_fd_sc_hd__dlygate4sd3_1 hold242 (.A(\u_spi2apb.data_shift[9] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold242 (.A(_0060_),
     .X(net242));
- sky130_fd_sc_hd__dlygate4sd3_1 hold243 (.A(\u_apb_uart_core.tx_data[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold243 (.A(\pwdata[4] ),
     .X(net243));
- sky130_fd_sc_hd__dlygate4sd3_1 hold244 (.A(_0060_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold244 (.A(_0058_),
     .X(net244));
- sky130_fd_sc_hd__dlygate4sd3_1 hold245 (.A(\u_apb_uart_core.u_uart_tx.tick_cnt[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold245 (.A(\u_apb_uart_core.parity_en ),
     .X(net245));
- sky130_fd_sc_hd__dlygate4sd3_1 hold246 (.A(\u_spi2apb.cmd[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold246 (.A(\u_apb_uart_core.tx_data[3] ),
     .X(net246));
- sky130_fd_sc_hd__dlygate4sd3_1 hold247 (.A(\u_apb_uart_core.u_uart_rx.bit_idx[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold247 (.A(\u_apb_uart_core.u_uart_tx.tick_cnt[2] ),
     .X(net247));
- sky130_fd_sc_hd__dlygate4sd3_1 hold248 (.A(\u_apb_uart_core.div_int[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold248 (.A(\u_spi2apb.cmd[6] ),
     .X(net248));
- sky130_fd_sc_hd__dlygate4sd3_1 hold249 (.A(\u_apb_uart_core.u_uart_tx.bit_idx[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold249 (.A(\u_apb_uart_core.u_uart_rx.bit_idx[3] ),
     .X(net249));
- sky130_fd_sc_hd__dlygate4sd3_1 hold250 (.A(\u_apb_uart_core.u_uart_rx.state[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold250 (.A(\u_apb_uart_core.div_int[2] ),
     .X(net250));
- sky130_fd_sc_hd__dlygate4sd3_1 hold251 (.A(\u_apb_uart_core.div_int[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold251 (.A(\u_apb_uart_core.u_uart_tx.bit_idx[2] ),
     .X(net251));
- sky130_fd_sc_hd__dlygate4sd3_1 hold252 (.A(\u_apb_uart_core.u_uart_tx.stop_idx ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold252 (.A(\u_apb_uart_core.u_uart_rx.state[4] ),
     .X(net252));
- sky130_fd_sc_hd__dlygate4sd3_1 hold253 (.A(\u_apb_uart_core.div_int[1] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold253 (.A(\u_apb_uart_core.div_int[3] ),
     .X(net253));
- sky130_fd_sc_hd__dlygate4sd3_1 hold254 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold254 (.A(\u_apb_uart_core.u_uart_tx.stop_idx ),
     .X(net254));
- sky130_fd_sc_hd__dlygate4sd3_1 hold255 (.A(\u_apb_uart_core.u_uart_tx.bit_idx[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold255 (.A(\u_apb_uart_core.div_int[1] ),
     .X(net255));
- sky130_fd_sc_hd__dlygate4sd3_1 hold256 (.A(\u_apb_uart_core.div_int[5] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold256 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[0] ),
     .X(net256));
- sky130_fd_sc_hd__dlygate4sd3_1 hold257 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold257 (.A(\u_apb_uart_core.div_int[5] ),
     .X(net257));
- sky130_fd_sc_hd__dlygate4sd3_1 hold258 (.A(\u_apb_uart_core.u_uart_tx.tick_cnt[3] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold258 (.A(\u_apb_uart_core.u_uart_tx.bit_idx[3] ),
     .X(net258));
- sky130_fd_sc_hd__dlygate4sd3_1 hold259 (.A(\u_apb_uart_core.u_uart_tx.parity_bit ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold259 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[3] ),
     .X(net259));
- sky130_fd_sc_hd__dlygate4sd3_1 hold260 (.A(\pwdata[6] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold260 (.A(\u_apb_uart_core.u_uart_tx.tick_cnt[3] ),
     .X(net260));
- sky130_fd_sc_hd__dlygate4sd3_1 hold261 (.A(_0075_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold261 (.A(\u_apb_uart_core.u_uart_tx.parity_bit ),
     .X(net261));
- sky130_fd_sc_hd__dlygate4sd3_1 hold262 (.A(\u_apb_uart_core.tx_data[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold262 (.A(\pwdata[6] ),
     .X(net262));
- sky130_fd_sc_hd__dlygate4sd3_1 hold263 (.A(_0054_),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold263 (.A(_0075_),
     .X(net263));
- sky130_fd_sc_hd__dlygate4sd3_1 hold264 (.A(\u_apb_uart_core.u_uart_rx.stop_idx ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold264 (.A(\u_apb_uart_core.tx_data[0] ),
     .X(net264));
- sky130_fd_sc_hd__dlygate4sd3_1 hold265 (.A(\u_spi2apb.bit_count[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold265 (.A(\u_apb_uart_core.u_uart_rx.stop_idx ),
     .X(net265));
- sky130_fd_sc_hd__dlygate4sd3_1 hold266 (.A(\u_apb_uart_core.u_baud_gen.acc[0] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold266 (.A(\pwdata[0] ),
     .X(net266));
- sky130_fd_sc_hd__dlygate4sd3_1 hold267 (.A(\paddr[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold267 (.A(\u_spi2apb.bit_count[2] ),
     .X(net267));
- sky130_fd_sc_hd__dlygate4sd3_1 hold268 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[2] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold268 (.A(\u_apb_uart_core.u_baud_gen.acc[0] ),
     .X(net268));
- sky130_fd_sc_hd__dlygate4sd3_1 hold269 (.A(\u_spi2apb.cmd_err ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold269 (.A(\paddr[2] ),
     .X(net269));
- sky130_fd_sc_hd__dlygate4sd3_1 hold270 (.A(\pwdata[4] ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold270 (.A(\u_apb_uart_core.u_uart_rx.tick_cnt[2] ),
     .X(net270));
- sky130_fd_sc_hd__dlygate4sd3_1 hold271 (.A(\u_apb_uart_core.tx_dis ),
+ sky130_fd_sc_hd__dlygate4sd3_1 hold271 (.A(\u_spi2apb.cmd_err ),
     .X(net271));
+ sky130_fd_sc_hd__dlygate4sd3_1 hold272 (.A(\pwdata[4] ),
+    .X(net272));
  sky130_fd_sc_hd__clkdlybuf4s25_1 input1 (.A(rst_n),
     .X(net1));
  sky130_fd_sc_hd__clkdlybuf4s25_1 input2 (.A(ui_in[0]),
@@ -5964,7 +5922,7 @@ module tt_um_hust_apb_uart (clk,
     .X(net75));
  sky130_fd_sc_hd__clkbuf_2 load_slew81 (.A(net80),
     .X(net81));
- sky130_fd_sc_hd__buf_1 max_cap13 (.A(eco_net_nor_34),
+ sky130_fd_sc_hd__buf_1 max_cap13 (.A(_0335_),
     .X(net13));
  sky130_fd_sc_hd__clkbuf_4 max_cap31 (.A(_0432_),
     .X(net31));
